@@ -4,6 +4,7 @@
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Pinterest](https://go.vansh.nyc/1M4) | Software Engineer Intern | United States |  | 2026-11-28 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Citi](https://go.vansh.nyc/1LL) | Markets Analyst Intern, Quantitative Analysis | New York, NY |  | 2026-11-28 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/1M0) | Associate Delivery Consultant Intern, AIML, AWS Professional Services | Toronto, Canada |  | 2026-11-28 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/1M1) | Associate Delivery Consultant Intern, AIML, AWS Professional Services | Montreal, Canada |  | 2026-11-28 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -1056,7 +1057,6 @@
 | [Qualcomm](https://go.vansh.nyc/Yi) | Camera Design Engineering Intern | Vancouver, Canada |  | 2026-10-28 | 31 | vanshb03-2026, vanshb03-2027 |
 | [Qualcomm](https://go.vansh.nyc/Yh) | Deep Learning Research Intern, Interim Engineering Systems | Markham, Canada |  | 2026-10-28 | 31 | vanshb03-2026, vanshb03-2027 |
 | [GardaWorld](https://go.vansh.nyc/Zc) | Software Engineer Intern, C# | Wayzata, MN |  | 2026-10-28 | 31 | vanshb03-2026, vanshb03-2027 |
-| [ASML](https://go.vansh.nyc/Y2) | Software Development Engineer in Test Intern | San Diego, CA |  | 2026-10-28 | 31 | vanshb03-2026, vanshb03-2027 |
 | [SeatGeek](https://go.vansh.nyc/1p0) | Software Engineer Intern | New York, NY |  | 2026-10-28 | 31 | vanshb03-2026, vanshb03-2027 |
 | [Beli](https://go.vansh.nyc/11U) | Data Science Intern | New York, NY |  | 2026-10-28 | 31 | vanshb03-2026, vanshb03-2027 |
 | [Beli](https://go.vansh.nyc/11T) | Software Engineer Intern | New York, NY |  | 2026-10-28 | 31 | vanshb03-2026, vanshb03-2027 |

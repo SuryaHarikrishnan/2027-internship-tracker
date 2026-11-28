@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (1822)
+# Data Science, AI & Machine Learning (1823)
 
 [← back to index](../README.md)
 
@@ -453,6 +453,7 @@
 | [Cleveland Clinic](https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Cleveland-Clinic-Main-Campus/Postdoctoral-Fellow---Amani-Fawzi-Lab_352379) | Postdoctoral Fellow | Cleveland, OH | N/A | 2026-11-06 | 22 | simplify-2026 |
 | [Helical](https://apply.workable.com/helical/j/88990169F9/apply) | Machine Learning Intern | London, UK | N/A | 2026-11-06 | 22 | simplify-2026 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8351210) | Machine Learning Intern - Generative World Models & Controllable Simulation | Mountain View, CA | Summer 2027 | 2026-11-06 | 22 | simplify-2026 |
+| [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725275006) | Applied AI & Analytics Co-op | Miami, FL, Needham, MA, NYC | Spring 2027 | 2026-11-06 | 22 | simplify-2026 |
 | [Keysight Technologies](https://jobs.keysight.com/jobs/54742?icims=1&lang=en-us) | Machine Learning PhD Intern - Modeling and Data Analysis | Santa Rosa, CA, Calabasas, CA | N/A | 2026-11-06 | 22 | simplify-2026 |
 | [Duolingo](https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002) | AI Research Intern | Pittsburgh, PA, NYC | Summer 2027 | 2026-11-06 | 22 | simplify-2026 |
 | [Elucid](https://elucid.applytojob.com/apply/A4aXsoyfPV/Machine-Learning-PhD-Intern-Spring-2027) | Machine Learning PhD Intern | Boston, MA | Spring 2027 | 2026-11-06 | 22 | simplify-2026 |

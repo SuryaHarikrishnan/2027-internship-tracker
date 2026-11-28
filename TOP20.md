@@ -15,14 +15,14 @@ Ranked by freshness + company tier + role category.
 | 5 | **Waymo** | Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation | Mountain View, CA | Summer 2027 | 2026-11-25 (3d ago) | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8415223) |
 | 6 | **Tesla** | Robotics Audio DSP Engineer Intern | Palo Alto, CA | Summer 2027 | 2026-11-25 (3d ago) | [Apply](https://www.tesla.com/careers/search/job/291227) |
 | 7 | **Coinbase** | Security Engineer Intern | New York, NY |  | 2026-11-25 (3d ago) | [Apply](https://go.vansh.nyc/1Ju) |
-| 8 | **Meta** | Battery Engineer Intern - Battery Systems Engineering | Sunnyvale, CA | N/A | 2026-11-24 (4d ago) | [Apply](https://www.metacareers.com/jobs/1165674205921515) |
-| 9 | **Genentech** | Clinical Pharmacology Intern | South SF | Summer 2027 | 2026-11-25 (3d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology_202611-129678) |
-| 10 | **Siemens** | Software Engineer Intern | United States |  | 2026-11-26 (2d ago) | [Apply](https://go.vansh.nyc/1Lk) |
-| 11 | **Northrop Grumman** | Cybersecurity Intern | Linthicum, MD |  | 2026-11-25 (3d ago) | [Apply](https://go.vansh.nyc/1KT) |
-| 12 | **AMD** | Hardware Engineering Intern | Belfast, UK | Summer 2027 | 2026-11-26 (2d ago) | [Apply](https://careers.amd.com/jobs/102333?icims=1&lang=en-us) |
-| 13 | **Lockheed Martin** | FPGA Engineer Intern, Security Focus | Owego, NY |  | 2026-11-25 (3d ago) | [Apply](https://go.vansh.nyc/1Ke) |
-| 14 | **TikTok** | Machine Learning Engineer Intern - PhD | Seattle, WA | Summer 2027 | 2026-11-26 (2d ago) | [Apply](https://lifeattiktok.com/search/7712192759532357893) |
-| 15 | **Cisco** | Security Engineer I Intern | Research Triangle Park, NC |  | 2026-11-25 (3d ago) | [Apply](https://go.vansh.nyc/1JA) |
+| 8 | **Pinterest** | Software Engineer Intern | United States |  | 2026-11-28 (0d ago) | [Apply](https://go.vansh.nyc/1M4) |
+| 9 | **Meta** | Battery Engineer Intern - Battery Systems Engineering | Sunnyvale, CA | N/A | 2026-11-24 (4d ago) | [Apply](https://www.metacareers.com/jobs/1165674205921515) |
+| 10 | **Genentech** | Clinical Pharmacology Intern | South SF | Summer 2027 | 2026-11-25 (3d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology_202611-129678) |
+| 11 | **Siemens** | Software Engineer Intern | United States |  | 2026-11-26 (2d ago) | [Apply](https://go.vansh.nyc/1Lk) |
+| 12 | **Northrop Grumman** | Cybersecurity Intern | Linthicum, MD |  | 2026-11-25 (3d ago) | [Apply](https://go.vansh.nyc/1KT) |
+| 13 | **AMD** | Hardware Engineering Intern | Belfast, UK | Summer 2027 | 2026-11-26 (2d ago) | [Apply](https://careers.amd.com/jobs/102333?icims=1&lang=en-us) |
+| 14 | **Lockheed Martin** | FPGA Engineer Intern, Security Focus | Owego, NY |  | 2026-11-25 (3d ago) | [Apply](https://go.vansh.nyc/1Ke) |
+| 15 | **TikTok** | Machine Learning Engineer Intern - PhD | Seattle, WA | Summer 2027 | 2026-11-26 (2d ago) | [Apply](https://lifeattiktok.com/search/7712192759532357893) |
 
 ## 🚀 Top 5 Startups — YC-backed, actively hiring
 
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (28d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-11-28 20:40 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-11-28 22:41 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
