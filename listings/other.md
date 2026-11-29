@@ -4,6 +4,7 @@
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Sandia National Laboratories](https://go.vansh.nyc/1M9) | Undergraduate Cyber Security Initiatives Intern | Albuquerque, NM |  | 2026-11-29 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Pinterest](https://go.vansh.nyc/1M4) | Software Engineer Intern | United States |  | 2026-11-28 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Citi](https://go.vansh.nyc/1LL) | Markets Analyst Intern, Quantitative Analysis | New York, NY |  | 2026-11-28 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/1M0) | Associate Delivery Consultant Intern, AIML, AWS Professional Services | Toronto, Canada |  | 2026-11-28 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -85,7 +86,6 @@
 | [QuEra Computing](https://go.vansh.nyc/1If) | Site Reliability Engineer Co-op | Boston, MA |  | 2026-11-24 | 5 | vanshb03-2026, vanshb03-2027 |
 | [Draper](https://go.vansh.nyc/1Ib) | HWIL & Real Time Simulation Intern | Cambridge, MA |  | 2026-11-24 | 5 | vanshb03-2026, vanshb03-2027 |
 | [Varian](https://go.vansh.nyc/1L6) | Research Intern, Computer Vision and Robotics for Interventional AI | United States |  | 2026-11-24 | 5 | vanshb03-2026, vanshb03-2027 |
-| [PricewaterhouseCoopers (PwC)](https://go.vansh.nyc/1L7) | Software Engineering Intern, Tax Innovation Delivery Experience (TIDE) | United States |  | 2026-11-24 | 5 | vanshb03-2026, vanshb03-2027 |
 | [Altera](https://go.vansh.nyc/1Ii) | Embedded Solutions Intern | Toronto, Canada |  | 2026-11-24 | 5 | vanshb03-2026, vanshb03-2027 |
 | [Vitesco Technologies](https://go.vansh.nyc/1Ko) | Cyber Security Co-op | Deer Park, TX |  | 2026-11-24 | 5 | vanshb03-2026, vanshb03-2027 |
 | [BEUMERGroup1](https://go.vansh.nyc/1Kn) | AI Development Intern | Somerset, NJ |  | 2026-11-24 | 5 | vanshb03-2026, vanshb03-2027 |
