@@ -1,4 +1,4 @@
-# Other (1823)
+# Other (1821)
 
 [← back to index](../README.md)
 
@@ -58,8 +58,6 @@
 | [Capital Blue Cross](https://go.vansh.nyc/1Kw) | IT Business Engineering Intern | Harrisburg, PA |  | 2026-11-25 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Capital Blue Cross](https://go.vansh.nyc/1Kv) | Data Engineering Intern | Harrisburg, PA |  | 2026-11-25 | 4 | vanshb03-2026, vanshb03-2027 |
 | [RTX](https://go.vansh.nyc/1KS) | Software Engineering Intern | Ft Wayne, IN |  | 2026-11-25 | 4 | vanshb03-2026, vanshb03-2027 |
-| [Northrop Grumman](https://go.vansh.nyc/1KT) | Cybersecurity Intern | Linthicum, MD |  | 2026-11-25 | 4 | vanshb03-2026, vanshb03-2027 |
-| [RTX](https://go.vansh.nyc/1KX) | FPGA Electrical Engineer Intern | El Segundo, CA |  | 2026-11-25 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Hewlett Packard Enterprise](https://go.vansh.nyc/1IP) | Cloud Security Engagement Intern | Spring, TX |  | 2026-11-25 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Capital Blue Cross](https://go.vansh.nyc/1Ku) | Data Science, Analytics & AI Intern | Harrisburg, PA |  | 2026-11-25 | 4 | vanshb03-2026, vanshb03-2027 |
 | [Samsung Semiconductor](https://go.vansh.nyc/1IH) | LLM Inference Acceleration Architecture Intern, MoE & Attention–FFN Disaggregation | San Jose, CA |  | 2026-11-25 | 4 | vanshb03-2026, vanshb03-2027 |

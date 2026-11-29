@@ -1,5 +1,125 @@
 [
   {
+    "date_updated": 1795943731,
+    "url": "https://go.vansh.nyc/1KT",
+    "locations": [
+      "Linthicum, MD"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": false,
+    "company_name": "Northrop Grumman",
+    "title": "Cybersecurity Intern",
+    "source": "vanshb03",
+    "id": "2b4bddab-d565-464f-ac11-d0a69985cd41",
+    "date_posted": 1795576287,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1795943731,
+    "url": "https://go.vansh.nyc/1KX",
+    "locations": [
+      "El Segundo, CA"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": false,
+    "company_name": "RTX",
+    "title": "FPGA Electrical Engineer Intern",
+    "source": "vanshb03",
+    "id": "f00b0c0f-1730-4bda-a994-e45d93f6cce9",
+    "date_posted": 1795576287,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "TTM Technologies",
+    "id": "17a13553-3723-4841-bb49-b6cbc0c78591",
+    "title": "Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1795921468,
+    "date_posted": 1788912000,
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948",
+    "locations": [
+      "Farmingdale, NY"
+    ],
+    "company_url": "https://simplify.jobs/c/TTM-Technologies",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "TTM Technologies",
+    "id": "96096863-3345-4809-bfaa-50340dd58a0f",
+    "title": "Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1795921439,
+    "date_posted": 1793923200,
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253",
+    "locations": [
+      "Syracuse, NY"
+    ],
+    "company_url": "https://simplify.jobs/c/TTM-Technologies",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "TTM Technologies",
+    "id": "0175b4b6-cb44-4fcb-911c-b32b7c786a9c",
+    "title": "Electrical Engineering Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1795921396,
+    "date_posted": 1788912000,
+    "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Electrical-Engineering-Intern_R17947",
+    "locations": [
+      "Syracuse, NY"
+    ],
+    "company_url": "https://simplify.jobs/c/TTM-Technologies",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1795914977,
     "url": "https://go.vansh.nyc/1m0",
     "locations": [
@@ -343,7 +463,7 @@
     "company_name": "Bank of Montreal",
     "id": "7fe913ae-a03d-465d-bb0d-53351103d575",
     "title": "Software Engineer Co-op Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -822,7 +942,7 @@
     "company_name": "Philips",
     "id": "7e8f0983-907b-4479-bc81-0ca013d30bcd",
     "title": "Marketing Operations Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -4221,7 +4341,7 @@
     "company_name": "Northrop Grumman",
     "id": "f3ce032f-3da7-469e-99e8-99c6b50ddb73",
     "title": "Artificial Intelligence/Machine Learning Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -8811,27 +8931,6 @@
   },
   {
     "date_updated": 1795749087,
-    "url": "https://go.vansh.nyc/1KT",
-    "locations": [
-      "Linthicum, MD"
-    ],
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": true,
-    "company_name": "Northrop Grumman",
-    "title": "Cybersecurity Intern",
-    "source": "vanshb03",
-    "id": "2b4bddab-d565-464f-ac11-d0a69985cd41",
-    "date_posted": 1795576287,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1795749087,
     "url": "https://go.vansh.nyc/1KV",
     "locations": [
       "South San Francisco, CA"
@@ -8867,27 +8966,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Winter",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1795749087,
-    "url": "https://go.vansh.nyc/1KX",
-    "locations": [
-      "El Segundo, CA"
-    ],
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": true,
-    "company_name": "RTX",
-    "title": "FPGA Electrical Engineer Intern",
-    "source": "vanshb03",
-    "id": "f00b0c0f-1730-4bda-a994-e45d93f6cce9",
-    "date_posted": 1795576287,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
@@ -41305,7 +41383,7 @@
     "company_name": "IPEX",
     "id": "44e4939c-ec3e-41da-9010-55ab672fc672",
     "title": "Manufacturing Excellence Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -103190,7 +103268,7 @@
     "company_name": "General Motors",
     "id": "203557a8-5675-4c1a-b21c-82306b96d11f",
     "title": "Research and Development Intern - Vehicle Health Management",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -148078,7 +148156,7 @@
     "company_name": "Zillow",
     "id": "6244dbb0-e314-486b-b2c6-143c829bd211",
     "title": "Software Development Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -161063,7 +161141,7 @@
     "company_name": "Alliaxis",
     "id": "bd9058ee-980b-490d-9910-f4d7f92372ed",
     "title": "Manufacturing Excellence Co-op Student",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -217407,7 +217485,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -478078,189 +478156,6 @@
       "San Mateo, CA"
     ],
     "company_url": "https://simplify.jobs/c/Visa",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Leidos",
-    "id": "cff66d97-15ea-4059-ad7d-2e44518b8595",
-    "title": "Data Integration Development Intern",
-    "active": false,
-    "terms": [
-      "Spring 2026"
-    ],
-    "date_updated": 1775227217,
-    "date_posted": 1775225476,
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Data-Integration-Development-Intern_R-00179956-1",
-    "locations": [
-      "Remote in USA"
-    ],
-    "company_url": "https://simplify.jobs/c/Leidos",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Salesforce",
-    "id": "1aa662ef-b4e7-4286-9f3a-dfd9f9055bef",
-    "title": "Intern-Tableau Research",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1775226711,
-    "date_posted": 1775225133,
-    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2026-Intern--Tableau-Research_JR316308-1",
-    "locations": [
-      "Palo Alto, CA",
-      "Seattle, WA"
-    ],
-    "company_url": "https://simplify.jobs/c/Salesforce",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Hardware",
-    "company_name": "Onto Innovation",
-    "id": "f2a2ded2-d68e-48f3-93f7-97c6a629d121",
-    "title": "Optical Systems Engineer Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1775226677,
-    "date_posted": 1775225249,
-    "url": "https://onto.wd1.myworkdayjobs.com/onto_careers/job/Milpitas-CA/Optical-Systems-Engineer-Internship_R-5704",
-    "locations": [
-      "Milpitas, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/Onto-Innovation",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Hardware",
-    "company_name": "Onto Innovation",
-    "id": "42eb9ca4-e623-450e-aa88-5198ab970eef",
-    "title": "Applications Systems Engineer Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1775226664,
-    "date_posted": 1775225249,
-    "url": "https://onto.wd1.myworkdayjobs.com/onto_careers/job/Milpitas-CA/Applications-Systems-Engineer-Internship_R-5705",
-    "locations": [
-      "Milpitas, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/Onto-Innovation",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Interdigital",
-    "id": "769cd552-cfd3-4f19-be8c-43ed9f454f5d",
-    "title": "Generative AI Implementation Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1775226421,
-    "date_posted": 1775225283,
-    "url": "https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Conshohocken-PA/Generative-AI-Implementation-Intern_REQ26-1093",
-    "locations": [
-      "Conshohocken, PA"
-    ],
-    "company_url": "https://simplify.jobs/c/Interdigital",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Atos",
-    "id": "43582307-c893-42b4-b42d-a3c849db7ab8",
-    "title": "Apprentice D&AI Resource",
-    "active": false,
-    "terms": [
-      "Fall 2026"
-    ],
-    "date_updated": 1775226421,
-    "date_posted": 1775225214,
-    "url": "https://jobs.atos.net/job/London-Apprentice-D&AI-Resource/1380728533/?ats=successfactors",
-    "locations": [
-      "Birmingham, UK"
-    ],
-    "company_url": "https://simplify.jobs/c/Atos",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Zscaler",
-    "id": "e8640409-5d58-42d8-85dc-c690bee4195f",
-    "title": "Marketing Analytics Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1775197441,
-    "date_posted": 1775197049,
-    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5098819007",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/Zscaler",
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [
