@@ -1,5 +1,48 @@
 [
   {
+    "date_updated": 1795972354,
+    "url": "https://go.vansh.nyc/VF",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "EQT Corporation",
+    "title": "AI Intern",
+    "source": "vanshb03",
+    "id": "ef600d9e-9fae-4940-a16e-29cfe23a8790",
+    "date_posted": 1793110276,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1795972146,
+    "url": "https://go.vansh.nyc/1M8",
+    "locations": [
+      "Remote",
+      "Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Wyvern",
+    "title": "Data Science Intern",
+    "source": "vanshb03",
+    "id": "106cd4a6-03be-43d8-b43f-48655a7c5711",
+    "date_posted": 1795713816,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026"
+    ]
+  },
+  {
     "date_updated": 1795943731,
     "url": "https://go.vansh.nyc/1KT",
     "locations": [
@@ -120880,28 +120923,6 @@
     ]
   },
   {
-    "date_updated": 1793111762,
-    "url": "https://go.vansh.nyc/VF",
-    "locations": [
-      "Remote",
-      "United States"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "EQT Corporation",
-    "title": "AI Intern",
-    "source": "vanshb03",
-    "id": "ef600d9e-9fae-4940-a16e-29cfe23a8790",
-    "date_posted": 1793110276,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "Lila Sciences",
@@ -217485,7 +217506,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
