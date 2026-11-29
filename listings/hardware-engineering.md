@@ -1,4 +1,4 @@
-# Hardware Engineering (890)
+# Hardware Engineering (889)
 
 [← back to index](../README.md)
 
@@ -69,7 +69,6 @@
 | [MDA Space](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=e40bbead-0940-4adb-9ae8-2b3d4d3d6874) | Engineering Student Intern - FPGA Verification | Sainte-Anne-de-Bellevue, QC, Canada | Winter 2027 | 2026-11-20 | 9 | simplify-2026 |
 | [MDA Space](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=080ac9a6-c9f4-4d51-bcf6-b4085e35e941) | Engineering Student Intern - Digital Electronics Test Station Design | Sainte-Anne-de-Bellevue, QC, Canada | Winter 2027 | 2026-11-20 | 9 | simplify-2026 |
 | [MDA Space](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=23ba7a5c-469f-40f6-b33c-6e7bcbcf5355) | Engineering Intern - Test Procedure Engineering | Sainte-Anne-de-Bellevue, QC, Canada | Winter 2027 | 2026-11-20 | 9 | simplify-2026 |
-| [MDA Space](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=72d36cf7-637b-4e91-a9d6-660f11cb8075) | Engineering Student Intern - PCB Design and Electronic Integration | Sainte-Anne-de-Bellevue, QC, Canada | Winter 2027 | 2026-11-20 | 9 | simplify-2026 |
 | [Würth Elektronik](https://recruiting.ultipro.com/wur1001wgna/JobBoard/e869ce68-a921-45eb-9467-2c7d2f5970a6/OpportunityDetail?opportunityId=2b9b8743-fa69-4c19-af25-d087061762ae) | Lab Test Engineer Intern | Plano, TX | N/A | 2026-11-20 | 9 | simplify-2026 |
 | [Ralliant](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154) | Software Design Engineer Intern | Beaverton, OR | Summer 2027 | 2026-11-20 | 9 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Koch Industries](https://koch.avature.net/en_US/careers/JobDetail/198114) | Electrical Engineer Intern | Grafton, MA | N/A | 2026-11-20 | 9 | simplify-2026 |

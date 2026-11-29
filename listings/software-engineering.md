@@ -1,4 +1,4 @@
-# Software Engineering (1409)
+# Software Engineering (1408)
 
 [← back to index](../README.md)
 
@@ -101,7 +101,6 @@
 | [Calamos Investments](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487) | Information Technology Research Development Intern | Naperville, IL | N/A | 2026-11-20 | 9 | simplify-2026 |
 | [Calamos Investments](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=63353a2a-47a7-4b97-9015-c34af4213bcf) | Application Development Intern | Naperville, IL | Summer 2026 | 2026-11-20 | 9 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Calamos Investments](https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=d9cbb719-b68a-42b7-b40d-d8bf44caec64) | IT Architecture & Sales Systems Intern | Naperville, IL | N/A | 2026-11-20 | 9 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [MDA Space](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=67af442f-ca28-47b2-b86b-eaa3d5192fe0) | Engineering Student Intern - Python Test Data Processing | Sainte-Anne-de-Bellevue, QC, Canada | Winter 2027 | 2026-11-20 | 9 | simplify-2026 |
 | [Southwest Power Pool](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=51168e8a-cd42-4169-9c50-0019367a9d83) | Operations Developer Intern | Little Rock, AR | Summer 2027 | 2026-11-20 | 9 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://amazon.jobs/en/jobs/10610836/design-technologist-intern-fy2027-summer) | Design Technologist Intern | Seattle, WA, United States | Summer 2026 | 2026-11-20 | 9 | simplify-2026 |
 | [Baltimore Aircoil Company](https://recruiting2.ultipro.com/AMS1003AMSII/JobBoard/15976ef7-7f1f-4b2f-8a0c-0e0ac1193dd8/OpportunityDetail?opportunityId=8cf02ccb-59d2-4585-a3d9-4aee8218f42f) | HRIS Intern | Jessup, MD | N/A | 2026-11-20 | 9 | simplify-2026 |

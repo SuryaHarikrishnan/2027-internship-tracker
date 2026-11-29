@@ -12,7 +12,7 @@
 | [The Home Depot](https://go.vansh.nyc/1Lv) | Full Stack Software Developer Intern | Canada |  | 2026-11-27 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Ciena](https://go.vansh.nyc/1LK) | Automation Engineer Intern, Global Technical Support | Ottawa, Canada |  | 2026-11-27 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Axis Capital](https://go.vansh.nyc/1KI) | Data Engineer Co-op | Halifax, Canada |  | 2026-11-26 | 3 | vanshb03-2026, vanshb03-2027 |
-| [Wyvern](https://go.vansh.nyc/1M8) | Data Science Intern | Remote, Canada |  | 2026-11-26 | 3 | vanshb03-2026 |
+| [Wyvern](https://go.vansh.nyc/1M8) | Data Science Intern | Remote, Canada |  | 2026-11-26 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Clera](https://go.vansh.nyc/1Lw) | Product Engineer Intern, Mobile | United States |  | 2026-11-26 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Richmond National](https://go.vansh.nyc/1Lu) | Cyber Security Intern | Glen Allen, VA |  | 2026-11-26 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Siemens](https://go.vansh.nyc/1Ll) | Agentic Analytics & Data Intern | United States |  | 2026-11-26 | 3 | vanshb03-2026, vanshb03-2027 |

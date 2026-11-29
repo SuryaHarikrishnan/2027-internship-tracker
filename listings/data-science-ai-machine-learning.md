@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (1819)
+# Data Science, AI & Machine Learning (1818)
 
 [← back to index](../README.md)
 
@@ -685,7 +685,6 @@
 | [Samsung Research America](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8918278002) | Health AI Scholar Intern - Digital Health Algorithms Team | Mountain View, CA | Winter 2027 | 2026-10-27 | 33 | simplify-2026 |
 | [Hive Financial Systems](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007) | Analytics Intern | Atlanta, GA | Summer 2027 | 2026-10-27 | 33 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Atoms](https://job-boards.greenhouse.io/cssmerge/jobs/8919606002) | AI Research Intern | SF, Mountain View, CA | N/A | 2026-10-27 | 33 | simplify-2026 |
-| [EQT Corporation](https://job-boards.greenhouse.io/eqtcorporation/jobs/5462562008) | AI Intern | Remote in USA | N/A | 2026-10-27 | 33 | simplify-2026 |
 | [Lila Sciences](https://job-boards.greenhouse.io/lilasciences/jobs/4467398009) | Robot Perception & State Estimation Co-op | Cambridge, MA | Spring 2027 | 2026-10-27 | 33 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Saviynt](https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7/apply) | Research Scientist Intern | Milpitas, CA | Summer 2027 | 2026-10-27 | 33 | simplify-2026 |
 | [Toyota Research Institute](https://jobs.lever.co/tri/6f60ff79-c902-466a-912c-7ab849ce6424/apply) | Robotics Intern - Trustworthy Learning under Uncertainty | Los Altos, CA | Summer 2027 | 2026-10-27 | 33 | simplify-2026 |

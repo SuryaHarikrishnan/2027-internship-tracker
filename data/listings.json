@@ -39,7 +39,8 @@
     "is_visible": true,
     "season": "Winter",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -24651,7 +24652,7 @@
     "company_name": "MDA Space",
     "id": "5b561e45-7265-42fb-93ad-090440f9820b",
     "title": "Engineering Student Intern - PCB Design and Electronic Integration",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -24677,7 +24678,7 @@
     "company_name": "MDA Space",
     "id": "284cb7c3-3b6e-4bc3-8271-c566bcd82aa2",
     "title": "Engineering Student Intern - Python Test Data Processing",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -121043,7 +121044,7 @@
     "company_name": "EQT Corporation",
     "id": "018f57c0-2519-4072-80fe-679c055ee4d6",
     "title": "AI Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -201671,7 +201672,7 @@
     "company_name": "L3Harris Technologies",
     "id": "ba21bc92-2d44-433d-a0dc-0d5c254061c5",
     "title": "Product Management Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
