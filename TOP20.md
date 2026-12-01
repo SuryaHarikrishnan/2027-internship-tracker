@@ -8,9 +8,9 @@ Ranked by freshness + company tier + role category.
 
 | # | Company | Role | Location | Terms | Date Posted | Apply |
 |---|---|---|---|---|---|---|
-| 1 | **NVIDIA** | Hardware Applications Engineer Intern - Physical AI | Santa Clara, CA | Summer 2027 | 2026-11-30 (1d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
-| 2 | **Waymo** | Generative Sensor Simulation Intern - PhD | Mountain View, CA | Summer 2027 | 2026-11-30 (1d ago) | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8414710) |
-| 3 | **Meta** | Research Scientist Intern - Optical Metrology | Redmond, WA | N/A | 2026-11-30 (1d ago) | [Apply](https://www.metacareers.com/jobs/1454731929468335) |
+| 1 | **Meta** | Research Scientist Intern - Multimodal Agentic Post-Training | Menlo Park, CA, NYC | N/A | 2026-12-01 (0d ago) | [Apply](https://www.metacareers.com/jobs/4748097332169551) |
+| 2 | **NVIDIA** | Hardware Applications Engineer Intern - Physical AI | Santa Clara, CA | Summer 2027 | 2026-11-30 (1d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120) |
+| 3 | **Waymo** | Generative Sensor Simulation Intern - PhD | Mountain View, CA | Summer 2027 | 2026-11-30 (1d ago) | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8414710) |
 | 4 | **Amazon** | Software Developer Engineer Intern | San Jose, CA, San José Province, San José, Costa Rica | N/A | 2026-11-30 (1d ago) | [Apply](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) |
 | 5 | **Anduril** | Business Systems Engineer Intern, AES | Costa Mesa, CA |  | 2026-11-30 (1d ago) | [Apply](https://go.vansh.nyc/1Mt) |
 | 6 | **Datadog** | Research Science Intern | NYC | N/A | 2026-11-30 (1d ago) | [Apply](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) |
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (31d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-01 03:24 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-01 07:31 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
