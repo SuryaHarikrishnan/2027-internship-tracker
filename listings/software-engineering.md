@@ -1,9 +1,10 @@
-# Software Engineering (1381)
+# Software Engineering (1384)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [ByteDance](https://jobs.bytedance.com/en/position/7713877957139810613/detail) | Software Engineer Intern - CIS | San Jose, CA | Winter 2027 | 2026-12-01 | 0 | simplify-2026 |
 | [Uber Freight](https://job-boards.greenhouse.io/uberfreight/jobs/5476043008) | Software Engineer Intern - Summer 2027 | Chicago, IL | Summer 2027 | 2026-12-01 | 0 | simplify-2026 |
 | [University of Maine - Presque Isle](https://fa-ewca-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3420) | Programmer Intern | Maine | Spring 2027 | 2026-11-30 | 1 | simplify-2026 |
 | [Honeywell](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336) | Software Engineer Intern | Des Moines, IA | N/A | 2026-11-30 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -16,6 +17,7 @@
 | [KPMG](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) | AI Builder Intern/Co-op | Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada, Vancouver, BC, Canada | Summer 2027 | 2026-11-30 | 1 | simplify-2026 |
 | [Gusto](https://job-boards.greenhouse.io/gusto/jobs/8415853) | Software Engineer Intern | SF, NYC | Summer 2027 | 2026-11-30 | 1 | simplify-2026 |
 | [Nucor](https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?ats=successfactors) | Software Engineer Intern | Rock Hill, SC | N/A | 2026-11-30 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
+| [RaceTrac](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044) | Software Developer Intern | Atlanta, GA | Summer 2027 | 2026-11-30 | 1 | simplify-2026 |
 | [Stand Insurance](https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?embed=true) | Applied Science Software Engineer Intern | SF | Summer 2027 | 2026-11-30 | 1 | simplify-2026 |
 | [Signet Jewelers](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731) | Developer Intern | Dallas, TX | Summer 2027 | 2026-11-30 | 1 | simplify-2026 |
 | [Signet Jewelers](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1) | AWS Developer Intern | Dallas, TX | Summer 2027 | 2026-11-30 | 1 | simplify-2026 |
@@ -811,6 +813,7 @@
 | [Charter Manufacturing](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Manufacturing-Company-Inc---Mequon-WI/Digital-Integration-Intern--Year-Round-_R08129) | Digital Integration Intern | Mequon, WI | Summer 2027 | 2026-09-22 | 70 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [RTX](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-RI-PORTSMOUTH-PS1--1847-W-Main-Rd--NIMITZ-BLDG/Software-Engineering-Intern--Summer-2027-_01876065) | Software Engineer Intern | Portsmouth, RI | Summer 2027 | 2026-09-22 | 70 | simplify-2026 |
 | [Geneva Trading](https://job-boards.greenhouse.io/genevatrading/jobs/5242063007) | C++ Developer Intern | Chicago, IL | Summer 2026 | 2026-09-21 | 71 | simplify-2026 |
+| [Tyler Technologies](https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false) | Software Development Intern - Summer 2027 | Yarmouth, ME, Orono, ME, Falmouth, ME | Summer 2027 | 2026-09-21 | 71 | simplify-2026 |
 | [Tyler Technologies](https://jobs.jobvite.com/tylertech/job/oMAPAfwv?nl=1&nl=1&fr=false) | Software Development Intern - Summer 2027 | Plano, TX | Summer 2027 | 2026-09-21 | 71 | simplify-2026 |
 | [Rodan Energy Solutions](https://rodanenergysolutionsinc.applytojob.com/apply/CrbmvnkugD/AI-Solutions-Specialist-Coop-Student-Winter-2027) | AI Solutions Co-op | Mississauga, ON, Canada | Winter 2027 | 2026-09-21 | 71 | simplify-2026 |
 | [Macy's](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92293) | Summer Internship - Technology | Johns Creek, GA | Summer 2027 | 2026-09-21 | 71 | simplify-2026 |

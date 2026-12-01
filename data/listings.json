@@ -1,5 +1,259 @@
 [
   {
+    "date_updated": 1796116477,
+    "url": "https://go.vansh.nyc/1GU",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Nintendo",
+    "title": "IT Platform Engineer Intern",
+    "source": "vanshb03",
+    "id": "2281d7d1-7d3a-4472-9b3e-2910009d8422",
+    "date_posted": 1795392000,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796116088,
+    "url": "https://go.vansh.nyc/1Np",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Robinhood",
+    "title": "Software Engineering Intern, iOS",
+    "source": "vanshb03",
+    "id": "910d8bfd-571a-406b-bcf6-45d86c7191e5",
+    "date_posted": 1796112488,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796112925,
+    "url": "https://go.vansh.nyc/1Ad",
+    "locations": [
+      "Montreal, Canada",
+      "Toronto, Canada",
+      "New York, NY",
+      "Ottawa, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Shopify",
+    "title": "Data Intern",
+    "source": "vanshb03",
+    "id": "21d81279-a66a-4fee-b9eb-5108be8a9010",
+    "date_posted": 1794843089,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796112925,
+    "url": "https://go.vansh.nyc/1C1",
+    "locations": [
+      "Boston, MA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "State Street",
+    "title": "Data Scientist Intern",
+    "source": "vanshb03",
+    "id": "7af3dd1f-8a8c-448d-a258-ccbc7636f839",
+    "date_posted": 1794968211,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796112925,
+    "url": "https://go.vansh.nyc/1Iz",
+    "locations": [
+      "St. Louis, MO"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Ameren",
+    "title": "Robotics, AI, OT, Software Development Intern",
+    "source": "vanshb03",
+    "id": "7aa8b909-541f-4dfd-96ac-7ae4883cc892",
+    "date_posted": 1795552786,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796112678,
+    "url": "https://go.vansh.nyc/1No",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Microsoft",
+    "title": "Software Engineer Intern, Fullstack Product (Web + Services)",
+    "source": "vanshb03",
+    "id": "9de35d6e-69f0-45fb-998b-8da1d5d3c553",
+    "date_posted": 1796112000,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796112469,
+    "url": "https://go.vansh.nyc/1Nn",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Caterpillar",
+    "title": "Information Technology Intern",
+    "source": "vanshb03",
+    "id": "37835119-ba09-4119-b9b9-4b7d6e066fd4",
+    "date_posted": 1796110429,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "RaceTrac",
+    "id": "003e50e1-99c5-4dd0-abb1-52f05c2f640a",
+    "title": "Software Developer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796110946,
+    "date_posted": 1795996800,
+    "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Software-Development-Intern_R10021044",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "company_url": "https://simplify.jobs/c/RaceTrac",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "iHeartMedia",
+    "id": "78a35ded-3ce4-4799-b09c-79fef31c42f9",
+    "title": "Sales Research Insights Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796110023,
+    "date_posted": 1796083200,
+    "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/IHeartMedia",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "ByteDance",
+    "id": "8822c8c6-f61f-4478-974a-ecb7282600a0",
+    "title": "Software Engineer Intern - CIS",
+    "active": true,
+    "terms": [
+      "Winter 2027"
+    ],
+    "date_updated": 1796109691,
+    "date_posted": 1796109498,
+    "url": "https://jobs.bytedance.com/en/position/7713877957139810613/detail",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/ByteDance",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Portland State University Foundation",
+    "id": "dbdcd245-9d63-4800-9c5f-53b51808e606",
+    "title": "Data and Technology Assistant Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1796109527,
+    "date_posted": 1796109460,
+    "url": "https://psuf.bamboohr.com/careers/46/",
+    "locations": [
+      "Portland, OR"
+    ],
+    "company_url": "https://simplify.jobs/c/Portland-State-University-Foundation",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1796109287,
     "url": "https://go.vansh.nyc/ee",
     "locations": [
@@ -64,6 +318,33 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "GoFundMe",
+    "id": "26e14830-f390-43cd-894d-74a7084619f0",
+    "title": "Decision Science Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796108762,
+    "date_posted": 1796095319,
+    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
+    "locations": [
+      "SF"
+    ],
+    "company_url": "https://simplify.jobs/c/GoFundMe",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -9180,7 +9461,7 @@
     "company_name": "Sanofi",
     "id": "ffcd1dda-430c-4bac-a2d0-edc85a659fa6",
     "title": "NCES Statistician Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -11147,7 +11428,7 @@
     "company_name": "State Street",
     "id": "e9eb6d51-8c37-4196-9134-c0b9b44e674b",
     "title": "Data Scientist Intern - Data Scientist",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -11283,7 +11564,7 @@
     "company_name": "State Street",
     "id": "f51d810c-dbb6-4276-b0e4-4b178fbd4947",
     "title": "Quantitative Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -19356,27 +19637,6 @@
     ]
   },
   {
-    "date_updated": 1795562097,
-    "url": "https://go.vansh.nyc/1Iz",
-    "locations": [
-      "St. Louis, MO"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Ameren",
-    "title": "Robotics, AI, OT, Software Development Intern",
-    "source": "vanshb03",
-    "id": "7aa8b909-541f-4dfd-96ac-7ae4883cc892",
-    "date_posted": 1795552786,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "Sparksoft",
@@ -24055,27 +24315,6 @@
     "source": "vanshb03",
     "id": "7af1b32d-38ea-4b6f-bfb2-70614a556bbe",
     "date_posted": 1795449939,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1795451750,
-    "url": "https://go.vansh.nyc/1GU",
-    "locations": [
-      "Redmond, WA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Nintendo",
-    "title": "IT Platform Engineer Intern",
-    "source": "vanshb03",
-    "id": "2281d7d1-7d3a-4472-9b3e-2910009d8422",
-    "date_posted": 1795392000,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -39691,27 +39930,6 @@
     ]
   },
   {
-    "date_updated": 1794968229,
-    "url": "https://go.vansh.nyc/1C1",
-    "locations": [
-      "Boston, MA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "State Street",
-    "title": "Data Scientist Intern",
-    "source": "vanshb03",
-    "id": "7af3dd1f-8a8c-448d-a258-ccbc7636f839",
-    "date_posted": 1794968211,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "date_updated": 1794968228,
     "url": "https://go.vansh.nyc/1C0",
     "locations": [
@@ -44893,30 +45111,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Winter",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1794845144,
-    "url": "https://go.vansh.nyc/1Ad",
-    "locations": [
-      "Montreal, Canada",
-      "Toronto, Canada",
-      "New York, NY",
-      "Ottawa, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Shopify",
-    "title": "Data Intern",
-    "source": "vanshb03",
-    "id": "21d81279-a66a-4fee-b9eb-5108be8a9010",
-    "date_posted": 1794843089,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
@@ -116710,7 +116904,7 @@
     "company_name": "Indie",
     "id": "07aad510-60aa-4f59-a810-1efbb9d74d6f",
     "title": "Applications Software Developer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -221248,7 +221442,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -380252,7 +380446,7 @@
     "company_name": "TikTok",
     "id": "fec6fb73-1803-46db-9cba-34474df3c382",
     "title": "Applied Scientist Intern - Recommendation AI Lab",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -406981,7 +407175,7 @@
     "company_name": "ByteDance",
     "id": "f96f37aa-90f1-4570-b25c-870dcbcee499",
     "title": "Research Intern - AI/LLM Network",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],
@@ -407163,7 +407357,7 @@
     "company_name": "ByteDance",
     "id": "72a3e549-a2c0-4365-a2df-1210910b0451",
     "title": "Research Intern - AI/LLM Network",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],

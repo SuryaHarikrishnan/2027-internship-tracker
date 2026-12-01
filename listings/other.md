@@ -1,9 +1,12 @@
-# Other (1785)
+# Other (1784)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Robinhood](https://go.vansh.nyc/1Np) | Software Engineering Intern, iOS | Menlo Park, CA |  | 2026-12-01 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Microsoft](https://go.vansh.nyc/1No) | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA |  | 2026-12-01 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Caterpillar](https://go.vansh.nyc/1Nn) | Information Technology Intern | Nashville, TN |  | 2026-12-01 | 0 | vanshb03-2026, vanshb03-2027 |
 | [AutoNation](https://go.vansh.nyc/1Nm) | Security Architecture, Engineering and Operations Intern | United States |  | 2026-12-01 | 0 | vanshb03-2026, vanshb03-2027 |
 | [RaceTrac](https://go.vansh.nyc/1Nl) | Software Development Intern | Atlanta, GA |  | 2026-12-01 | 0 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/1Nj) | Software Engineer Intern, CIS | San Jose, CA |  | 2026-12-01 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -115,7 +118,6 @@
 | [SambaNova](https://go.vansh.nyc/1IR) | Runtime Engineer Intern | Austin, TX |  | 2026-11-24 | 7 | vanshb03-2026, vanshb03-2027 |
 | [Super](https://go.vansh.nyc/1IL) | Data Engineering Intern | Toronto, Canada |  | 2026-11-24 | 7 | vanshb03-2026, vanshb03-2027 |
 | [Apex Technology, Inc.](https://go.vansh.nyc/1It) | Software Engineer Intern, Test Automation | Los Angeles, CA |  | 2026-11-24 | 7 | vanshb03-2026, vanshb03-2027 |
-| [Ameren](https://go.vansh.nyc/1Iz) | Robotics, AI, OT, Software Development Intern | St. Louis, MO |  | 2026-11-24 | 7 | vanshb03-2026, vanshb03-2027 |
 | [National Interstate Insurance](https://go.vansh.nyc/1Iy) | Quality Assurance Intern | Cincinnati, OH |  | 2026-11-24 | 7 | vanshb03-2026, vanshb03-2027 |
 | [Kiewit](https://go.vansh.nyc/1Il) | Cloud Security Intern, Technology Group | Omaha, NE |  | 2026-11-24 | 7 | vanshb03-2026, vanshb03-2027 |
 | [NVIDIA](https://go.vansh.nyc/1Im) | Developer Technology Intern, AI | Santa Clara, CA |  | 2026-11-24 | 7 | vanshb03-2026, vanshb03-2027 |
@@ -185,7 +187,6 @@
 | [ManTech](https://go.vansh.nyc/1H5) | CNO Developer Intern | Remote, United States |  | 2026-11-23 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Garmin](https://go.vansh.nyc/1GZ) | Software Engineering Intern | Louisville, CO |  | 2026-11-23 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Garmin](https://go.vansh.nyc/1H0) | Software Engineer Intern, Aviation Web Development | Middlebury, CT |  | 2026-11-23 | 8 | vanshb03-2026, vanshb03-2027 |
-| [Nintendo](https://go.vansh.nyc/1GU) | IT Platform Engineer Intern | Redmond, WA |  | 2026-11-23 | 8 | vanshb03-2026, vanshb03-2027 |
 | [CesiumAstro](https://go.vansh.nyc/1GQ) | Software Engineering Intern | Austin, TX |  | 2026-11-23 | 8 | vanshb03-2026, vanshb03-2027 |
 | [CAS](https://go.vansh.nyc/1GH) | Technology Intern, Development Operations | Columbus, OH |  | 2026-11-23 | 8 | vanshb03-2026, vanshb03-2027 |
 | [MDA](https://go.vansh.nyc/1GI) | Junior Security Administrator Intern | Sainte-Anne-de-Bellevue, Canada |  | 2026-11-23 | 8 | vanshb03-2026, vanshb03-2027 |
@@ -315,7 +316,6 @@
 | [KLA](https://go.vansh.nyc/1EB) | Software Applications Engineering Intern | Milpitas, CA |  | 2026-11-18 | 13 | vanshb03-2026, vanshb03-2027 |
 | [National Interstate Insurance](https://go.vansh.nyc/1Ek) | Data Engineer Developer Intern | Cincinnati, OH |  | 2026-11-18 | 13 | vanshb03-2026, vanshb03-2027 |
 | [Airbnb](https://go.vansh.nyc/1C6) | Software Engineering Intern | San Francisco, CA |  | 2026-11-18 | 13 | vanshb03-2026, vanshb03-2027 |
-| [State Street](https://go.vansh.nyc/1C1) | Data Scientist Intern | Boston, MA |  | 2026-11-18 | 13 | vanshb03-2026, vanshb03-2027 |
 | [State Street](https://go.vansh.nyc/1C0) | Software Engineering Intern | Quincy, MA |  | 2026-11-18 | 13 | vanshb03-2026, vanshb03-2027 |
 | [State Street](https://go.vansh.nyc/1La) | Software Engineer Intern, Integration Services | Quincy, MA |  | 2026-11-18 | 13 | vanshb03-2026, vanshb03-2027 |
 | [Mom's Meals](https://go.vansh.nyc/1Fk) | Software Quality Assurance (QA) Intern | Ankeny, IA |  | 2026-11-18 | 13 | vanshb03-2026, vanshb03-2027 |
@@ -360,7 +360,6 @@
 | [M3 USA](https://go.vansh.nyc/1An) | Quality Engineering Intern, SDET | Lawrenceville, GA |  | 2026-11-16 | 15 | vanshb03-2026, vanshb03-2027 |
 | [Schonfeld](https://go.vansh.nyc/1Aj) | Cybersecurity Operations Intern | New York, NY |  | 2026-11-16 | 15 | vanshb03-2026, vanshb03-2027 |
 | [i3](https://go.vansh.nyc/1Af) | Embedded Systems Reverse Engineer Intern | Washington, DC |  | 2026-11-16 | 15 | vanshb03-2026, vanshb03-2027 |
-| [Shopify](https://go.vansh.nyc/1Ad) | Data Intern | Montreal, Canada, Toronto, Canada, New York, NY, Ottawa, Canada |  | 2026-11-16 | 15 | vanshb03-2026, vanshb03-2027 |
 | [Boston Scientific](https://go.vansh.nyc/1A8) | AI Engineering Intern, Generative and Agentic AI | Marlborough, MA |  | 2026-11-16 | 15 | vanshb03-2026, vanshb03-2027 |
 | [Octaura](https://go.vansh.nyc/1A6) | Data Engineer Intern | New York, NY |  | 2026-11-16 | 15 | vanshb03-2026, vanshb03-2027 |
 | [ICONIQ Capital](https://go.vansh.nyc/1KO) | Data & Analytics Intern | New York, NY |  | 2026-11-16 | 15 | vanshb03-2026, vanshb03-2027 |
