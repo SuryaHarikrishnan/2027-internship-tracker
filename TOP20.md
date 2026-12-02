@@ -8,10 +8,10 @@ Ranked by freshness + company tier + role category.
 
 | # | Company | Role | Location | Terms | Date Posted | Apply |
 |---|---|---|---|---|---|---|
-| 1 | **Tesla** | Hardware Validation Engineer Intern | Palo Alto, CA | Summer 2027 | 2026-12-02 (0d ago) | [Apply](https://www.tesla.com/careers/search/job/291638) |
-| 2 | **Microsoft** | Research Intern - AI-Assisted Hardware Design and Security | Redmond, WA | N/A | 2026-12-02 (0d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113289) |
-| 3 | **NVIDIA** | Deep Learning Software Engineer Intern | Toronto, Canada, Remote, Canada |  | 2026-12-01 (1d ago) | [Apply](https://go.vansh.nyc/1Pe) |
-| 4 | **Apple** | Machine Learning Research Intern - Science of Training | Cambridge, UK | Spring 2027 | 2026-12-01 (1d ago) | [Apply](https://jobs.apple.com/en-us/details/200697050) |
+| 1 | **Apple** | Adaptive Modeling Speech Intern | Cambridge, UK | N/A | 2026-12-02 (0d ago) | [Apply](https://jobs.apple.com/en-us/details/200697450) |
+| 2 | **Tesla** | Hardware Validation Engineer Intern | Palo Alto, CA | Summer 2027 | 2026-12-02 (0d ago) | [Apply](https://www.tesla.com/careers/search/job/291638) |
+| 3 | **Microsoft** | Research Intern - AI-Assisted Hardware Design and Security | Redmond, WA | N/A | 2026-12-02 (0d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557113289) |
+| 4 | **NVIDIA** | Deep Learning Software Engineer Intern | Toronto, Canada, Remote, Canada |  | 2026-12-01 (1d ago) | [Apply](https://go.vansh.nyc/1Pe) |
 | 5 | **Meta** | Research Scientist Intern - Applied Perception Science | Redmond, WA | N/A | 2026-12-01 (1d ago) | [Apply](https://www.metacareers.com/jobs/1416472113892601) |
 | 6 | **Anduril** | Optical Engineer Intern | Waltham, MA, Boulder, CO | Summer 2027 | 2026-12-01 (1d ago) | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
 | 7 | **Adobe** | Product Manager Intern - Adobe.com - AI Acquisition Growth | SF, San Jose, CA | Summer 2027 | 2026-12-01 (1d ago) | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408) |
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (32d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-02 14:19 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-02 16:41 UTC — rankings update with each refresh. See [README](README.md) for all listings.*

@@ -1,4 +1,4 @@
-# Other (1842)
+# Other (1843)
 
 [← back to index](../README.md)
 
@@ -11,12 +11,14 @@
 | [Royal Electric Company](https://go.vansh.nyc/1OK) | Cybersecurity Intern | Sacramento, CA |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Disney](https://go.vansh.nyc/1OE) | Software Engineering Intern | Orlando, FL, Glendale, CA |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Rivian](https://go.vansh.nyc/1OF) | FPGA Design Intern | Champaign, IL |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Emerson Electric](https://go.vansh.nyc/1Pi) | Hardware Engineering Intern, Digital | Austin, TX |  | 2026-12-02 | 0 | vanshb03-2026 |
 | [Klick](https://go.vansh.nyc/1OL) | Associate Data Solutions Consultant Intern | Toronto, Canada |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Intuitive](https://go.vansh.nyc/1OC) | Data Science & Analytics Engineering Intern | Sunnyvale, CA |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Intuitive](https://go.vansh.nyc/1OD) | AI Solutions Engineering Intern, Global Operations | Sunnyvale, CA |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Samsung Semiconductor](https://go.vansh.nyc/1Oz) | AI Storage Systems Engineering Intern | San Jose, CA |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Intuitive](https://go.vansh.nyc/1OA) | Software Engineering Intern | Sunnyvale, CA |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Intuitive](https://go.vansh.nyc/1OB) | Embedded Software Engineering Intern | Sunnyvale, CA |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Gd Ais](https://go.vansh.nyc/1Pj) | Network Developer Intern | Scottsdale, AZ |  | 2026-12-02 | 0 | vanshb03-2026 |
 | [Vibrantz Technologies](https://go.vansh.nyc/1Pb) | Business Intelligence Intern | Houston, TX |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Bose](https://go.vansh.nyc/1Pc) | Data Science Co-op, NLP & GenAI | Framingham, MA, Atlanta, GA |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
 | [GIRO](https://go.vansh.nyc/1Pa) | Software Development and Artificial Intelligence Intern | Montreal, Canada |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -48,7 +50,6 @@
 | [Kudu Dynamics](https://go.vansh.nyc/1Oa) | Aviation Software Engineer Intern | Huntsville, AL |  | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Magna](https://go.vansh.nyc/1Ob) | AI Vision & Machine Learning Co-op | Brampton, Canada |  | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Motorola](https://go.vansh.nyc/1Oc) | SOC Analyst Intern | San Antonio, TX |  | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
-| [Tensordyne](https://go.vansh.nyc/1Ot) | System Software Intern, Embedded | Sunnyvale, CA |  | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Centene Corporation](https://go.vansh.nyc/1O3) | Undergraduate Software Engineer Intern | Remote, United States |  | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Centene Corporation](https://go.vansh.nyc/1O4) | Undergraduate Security Engineering Intern, AI & Automation | Remote, United States |  | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Simons Foundation](https://go.vansh.nyc/1O5) | HPC Benchmarking Intern | New York, NY |  | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
