@@ -1,9 +1,10 @@
-# Quantitative Finance (195)
+# Quantitative Finance (196)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Vanguard](https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Investment-Management-Fintech-Strategies--IMFS--Internship_183331) | Investment Management Fintech Strategies Intern | Malvern, PA | N/A | 2026-12-01 | 1 | simplify-2026 |
 | [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735) | Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations | Boston, MA | Summer 2027 | 2026-12-01 | 1 | simplify-2026 |
 | [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Interest-Rate-Risk-Internship---Summer-2027_R-801738) | Enterprise Risk Management – Interest Rate Risk Intern | Boston, MA | Summer 2027 | 2026-12-01 | 1 | simplify-2026 |
 | [Washington Nationals](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72) | Major League Operations Intern | Washington, DC | Summer 2027 | 2026-11-30 | 2 | simplify-2026 |
