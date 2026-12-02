@@ -1,4 +1,4 @@
-# Hardware Engineering (849)
+# Hardware Engineering (848)
 
 [← back to index](../README.md)
 
@@ -133,7 +133,6 @@
 | [Texas Instruments](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319) | Analog IC Design Engineer Intern - AI/ML | Dallas, TX | N/A | 2026-11-17 | 15 | simplify-2026 |
 | [Lightmatter](https://boards.greenhouse.io/lightmatter/jobs/5474690008) | Product & Test Engineering Intern | Mountain View, CA | Summer 2027 | 2026-11-17 | 15 | simplify-2026 |
 | [Deeplocal](https://job-boards.greenhouse.io/deeplocal/jobs/8395842) | Engineering Intern | Pittsburgh, PA | Summer 2027 | 2026-11-17 | 15 | simplify-2026 |
-| [Amazon](https://amazon.jobs/en/jobs/10606931/ring-asic-dv-engineer-intern) | ASIC Design Verification Engineer Intern | Cambridge, UK | N/A | 2026-11-17 | 15 | simplify-2026 |
 | [Rivian](https://careers.rivian.com/jobs/36514?icims=1&lang=en-us) | ADAS HW Systems Validation Intern - ADAS HW Systems Validation | Champaign, IL | Spring 2027 | 2026-11-17 | 15 | simplify-2026 |
 | [Canyon AeroConnect](https://canyonaeroconnect.bamboohr.com/careers/165/) | Electrical Engineer Intern | Prescott, AZ | N/A | 2026-11-17 | 15 | simplify-2026 |
 | [Canyon AeroConnect](https://canyonaeroconnect.bamboohr.com/careers/166/) | Test Engineer Intern | Prescott, AZ | N/A | 2026-11-17 | 15 | simplify-2026 |

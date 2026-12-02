@@ -1,5 +1,98 @@
 [
   {
+    "date_updated": 1796218950,
+    "url": "https://go.vansh.nyc/1O0",
+    "locations": [
+      "Kitchener, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Ricoh",
+    "title": "Software Developer Co-op",
+    "source": "vanshb03",
+    "id": "c4980dff-da6a-413a-9656-704dc35821c6",
+    "date_posted": 1796083200,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Flexion Robotics",
+    "id": "4119cc71-3201-4ac5-9551-800bda42bc8b",
+    "title": "Research Intern - World Representations",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1796218758,
+    "date_posted": 1796216165,
+    "url": "https://apply.workable.com/flexion-robotics/j/41D551E5FD/apply",
+    "locations": [
+      "SF",
+      "Z\u00fcrich, Switzerland"
+    ],
+    "company_url": "https://simplify.jobs/c/Flexion-Robotics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1796216878,
+    "url": "https://go.vansh.nyc/1Pf",
+    "locations": [
+      "Indianapolis, IN",
+      "Boston, MA",
+      "Kenosha, WI"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Eli Lilly and Company",
+    "title": "Technology Intern",
+    "source": "vanshb03",
+    "id": "27d19bbe-4cb0-493a-ac26-6adb906c5f67",
+    "date_posted": 1796206080,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796216878,
+    "url": "https://go.vansh.nyc/1Pg",
+    "locations": [
+      "Indianapolis, IN"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Eli Lilly and Company",
+    "title": "Customer Insights & Analytics Data Engineering Intern",
+    "source": "vanshb03",
+    "id": "5460bc2a-41a1-42e7-8fed-db398827c948",
+    "date_posted": 1796206080,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1796206028,
     "url": "https://go.vansh.nyc/1Pe",
     "locations": [
@@ -4630,27 +4723,6 @@
     "source": "vanshb03",
     "id": "106cd4a6-03be-43d8-b43f-48655a7c5711",
     "date_posted": 1795713816,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Winter",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1796159700,
-    "url": "https://go.vansh.nyc/1O0",
-    "locations": [
-      "Kitchener, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Ricoh",
-    "title": "Software Developer Co-op",
-    "source": "vanshb03",
-    "id": "c4980dff-da6a-413a-9656-704dc35821c6",
-    "date_posted": 1796083200,
     "company_url": "",
     "is_visible": true,
     "season": "Winter",
@@ -18734,7 +18806,7 @@
     "company_name": "Apple",
     "id": "4817c149-ca7d-47b8-b5d6-7a36ddf722a3",
     "title": "Software Engineer Interview Intern - Apple Services",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -47540,7 +47612,7 @@
     "company_name": "Amazon",
     "id": "3d381561-5185-4f99-9edc-b39a9744f1aa",
     "title": "ASIC Design Verification Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -87930,7 +88002,7 @@
     "company_name": "Nooks",
     "id": "cfd26574-5efc-4bbd-b6de-4bb2f99e75dd",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -148888,7 +148960,7 @@
     "company_name": "NatWest Group",
     "id": "eb493015-e9fd-4f89-a4fa-3a1e85c4759a",
     "title": "Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -156458,7 +156530,7 @@
     "company_name": "Apple",
     "id": "f0c77c3d-ac7c-476b-b0dc-7d681b3ab21f",
     "title": "Compiler Engineering Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -162763,7 +162835,7 @@
     "company_name": "SpAItial",
     "id": "0e636bf2-1fa3-4d8c-bdba-8a04ae7b2206",
     "title": "Research Intern - 3D World Models",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -226690,7 +226762,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -242449,7 +242521,7 @@
     "company_name": "APEX Analytix",
     "id": "ca1230ad-cc73-4cd9-a19a-9bfc1d42fb23",
     "title": "Data Science Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -421525,84 +421597,6 @@
   },
   {
     "date_updated": 1779698795,
-    "sponsorship": "Other",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://priscorp.applicantpro.com/jobs/4042721",
-    "company_name": "Preferred Risk Insurance Services",
-    "title": "Internship: Full Stack Developer (Java)",
-    "locations": [
-      "Bedford Park, IL"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "DereC4",
-    "id": "0ee1534d-c77f-46cb-b0ea-45fd8b3d4796",
-    "date_posted": 1775477807,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1779698795,
-    "sponsorship": "Other",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://priscorp.applicantpro.com/jobs/4042878",
-    "company_name": "Preferred Risk Insurance Services",
-    "title": "Internship: Full Stack Developer (C# .Net Core and React)",
-    "locations": [
-      "Bedford Park, IL"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "DereC4",
-    "id": "d2770c4d-6372-4b0f-be1c-8e8ef4bafa76",
-    "date_posted": 1775477887,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1779698795,
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://jobs.dayforcehcm.com/en-US/texasfarm/CANDIDATEPORTAL/jobs/634",
-    "company_name": "Texas Farm Bureau Casualty Insurance Company",
-    "title": "Software Developer Intern",
-    "locations": [
-      "Waco, TX"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "DereC4",
-    "id": "5f2ef691-3a2c-45ed-acd4-7eb201abafea",
-    "date_posted": 1775479562,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1779698795,
     "sponsorship": "Does Not Offer Sponsorship",
     "active": false,
     "degrees": [
@@ -423239,6 +423233,27 @@
     "date_posted": 1771535811,
     "company_url": "",
     "is_visible": true,
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1779482385,
+    "url": "https://go.vansh.nyc/1B",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Cartesian",
+    "title": "Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "8aa4ec46-d9a3-4c87-a8ee-1b54d784d32b",
+    "date_posted": 1776727676,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Fall",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
@@ -435128,35 +435143,6 @@
     "degrees": [
       "Bachelor's"
     ],
-    "url": "https://job-boards.greenhouse.io/cartesiansystems/jobs/4201825009",
-    "company_name": "Cartesian",
-    "title": "Software Engineering Intern",
-    "locations": [
-      "Cambridge, MA"
-    ],
-    "terms": [
-      "Summer 2026",
-      "Fall 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "DereC4",
-    "id": "b63f589c-9307-47b6-8a01-29d64c687d41",
-    "date_posted": 1775479638,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026",
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1778679388,
-    "sponsorship": "Other",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
     "url": "https://jbb.applytojob.com/apply/SCtkdVCvur/Software-Engineering-Intern",
     "company_name": "JB&B",
     "title": "Software Engineering Intern",
@@ -440282,32 +440268,6 @@
     "source": "AlmondCroffle",
     "id": "208b5435-9c9d-4ee0-becd-6a2fb1192865",
     "date_posted": 1778158094,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1778157806,
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://careers-se.icims.com/jobs/111032/embedded-sw-fw-engineering-intern/job",
-    "company_name": "Schneider Electric",
-    "title": "Embedded SW/FW Engineering Intern",
-    "locations": [
-      "Andover, MA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "DereC4",
-    "id": "5aa0ed3f-ab50-443b-9db1-9120f9e7d8d5",
-    "date_posted": 1775480039,
     "company_url": "",
     "is_visible": true,
     "_sources": [
@@ -452938,32 +452898,6 @@
       "Bachelor's",
       "Master's"
     ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1777381408,
-    "sponsorship": "Other",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://jobs.lever.co/alltrails/f934fba7-5159-4dab-a6ff-8cbda90579dd",
-    "company_name": "AllTrails",
-    "title": "Android Engineer Intern, Disco",
-    "locations": [
-      "Remote in US"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "DereC4",
-    "id": "99d82318-1b9f-4e6c-8aea-5da1b48f7cc5",
-    "date_posted": 1775479145,
-    "company_url": "",
-    "is_visible": true,
     "_sources": [
       "simplify-2026"
     ]
@@ -466104,58 +466038,6 @@
   },
   {
     "date_updated": 1776440234,
-    "sponsorship": "Other",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://jobs.lever.co/alltrails/431d989a-3c29-4a15-a869-fc0a2e3f6043",
-    "company_name": "AllTrails",
-    "title": "Android Engineer Intern, Core",
-    "locations": [
-      "Remote in US"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "DereC4",
-    "id": "9583a31c-c492-416d-a235-fc66be2612e5",
-    "date_posted": 1775479202,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1776440234,
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://jobs.gem.com/albacore/am9icG9zdDo0W8STbXMq8F9HcjJ8m7yZ",
-    "company_name": "Albacore",
-    "title": "Software Engineering Intern",
-    "locations": [
-      "Philadelphia, PA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "DereC4",
-    "id": "98babda2-eed7-4c52-835b-1fcd1d4d5594",
-    "date_posted": 1775479783,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1776440234,
     "sponsorship": "U.S. Citizenship is Required",
     "active": false,
     "degrees": [
@@ -476082,32 +475964,6 @@
     ]
   },
   {
-    "date_updated": 1775834862,
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": false,
-    "degrees": [
-      "Master's"
-    ],
-    "url": "https://jobs.lever.co/alltrails/83007ddb-703c-4dc6-a80a-09c379efdf7c",
-    "company_name": "AllTrails",
-    "title": "iOS Engineer Graduate Intern, Growth",
-    "locations": [
-      "Remote in US"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "DereC4",
-    "id": "f9ec0908-7681-4048-bcea-58847222d0b9",
-    "date_posted": 1775480146,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "Octopus Energy",
@@ -485193,84 +485049,6 @@
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "University of Virginia",
-    "id": "3e05ba21-dfb7-4545-9f4c-cb1ec8241137",
-    "title": "Data Engineering Student Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1775484182,
-    "date_posted": 1775484093,
-    "url": "https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Data-Engineering-Student-Intern--Student-Wage-_R0082207",
-    "locations": [
-      "Charlottesville, VA"
-    ],
-    "company_url": "https://simplify.jobs/c/University-Of-Virginia",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1775478975,
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": true,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://ats.rippling.com/omnis-corporation/jobs/e389ff2d-5be5-4571-8cc1-f361a139b753",
-    "company_name": "Omnis",
-    "title": "Software Engineering Internship/Co-Op",
-    "locations": [
-      "Venice, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "DereC4",
-    "id": "2547b989-7e3c-4396-91bc-44de4e601bc7",
-    "date_posted": 1775478975,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1775478019,
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": true,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://careers.veeva.com/job/4df9c2ca-d702-4d41-af82-290deff66564/intern-software-engineer-summer-2026-pleasanton-ca/",
-    "company_name": "Veeva",
-    "title": "Intern Software Engineer",
-    "locations": [
-      "Pleasanton, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "DereC4",
-    "id": "d07dc6c0-69ed-42e6-a0f0-732bbe5b72fc",
-    "date_posted": 1775478019,
-    "company_url": "",
-    "is_visible": true,
     "_sources": [
       "simplify-2026"
     ]

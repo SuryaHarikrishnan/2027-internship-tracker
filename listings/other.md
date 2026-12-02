@@ -1,9 +1,11 @@
-# Other (1841)
+# Other (1842)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Eli Lilly and Company](https://go.vansh.nyc/1Pf) | Technology Intern | Indianapolis, IN, Boston, MA, Kenosha, WI |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Eli Lilly and Company](https://go.vansh.nyc/1Pg) | Customer Insights & Analytics Data Engineering Intern | Indianapolis, IN |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Celestica](https://go.vansh.nyc/1OM) | Development Engineer Intern | Austin, TX |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Bank of China USA](https://go.vansh.nyc/1ON) | Information/Cybersecurity Intern, ADC/RSD | New York, NY |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Royal Electric Company](https://go.vansh.nyc/1OK) | Cybersecurity Intern | Sacramento, CA |  | 2026-12-02 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -81,7 +83,6 @@
 | [S&P Global](https://go.vansh.nyc/1Oy) | Index Design Intern | Dallas, TX |  | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Sundt](https://go.vansh.nyc/1Ol) | Support Group Intern, Data Engineering | Tempe, AZ |  | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Centene Corporation](https://go.vansh.nyc/1Oe) | Pharmacy Services Data Analytics Intern | United States |  | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
-| [Ricoh](https://go.vansh.nyc/1O0) | Software Developer Co-op | Kitchener, Canada |  | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Oceaneering](https://go.vansh.nyc/1NK) | Software Engineering Intern | Hanover, MD |  | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [State Street](https://go.vansh.nyc/1NA) | Enterprise Risk Management Intern, Centralized Modeling, Analytics and Operations | Boston, MA |  | 2026-12-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [University of Maine - Presque Isle](https://go.vansh.nyc/1N6) | Programmer Intern | United States |  | 2026-11-30 | 2 | vanshb03-2026, vanshb03-2027 |
