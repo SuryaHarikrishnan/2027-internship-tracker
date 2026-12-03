@@ -1,4 +1,4 @@
-# Hardware Engineering (840)
+# Hardware Engineering (839)
 
 [← back to index](../README.md)
 
@@ -47,7 +47,6 @@
 | [General Dynamics Mission Systems](https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false) | Electrical Design Engineer-Hardware Intern | Pittsfield, MA | N/A | 2026-11-28 | 5 | simplify-2026 |
 | [Semtech](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737) | Test Engineer Intern | Bristol, UK | Summer 2027 | 2026-11-27 | 6 | simplify-2026 |
 | [PQShield](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) | Hardware Engineer Intern - Placement Year | Oxford, UK | Summer 2027 | 2026-11-26 | 7 | simplify-2026 |
-| [AMD](https://careers.amd.com/jobs/102333?icims=1&lang=en-us) | Hardware Engineering Intern | Belfast, UK | Summer 2027 | 2026-11-26 | 7 | simplify-2026 |
 | [Acuity](https://careers.acuityinc.com/job/Decatur-Engineering-Intern-Labs-GA-30035/1453809400/?ats=successfactors) | Engineering Intern - Labs | Decatur, GA | Summer 2026 | 2026-11-25 | 8 | simplify-2026 |
 | [Honeywell](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160378) | Electrical Engineer Intern | Luton, UK | N/A | 2026-11-25 | 8 | simplify-2026 |
 | [SambaNova Systems](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271345004) | DFT Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 | 2026-11-25 | 8 | simplify-2026 |
