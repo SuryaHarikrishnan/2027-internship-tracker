@@ -1,4 +1,4 @@
-# Hardware Engineering (833)
+# Hardware Engineering (832)
 
 [← back to index](../README.md)
 
@@ -115,7 +115,6 @@
 | [Lightmatter](https://boards.greenhouse.io/lightmatter/jobs/5473832008) | Silicon Validation & Test Automation Intern | Mountain View, CA | Summer 2027 | 2026-11-19 | 14 | simplify-2026 |
 | [V2X](https://careers.gov2x.com/jobs/63954?icims=1&lang=en-us) | Electrical Engineer Production Support Intern | Indianapolis, IN | Summer 2027 | 2026-11-19 | 14 | simplify-2026 |
 | [L3Harris Technologies](https://jobs.l3harris.com/job/Rochester-Associate,-Optical-Engineer-NY-14606/1422807100/?ats=successfactors) | Associate Optical Engineer Intern | Rochester, NY | N/A | 2026-11-19 | 14 | simplify-2026 |
-| [Scout Space](https://job-boards.greenhouse.io/scoutspace/jobs/5489232008) | Embedded Firmware Engineer Intern | Reston, VA | Summer 2027 | 2026-11-19 | 14 | simplify-2026 |
 | [MSA Safety](https://careers.msasafety.com/jobs/10586?icims=1&lang=en-us) | Electrical Engineering Intern/Co-op | Cranberry Township, PA | Summer 2027 | 2026-11-19 | 14 | simplify-2026 |
 | [Eridu AI](https://ats.rippling.com/eridu-ai/jobs/681e2e82-20b9-4145-b235-38196a64097f) | ASIC Architecture Intern | Saratoga, CA | N/A | 2026-11-19 | 14 | simplify-2026 |
 | [Intel](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Semiconductor-Device-Modeling-Intern_JR0289406) | Semiconductor Device Modeling PhD Intern | Hillsboro, OR | N/A | 2026-11-19 | 14 | simplify-2026 |

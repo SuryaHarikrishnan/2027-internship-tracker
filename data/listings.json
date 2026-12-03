@@ -1,5 +1,133 @@
 [
   {
+    "date_updated": 1796334025,
+    "url": "https://go.vansh.nyc/1ux",
+    "locations": [
+      "Vienna, VA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Navy Federal",
+    "title": "Associate Data Scientist Intern",
+    "source": "vanshb03",
+    "id": "13b29357-a7a9-4adb-9977-8687dd2a79b9",
+    "date_posted": 1788912000,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796334025,
+    "url": "https://go.vansh.nyc/1CQ",
+    "locations": [
+      "Reston, VA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Scout Space",
+    "title": "Computer Vision Engineer Intern, AI/ML",
+    "source": "vanshb03",
+    "id": "4ef3d500-94f8-4e07-a2f8-06c6f977e774",
+    "date_posted": 1795086663,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796332404,
+    "url": "https://go.vansh.nyc/17r",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Amazon",
+    "title": "Software Development Engineer Intern, Robotics",
+    "source": "vanshb03",
+    "id": "a344b998-4820-41aa-aee6-42ae9b98814e",
+    "date_posted": 1764720000,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796332404,
+    "url": "https://go.vansh.nyc/1CU",
+    "locations": [
+      "Reston, VA",
+      "Remote",
+      "United States"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": false,
+    "company_name": "Scout Space",
+    "title": "Embedded Firmware Engineering Intern",
+    "source": "vanshb03",
+    "id": "70ca090b-486c-46d4-a92b-e2f167c3d4c0",
+    "date_posted": 1795046400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796332310,
+    "url": "https://go.vansh.nyc/1RF",
+    "locations": [
+      "Eden Prairie, MN"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "STARKEY DE M\u00c9XICO S.A. DE C.V.",
+    "title": "Systems Engineering Intern",
+    "source": "vanshb03",
+    "id": "33f23b81-fa5c-453b-afc8-a627ef11b06a",
+    "date_posted": 1796332238,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796332210,
+    "url": "https://go.vansh.nyc/1RE",
+    "locations": [
+      "Austin, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Vertiv",
+    "title": "Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "7ce10688-d82f-498c-8432-a59160bab8d9",
+    "date_posted": 1796256610,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1796330469,
     "url": "https://go.vansh.nyc/1RC",
     "locations": [
@@ -18915,7 +19043,7 @@
     "company_name": "Motorola Solutions",
     "id": "02188847-698e-475f-b547-99379addbfe8",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -19202,7 +19330,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -47043,7 +47173,7 @@
     "company_name": "Scout Space",
     "id": "13c833d6-f1c2-40e7-aa7c-c3c48b43f398",
     "title": "Embedded Firmware Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -48374,29 +48504,6 @@
     ]
   },
   {
-    "date_updated": 1795112042,
-    "url": "https://go.vansh.nyc/1CU",
-    "locations": [
-      "Reston, VA",
-      "Remote",
-      "United States"
-    ],
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": true,
-    "company_name": "Scout Space",
-    "title": "Embedded Firmware Engineering Intern",
-    "source": "vanshb03",
-    "id": "70ca090b-486c-46d4-a92b-e2f167c3d4c0",
-    "date_posted": 1795046400,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "date_updated": 1795110410,
     "url": "https://go.vansh.nyc/44",
     "locations": [
@@ -48558,27 +48665,6 @@
     ],
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1795102580,
-    "url": "https://go.vansh.nyc/1CQ",
-    "locations": [
-      "Reston, VA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Scout Space",
-    "title": "Computer Vision Engineer Intern, AI/ML",
-    "source": "vanshb03",
-    "id": "4ef3d500-94f8-4e07-a2f8-06c6f977e774",
-    "date_posted": 1795086663,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -73443,27 +73529,6 @@
     ],
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1794384470,
-    "url": "https://go.vansh.nyc/1ux",
-    "locations": [
-      "Vienna, VA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Navy Federal",
-    "title": "Associate Data Scientist Intern",
-    "source": "vanshb03",
-    "id": "13b29357-a7a9-4adb-9977-8687dd2a79b9",
-    "date_posted": 1788912000,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -112120,27 +112185,6 @@
     "degrees": [],
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1793526799,
-    "url": "https://go.vansh.nyc/17r",
-    "locations": [
-      "Toronto, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Amazon",
-    "title": "Software Development Engineer Intern, Robotics",
-    "source": "vanshb03",
-    "id": "a344b998-4820-41aa-aee6-42ae9b98814e",
-    "date_posted": 1764720000,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -271547,7 +271591,7 @@
     "company_name": "Garmin",
     "id": "1497b24b-487f-4977-a5ba-8c56c2ffb099",
     "title": "Software Engineer Intern - Real Time Aviation Data",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -306901,7 +306945,7 @@
     "company_name": "Booz Allen",
     "id": "183e5059-a65a-4031-89cb-16f14f42f6f0",
     "title": "Data Scientist Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -308520,7 +308564,7 @@
     "company_name": "Booz Allen",
     "id": "0e9bb9cd-7dee-4ce0-a479-654d1552f1bc",
     "title": "Systems Engineer Intern - University",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -318523,7 +318567,7 @@
     "company_name": "Booz Allen",
     "id": "1253e2b5-8a22-4c0e-bcd9-e44d32ecfc90",
     "title": "Software Developer Intern - University",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -318549,7 +318593,7 @@
     "company_name": "Booz Allen",
     "id": "0b789ff7-5e0b-41ba-98b2-35370afdd223",
     "title": "Software Developer Intern - University",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
