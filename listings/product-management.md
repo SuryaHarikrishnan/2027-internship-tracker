@@ -10,6 +10,7 @@
 | [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794) | Liquidity Product Intern - Liquidity Product Team | Boston, MA | Summer 2027 | 2026-12-02 | 1 | simplify-2026 |
 | [Arch Capital Group](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) | Digital Product Management Intern | Greensboro, NC | Summer 2027 | 2026-12-02 | 1 | simplify-2026 |
 | [Podium](https://job-boards.greenhouse.io/podium81/jobs/8395930) | Product Intern | Lehi, UT | Spring 2027, Summer 2027 | 2026-12-01 | 2 | simplify-2026 |
+| [United Educators](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007) | Product Management Intern | Bethesda, MD | N/A | 2026-12-01 | 2 | simplify-2026 |
 | [Hootsuite](https://job-boards.greenhouse.io/hootsuite/jobs/8435156) | Product Management Co-op Intern - Product Management | London, UK | Winter 2027 | 2026-12-01 | 2 | simplify-2026 |
 | [Insulet](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170) | Product Management Intern | Massachusetts | Summer 2027 | 2026-12-01 | 2 | simplify-2026 |
 | [Adobe](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408) | Product Manager Intern - Adobe.com - AI Acquisition Growth | SF, San Jose, CA | Summer 2027 | 2026-12-01 | 2 | simplify-2026 |
@@ -66,7 +67,6 @@
 | [Duetti](https://jobs.lever.co/duetti/cbc1ad6f-ec3d-42d8-8a53-9cd2712787b2/apply) | Product Intern | NYC | Summer 2027 | 2026-11-16 | 17 | simplify-2026 |
 | [GM Financial](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261247) | Product Owner Intern | Arlington, TX | Summer 2027 | 2026-11-16 | 17 | simplify-2026 |
 | [Bound](https://ats.rippling.com/bound/jobs/40a62113-cdcc-4fad-a3e6-008597702316) | Product Management Intern | Ames, IA | Summer 2027 | 2026-11-16 | 17 | simplify-2026 |
-| [ServiceNow](https://jobs.smartrecruiters.com/ServiceNow/744000161885234) | Inbound Product Manager Intern | San Diego, CA | Summer 2027 | 2026-11-16 | 17 | simplify-2026 |
 | [Addepar](https://job-boards.greenhouse.io/addepar1/jobs/8910324002) | Technical Product Management Intern - ADX | NYC | Summer 2027 | 2026-11-16 | 17 | simplify-2026 |
 | [Samsung](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Technical-Product-Management-Intern---D2C-Shopping-Experiences--Mobile---Consumer-Electronics-_R122020) | Technical Product Management Intern - D2C Shopping Experiences - Mobile & Consumer Electronics | Mountain View, CA | N/A | 2026-11-16 | 17 | simplify-2026 |
 | [Fanatics](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009) | Product Management Intern | Seattle, WA | Summer 2027 | 2026-11-15 | 18 | simplify-2026 |

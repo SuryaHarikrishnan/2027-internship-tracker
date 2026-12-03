@@ -21,8 +21,8 @@ Ranked by freshness + company tier + role category.
 | 11 | **Waymo** | Generative Sensor Simulation Intern - PhD | Mountain View, CA | Summer 2027 | 2026-11-30 (3d ago) | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8414710) |
 | 12 | **Amazon** | Software Developer Engineer Intern | San Jose, CA, San José Province, San José, Costa Rica | N/A | 2026-11-30 (3d ago) | [Apply](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) |
 | 13 | **Datadog** | Research Science Intern | NYC | N/A | 2026-11-30 (3d ago) | [Apply](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) |
-| 14 | **Qualcomm** | AI/ML Research Intern, Autonomous Agents | Markham, Canada |  | 2026-12-03 (0d ago) | [Apply](https://go.vansh.nyc/1PI) |
-| 15 | **Genentech** | Summer Intern - AI for Drug Discovery | NYC | Summer 2027 | 2026-12-02 (1d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1) |
+| 14 | **Northrop Grumman** | Computer Systems Analyst Intern | Linthicum Heights, MD | Summer 2027 | 2026-12-03 (0d ago) | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887) |
+| 15 | **Pfizer** | AI Application Developer Undergraduate Intern | Tadworth, UK | Fall 2027 | 2026-12-03 (0d ago) | [Apply](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/AI-Application-Developer-Undergraduate_4968972) |
 
 ## 🚀 Top 5 Startups — YC-backed, actively hiring
 
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (33d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-03 15:25 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-03 18:38 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
