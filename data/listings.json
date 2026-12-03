@@ -1,5 +1,299 @@
 [
   {
+    "date_updated": 1796330469,
+    "url": "https://go.vansh.nyc/1RC",
+    "locations": [
+      "Harrisburg, PA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "JPL",
+    "title": "Interactive / Web Development Intern",
+    "source": "vanshb03",
+    "id": "b418565b-09dc-4f88-b603-e00a502892f6",
+    "date_posted": 1796330391,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796328527,
+    "url": "https://go.vansh.nyc/1RB",
+    "locations": [
+      "Richardson, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "GlobalFoundries",
+    "title": "Systems Engineering Intern",
+    "source": "vanshb03",
+    "id": "7fe61b1a-4790-4dcb-8eb7-fec167fdcb1f",
+    "date_posted": 1794331804,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796326765,
+    "url": "https://go.vansh.nyc/Vi",
+    "locations": [
+      "Boulder, CO"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Ricoh",
+    "title": "Software Development Intern",
+    "source": "vanshb03",
+    "id": "27d01d17-8aa6-430d-aac4-b97541736fdd",
+    "date_posted": 1789603200,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796326536,
+    "url": "https://go.vansh.nyc/1RA",
+    "locations": [
+      "Lansing, MI"
+    ],
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": true,
+    "company_name": "Auto-Owners Insurance",
+    "title": "Business Intelligence Engineering Intern",
+    "source": "vanshb03",
+    "id": "97c143d2-55d4-49be-a9f4-b1a0ed2a7187",
+    "date_posted": 1793678766,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796325303,
+    "url": "https://go.vansh.nyc/1kq",
+    "locations": [
+      "Irvine, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "ITT",
+    "title": "Data Analytics / AI Intern",
+    "source": "vanshb03",
+    "id": "e5b00713-78b1-4b64-ba8c-3768752e452e",
+    "date_posted": 1793977623,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796325303,
+    "url": "https://go.vansh.nyc/1tb",
+    "locations": [
+      "Vancouver, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "ProCogia",
+    "title": "LLM Research Intern",
+    "source": "vanshb03",
+    "id": "32f421e7-3a40-40a9-b990-f1e8fdf5d53e",
+    "date_posted": 1791556956,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796325303,
+    "url": "https://go.vansh.nyc/1Kh",
+    "locations": [
+      "Vancouver, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "ProCogia",
+    "title": "DevOps & Cloud Platform Intern",
+    "source": "vanshb03",
+    "id": "f053d167-f4f4-4737-98e1-90a5dda77fc5",
+    "date_posted": 1791557808,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796324794,
+    "url": "https://go.vansh.nyc/1Ry",
+    "locations": [
+      "San Bruno, CA"
+    ],
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": true,
+    "company_name": "Mill",
+    "title": "Data Infrastructure Intern",
+    "source": "vanshb03",
+    "id": "790c126a-57b1-414e-bacf-f586089a9a43",
+    "date_posted": 1796323414,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796323255,
+    "url": "https://go.vansh.nyc/1Bs",
+    "locations": [
+      "Chanhassen, MN"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Garmin",
+    "title": "Software Engineer Intern, Real Time Aviation Data",
+    "source": "vanshb03",
+    "id": "123c5545-024f-43f4-ad4b-caedd02cfb62",
+    "date_posted": 1794949724,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796323255,
+    "url": "https://go.vansh.nyc/1N7",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Zynga",
+    "title": "Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "28da20d9-77d0-47f1-a457-4b8d37df8538",
+    "date_posted": 1795535186,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796323255,
+    "url": "https://go.vansh.nyc/1N8",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Zynga",
+    "title": "Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "285a570f-916c-49a6-8211-99f706639e06",
+    "date_posted": 1795646845,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796323202,
+    "url": "https://go.vansh.nyc/1Rx",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "CARIAD",
+    "title": "Engineer I Intern, VLA Data",
+    "source": "vanshb03",
+    "id": "3ba8125e-0393-479c-ad7a-269b541fd8bc",
+    "date_posted": 1796319965,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796323127,
+    "url": "https://go.vansh.nyc/1Rw",
+    "locations": [
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Los Alamos National Laboratory",
+    "title": "Earth System Modeling and Data Analyst Intern",
+    "source": "vanshb03",
+    "id": "642fb1aa-e246-400c-bdfe-bcdb32c9f365",
+    "date_posted": 1796321228,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796322943,
+    "url": "https://go.vansh.nyc/1Ru",
+    "locations": [
+      "Montreal, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Trane Technologies",
+    "title": "BrainBox AI Intern",
+    "source": "vanshb03",
+    "id": "699bc15d-f586-4016-8e15-98c07b7eb9ab",
+    "date_posted": 1796157487,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1796321379,
     "url": "https://go.vansh.nyc/1GQ",
     "locations": [
@@ -4274,7 +4568,7 @@
     "company_name": "Eaton",
     "id": "dd6f2105-c5a7-4496-b5ea-1c3af980392f",
     "title": "Software Development Intern - Research & Development Engineering",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -4421,7 +4715,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -13003,48 +13299,6 @@
   },
   {
     "date_updated": 1796085478,
-    "url": "https://go.vansh.nyc/1N7",
-    "locations": [
-      "Toronto, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Zynga",
-    "title": "Software Engineer Intern",
-    "source": "vanshb03",
-    "id": "28da20d9-77d0-47f1-a457-4b8d37df8538",
-    "date_posted": 1795535186,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1796085478,
-    "url": "https://go.vansh.nyc/1N8",
-    "locations": [
-      "Toronto, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Zynga",
-    "title": "Software Engineering Intern",
-    "source": "vanshb03",
-    "id": "285a570f-916c-49a6-8211-99f706639e06",
-    "date_posted": 1795646845,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1796085478,
     "url": "https://go.vansh.nyc/1N9",
     "locations": [
       "Toronto, Canada"
@@ -13309,7 +13563,7 @@
     "company_name": "Zynga",
     "id": "cf10f410-66ba-4e32-b67e-2782706e5f8b",
     "title": "Software Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -26925,27 +27179,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1795722366,
-    "url": "https://go.vansh.nyc/1Kh",
-    "locations": [
-      "Vancouver, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "ProCogia",
-    "title": "DevOps & Cloud Platform Intern",
-    "source": "vanshb03",
-    "id": "f053d167-f4f4-4737-98e1-90a5dda77fc5",
-    "date_posted": 1791557808,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Winter",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
@@ -50917,7 +51150,7 @@
     "company_name": "L3Harris Technologies",
     "id": "d4a4c695-f09c-471f-9a81-d1ce0c2d7d75",
     "title": "Project Engineering Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -52416,27 +52649,6 @@
     "source": "vanshb03",
     "id": "1ef120b2-2e11-4f07-993a-51d723011efa",
     "date_posted": 1794940066,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1794949865,
-    "url": "https://go.vansh.nyc/1Bs",
-    "locations": [
-      "Chanhassen, MN"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Garmin",
-    "title": "Software Engineer Intern, Real Time Aviation Data",
-    "source": "vanshb03",
-    "id": "123c5545-024f-43f4-ad4b-caedd02cfb62",
-    "date_posted": 1794949724,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -73802,27 +74014,6 @@
   },
   {
     "date_updated": 1794375106,
-    "url": "https://go.vansh.nyc/1tb",
-    "locations": [
-      "Vancouver, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "ProCogia",
-    "title": "LLM Research Intern",
-    "source": "vanshb03",
-    "id": "32f421e7-3a40-40a9-b990-f1e8fdf5d53e",
-    "date_posted": 1791556956,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Winter",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1794375106,
     "url": "https://go.vansh.nyc/1te",
     "locations": [
       "Montreal, Canada"
@@ -90302,27 +90493,6 @@
     ]
   },
   {
-    "date_updated": 1793977773,
-    "url": "https://go.vansh.nyc/1kq",
-    "locations": [
-      "Irvine, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "ITT",
-    "title": "Data Analytics / AI Intern",
-    "source": "vanshb03",
-    "id": "e5b00713-78b1-4b64-ba8c-3768752e452e",
-    "date_posted": 1793977623,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "Amazon",
@@ -96400,7 +96570,7 @@
     "company_name": "General Dynamics Mission Systems",
     "id": "e28bc2b5-da52-4348-a45e-d5604ec71d0e",
     "title": "FPGA Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -106020,7 +106190,7 @@
     "company_name": "Booz Allen",
     "id": "b68ac5d6-b7be-4531-a97e-c8921390cb1a",
     "title": "Summer Games Data Scientist Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -125005,7 +125175,7 @@
     "company_name": "ProCogia",
     "id": "e6808cfb-6fc0-41a3-aa2a-b27d76e71392",
     "title": "AI Applied & Agentic AI Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -125112,7 +125282,7 @@
     "company_name": "ProCogia",
     "id": "dfba2a45-4bb5-4cc4-aee8-3ac8f4af97f6",
     "title": "LLM Research Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026",
       "Winter 2027"
@@ -136259,27 +136429,6 @@
   },
   {
     "date_updated": 1793099227,
-    "url": "https://go.vansh.nyc/Vi",
-    "locations": [
-      "Boulder, CO"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Ricoh",
-    "title": "Software Development Intern",
-    "source": "vanshb03",
-    "id": "27d01d17-8aa6-430d-aac4-b97541736fdd",
-    "date_posted": 1789603200,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793099227,
     "url": "https://go.vansh.nyc/Vj",
     "locations": [
       "Boulder, CO"
@@ -137951,7 +138100,7 @@
     "company_name": "Booz Allen",
     "id": "f1276b45-1dc3-4ceb-8560-5b4741b33a8b",
     "title": "Systems Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -154760,7 +154909,7 @@
     "company_name": "Booz Allen",
     "id": "eb018f1b-b97d-4c3d-b1c7-5a59d0b8efc2",
     "title": "Technologist Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -160114,7 +160263,7 @@
     "company_name": "Symbotic",
     "id": "f7ab51e5-51b0-4110-bafa-eedb30aa6138",
     "title": "Machine Learning Ops Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -183854,7 +184003,7 @@
     "company_name": "ServiceNow",
     "id": "e7154c19-1906-4634-9226-1da16eb77416",
     "title": "AI Engineering Associate Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -221394,7 +221543,7 @@
     "company_name": "CesiumAstro",
     "id": "db9b14b4-2c6f-4ea8-baf5-b481e71a3635",
     "title": "Test Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -224706,7 +224855,7 @@
     "company_name": "Brevan Howard",
     "id": "c6a44f0e-0232-4a26-ab20-59c15c086e9a",
     "title": "Systematic Trading Intern - Systematic Trading",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -249771,7 +249920,7 @@
     "company_name": "L3Harris Technologies",
     "id": "fd2cf4cf-23e1-4ac9-b1af-3a9a99e4ff1f",
     "title": "FPGA Designer Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],
@@ -259224,7 +259373,7 @@
     "company_name": "ibotta",
     "id": "eb4588fd-1b28-4f95-b27c-2742b4ca906e",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -271728,7 +271877,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -306478,7 +306629,7 @@
     "company_name": "Booz Allen",
     "id": "c067fe94-7764-4b4b-b95a-74df217fe320",
     "title": "Software Developer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -306828,7 +306979,7 @@
     "company_name": "Booz Allen",
     "id": "f5f6acb8-6462-4878-a7a4-60a67c219943",
     "title": "Software Developer Intern - University",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -318216,7 +318367,7 @@
     "company_name": "Booz Allen",
     "id": "c36ab777-30bb-4843-9f8e-eb51269d6083",
     "title": "Software Developer Intern - University - 2027 Summer Games",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -318242,7 +318393,7 @@
     "company_name": "Booz Allen",
     "id": "f12db905-e4bc-477c-b339-4c9306913d42",
     "title": "Data Scientist Intern - Summer Games",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -318294,7 +318445,7 @@
     "company_name": "Booz Allen",
     "id": "c7d3b494-6183-4201-ae92-c7ddbae1ae27",
     "title": "Software Developer Intern - Summer Games",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -318320,7 +318471,7 @@
     "company_name": "Booz Allen",
     "id": "de4cd0c6-05b6-4e77-9479-486a018a8683",
     "title": "Data Scientist Intern - University",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -320882,7 +321033,7 @@
     "company_name": "Booz Allen",
     "id": "e7293c88-f396-415f-920c-742686dde2e3",
     "title": "Data Scientist Intern - University",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -369411,7 +369562,7 @@
     "company_name": "National Laboratory of the Rockies",
     "id": "d821822b-83af-4852-9853-6c6285ac4f11",
     "title": "Focused Ion Beam, Electron Microscopy, and Autonomous Characterization Intern - Multiple Teams",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
