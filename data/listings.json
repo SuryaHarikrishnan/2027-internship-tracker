@@ -1,5 +1,322 @@
 [
   {
+    "date_updated": 1796416921,
+    "url": "https://go.vansh.nyc/cK",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Keysight Technologies",
+    "title": "Software Engineer Intern, R&D",
+    "source": "vanshb03",
+    "id": "6998ff1c-2b98-401b-a28d-5257df1f6ed3",
+    "date_posted": 1792448259,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796416921,
+    "url": "https://go.vansh.nyc/g8",
+    "locations": [
+      "North Reading, MA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Amazon",
+    "title": "Embedded Firmware Co-op, Amazon Robotics",
+    "source": "vanshb03",
+    "id": "9e0f19d4-48a3-43c1-bf97-a12545e430d6",
+    "date_posted": 1791417600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796416827,
+    "url": "https://go.vansh.nyc/1So",
+    "locations": [
+      "Tampa, FL"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": true,
+    "company_name": "University of South Florida",
+    "title": "IAE Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "c58004bb-7308-45e0-8ae1-bf76fb32985b",
+    "date_posted": 1794268800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796415045,
+    "url": "https://go.vansh.nyc/IM",
+    "locations": [
+      "Calgary, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "TRC Companies",
+    "title": "Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "5b0265c1-b5a1-4867-a496-922a3cf641a8",
+    "date_posted": 1789693685,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796415045,
+    "url": "https://go.vansh.nyc/1D2",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": false,
+    "company_name": "DocuSign",
+    "title": "Product Data Science Intern",
+    "source": "vanshb03",
+    "id": "938da458-d67c-4fda-95c1-c1301d682c80",
+    "date_posted": 1795119035,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796413317,
+    "url": "https://go.vansh.nyc/XL",
+    "locations": [
+      "Washington, DC"
+    ],
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": false,
+    "company_name": "The Nuclear Company",
+    "title": "Security Engineer Intern",
+    "source": "vanshb03",
+    "id": "620d54df-7e0f-4832-bdb0-7af7d299fc41",
+    "date_posted": 1793211238,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796412958,
+    "url": "https://go.vansh.nyc/1Si",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": true,
+    "company_name": "Integration Innovation (i3)",
+    "title": "Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "6b6f3783-758b-48b5-8644-a783895858af",
+    "date_posted": 1796342400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796412958,
+    "url": "https://go.vansh.nyc/1Sj",
+    "locations": [
+      "Ashburn, VA"
+    ],
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": true,
+    "company_name": "Visa",
+    "title": "Associate Cybersecurity Engineer Intern",
+    "source": "vanshb03",
+    "id": "cef5ad86-d58b-4934-8760-63584a0aac32",
+    "date_posted": 1796342400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796412958,
+    "url": "https://go.vansh.nyc/1Sm",
+    "locations": [
+      "Little Rock, AR"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Arkansas Blue Cross",
+    "title": "Enterprise System Team Developer Intern",
+    "source": "vanshb03",
+    "id": "e4b38071-d5e3-49bc-a96b-15375363d2d9",
+    "date_posted": 1796342400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796411474,
+    "url": "https://go.vansh.nyc/35",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Aquatic Capital",
+    "title": "Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "bda8b046-3986-4f19-baf0-3fbf1bf3bc36",
+    "date_posted": 1779501433,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796411474,
+    "url": "https://go.vansh.nyc/Sq",
+    "locations": [
+      "Bloomington, MN"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Seagate Technology",
+    "title": "Software and Data Analytics Development Intern, AFM",
+    "source": "vanshb03",
+    "id": "1a2007e0-5dd6-4853-a5f2-2d5d9b18b471",
+    "date_posted": 1792339604,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796411474,
+    "url": "https://go.vansh.nyc/Sr",
+    "locations": [
+      "Bloomington, MN"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Seagate Technology",
+    "title": "Machine Learning for Corporate Strategy Intern",
+    "source": "vanshb03",
+    "id": "09dfa08f-d303-4338-b61a-7feab35b41be",
+    "date_posted": 1792339604,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796411474,
+    "url": "https://go.vansh.nyc/Ss",
+    "locations": [
+      "Longmont, CO"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Seagate Technology",
+    "title": "Embedded Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "cf2f32dd-f355-4cec-9bdc-b8b433b22fcd",
+    "date_posted": 1792339604,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796411391,
+    "url": "https://go.vansh.nyc/1Sh",
+    "locations": [
+      "San Francisco, CA",
+      "Remote",
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Capcom",
+    "title": "Data Science & Business Analytics Intern",
+    "source": "vanshb03",
+    "id": "5afefb2f-9f81-44e6-a7f8-21b01f6e8e27",
+    "date_posted": 1796411281,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796406009,
+    "url": "https://go.vansh.nyc/18S",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Sycamore",
+    "title": "Member of Technical Staff Intern",
+    "source": "vanshb03",
+    "id": "04d85d96-fd50-4d54-b914-0e05daa94c5b",
+    "date_posted": 1793491200,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1796402355,
     "url": "https://go.vansh.nyc/1Sg",
     "locations": [
@@ -1692,7 +2009,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2638,7 +2957,7 @@
     "company_name": "PNC Financial Services",
     "id": "2b8f148d-d5dc-4ca0-97cb-c5d714c68693",
     "title": "Product Innovation Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -3958,7 +4277,7 @@
     "company_name": "Space Dynamics Laboratory",
     "id": "5524e1b5-0e5b-40a8-bbfb-ffa35353377b",
     "title": "Applied Scientific AI and Machine Learning Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -6488,7 +6807,7 @@
     "company_name": "PrizePicks",
     "id": "be4234b3-9857-49bd-957f-8dbf4ba0ee68",
     "title": "Data Science Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -7272,7 +7591,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -8015,7 +8336,7 @@
     "company_name": "Microchip Technology",
     "id": "6b5b1b56-4907-48a6-abe8-c0bd07d598a0",
     "title": "Engineer Intern - High Power Solutions",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -9991,7 +10312,7 @@
     "company_name": "Proofpoint",
     "id": "0e5523e8-cc0e-443b-9759-515aee1871b5",
     "title": "Software Engineer Intern - Agentic Security",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -12086,7 +12407,7 @@
     "company_name": "Lettuce Entertain You",
     "id": "39266f9b-3a9c-478f-8449-d5d840975313",
     "title": "Lettuce Corporate Intern - Marketing Analytics",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -12983,7 +13304,7 @@
     "company_name": "Proofpoint",
     "id": "19d92474-449d-47b7-86fd-76189de2a7e9",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -37249,7 +37570,7 @@
     "company_name": "Runna",
     "id": "454c1586-5186-4801-ac1a-670c32001a32",
     "title": "Full Stack Engineer Intern - Growth",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -37299,7 +37620,7 @@
     "company_name": "Runna",
     "id": "233bb5b9-1103-49b3-abb1-83af20b1b8dd",
     "title": "AI Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -40462,7 +40783,7 @@
     "company_name": "Neogen",
     "id": "9c9115ad-7e10-4ed2-9f6d-b00d4a2c8f1c",
     "title": "Embedded Systems Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -51193,27 +51514,6 @@
     ]
   },
   {
-    "date_updated": 1795119187,
-    "url": "https://go.vansh.nyc/1D2",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": true,
-    "company_name": "DocuSign",
-    "title": "Product Data Science Intern",
-    "source": "vanshb03",
-    "id": "938da458-d67c-4fda-95c1-c1301d682c80",
-    "date_posted": 1795119035,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "date_updated": 1795115805,
     "url": "https://go.vansh.nyc/1sH",
     "locations": [
@@ -54004,7 +54304,7 @@
     "company_name": "Fanatics",
     "id": "382e68bd-7f9a-433c-a906-cf3b15984178",
     "title": "Product Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -82621,7 +82921,7 @@
     "company_name": "GlobalFoundries",
     "id": "47bfdcc8-4ce1-4a8a-b57e-2a7fecbbaaae",
     "title": "Design Verification Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -85540,7 +85840,7 @@
     "company_name": "Blackberry",
     "id": "e2e8b457-9143-4eb9-84fb-e69c9e851644",
     "title": "Marketing Data & AI Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -93113,7 +93413,7 @@
     "company_name": "Robert Bosch Venture Capital",
     "id": "28aebc28-8053-49a1-82cd-f57734a9e64d",
     "title": "Vision-Language-Action Research Intern - Vision-Language-Action",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -94025,7 +94325,7 @@
     "company_name": "Uhaul",
     "id": "e4251f03-b220-46b4-af8d-e74915f6ef3b",
     "title": "Rates & Distribution Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -114852,27 +115152,6 @@
     ]
   },
   {
-    "date_updated": 1793538336,
-    "url": "https://go.vansh.nyc/18S",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Sycamore",
-    "title": "Member of Technical Staff Intern",
-    "source": "vanshb03",
-    "id": "04d85d96-fd50-4d54-b914-0e05daa94c5b",
-    "date_posted": 1793491200,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "Software",
     "company_name": "Goldman Sachs",
@@ -126846,7 +127125,7 @@
     "company_name": "Arch Capital Group",
     "id": "ba0de6a9-5863-4ea4-ae9c-f02606a2461d",
     "title": "Data Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],
@@ -130418,7 +130697,7 @@
     "company_name": "Indie",
     "id": "07aad510-60aa-4f59-a810-1efbb9d74d6f",
     "title": "Applications Software Developer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -132868,27 +133147,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793212558,
-    "url": "https://go.vansh.nyc/XL",
-    "locations": [
-      "Washington, DC"
-    ],
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": true,
-    "company_name": "The Nuclear Company",
-    "title": "Security Engineer Intern",
-    "source": "vanshb03",
-    "id": "620d54df-7e0f-4832-bdb0-7af7d299fc41",
-    "date_posted": 1793211238,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Spring",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
@@ -143141,69 +143399,6 @@
   },
   {
     "date_updated": 1793033120,
-    "url": "https://go.vansh.nyc/Sq",
-    "locations": [
-      "Bloomington, MN"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Seagate Technology",
-    "title": "Software and Data Analytics Development Intern, AFM",
-    "source": "vanshb03",
-    "id": "1a2007e0-5dd6-4853-a5f2-2d5d9b18b471",
-    "date_posted": 1792339604,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793033120,
-    "url": "https://go.vansh.nyc/Sr",
-    "locations": [
-      "Bloomington, MN"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Seagate Technology",
-    "title": "Machine Learning for Corporate Strategy Intern",
-    "source": "vanshb03",
-    "id": "09dfa08f-d303-4338-b61a-7feab35b41be",
-    "date_posted": 1792339604,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793033120,
-    "url": "https://go.vansh.nyc/Ss",
-    "locations": [
-      "Longmont, CO"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Seagate Technology",
-    "title": "Embedded Software Engineer Intern",
-    "source": "vanshb03",
-    "id": "cf2f32dd-f355-4cec-9bdc-b8b433b22fcd",
-    "date_posted": 1792339604,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793033120,
     "url": "https://go.vansh.nyc/Su",
     "locations": [
       "South San Francisco, CA"
@@ -146767,27 +146962,6 @@
     "source": "vanshb03",
     "id": "01c1a676-beec-4b44-a85b-a82949807095",
     "date_posted": 1789693504,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793021626,
-    "url": "https://go.vansh.nyc/IM",
-    "locations": [
-      "Calgary, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "TRC Companies",
-    "title": "Software Engineer Intern",
-    "source": "vanshb03",
-    "id": "5b0265c1-b5a1-4867-a496-922a3cf641a8",
-    "date_posted": 1789693685,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -159309,27 +159483,6 @@
   },
   {
     "date_updated": 1792731778,
-    "url": "https://go.vansh.nyc/g8",
-    "locations": [
-      "North Reading, MA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Amazon",
-    "title": "Embedded Firmware Co-op, Amazon Robotics",
-    "source": "vanshb03",
-    "id": "9e0f19d4-48a3-43c1-bf97-a12545e430d6",
-    "date_posted": 1791417600,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Spring",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1792731778,
     "url": "https://go.vansh.nyc/ga",
     "locations": [
       "New York, NY"
@@ -168125,7 +168278,7 @@
     "company_name": "Micron Technology",
     "id": "6fe65c46-3262-4ee8-9f5b-27fd77cfecf3",
     "title": "AI Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -168506,27 +168659,6 @@
     "source": "vanshb03",
     "id": "9f34852a-e1b3-4f33-b63c-3f1311d62bc7",
     "date_posted": 1792531848,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1792535307,
-    "url": "https://go.vansh.nyc/cK",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Keysight Technologies",
-    "title": "Software Engineer Intern, R&D",
-    "source": "vanshb03",
-    "id": "6998ff1c-2b98-401b-a28d-5257df1f6ed3",
-    "date_posted": 1792448259,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -204806,7 +204938,7 @@
     "company_name": "bioM\u00e9rieux",
     "id": "5880290d-76ca-4275-a87f-5c15736fcf49",
     "title": "Data Science Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -208154,7 +208286,7 @@
     "company_name": "DreamWorks Animation",
     "id": "2f969be9-c820-4b1d-a6fc-687d05d8de20",
     "title": "Audience Insights & Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -209014,7 +209146,7 @@
     "company_name": "Navy Federal",
     "id": "a3265bb9-bf8d-4ab6-b4ed-809f2362a4ed",
     "title": "Associate Intern - Lending Automation Technology & Solutions",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -227065,7 +227197,7 @@
     "company_name": "Marvell",
     "id": "2d866a2b-fec0-4355-b608-8833148a995f",
     "title": "Analog Design Intern Co-op - Master\u2019s",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -242496,7 +242628,7 @@
     "company_name": "Lennox International",
     "id": "d2ed8bfd-47d2-42c8-a039-2a2a90b3c635",
     "title": "Hardware Engineering Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2026"
     ],
@@ -253208,7 +253340,7 @@
     "company_name": "HF Sinclair",
     "id": "5f69747c-4942-44d9-ba42-62bf5a9891e5",
     "title": "Engineering Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -324040,7 +324172,7 @@
     "company_name": "Vertiv",
     "id": "356b198c-0ed6-4dda-a900-d413165fc712",
     "title": "Power Management Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -333092,7 +333224,7 @@
     "company_name": "Springs Window Fashions",
     "id": "1f240169-1dfc-46e6-8e84-6e70ff3d98da",
     "title": "Product Management Dashboard Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -402960,7 +403092,7 @@
     "company_name": "Clio",
     "id": "23548c7d-01ff-437f-ae9c-07e51f4c86b4",
     "title": "Software Developer Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026",
       "Winter 2026",
@@ -411564,7 +411696,7 @@
     "company_name": "Walleye Capital",
     "id": "0b08ca4e-bd94-4d3b-b4c8-1fa0807b3175",
     "title": "Equity Volatility Quant Researcher Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -429922,27 +430054,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Winter",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1779501433,
-    "url": "https://go.vansh.nyc/35",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Aquatic Capital",
-    "title": "Software Engineer Intern",
-    "source": "vanshb03",
-    "id": "bda8b046-3986-4f19-baf0-3fbf1bf3bc36",
-    "date_posted": 1779501433,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
