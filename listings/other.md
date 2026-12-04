@@ -1,9 +1,12 @@
-# Other (1912)
+# Other (1914)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Invitation Homes](https://go.vansh.nyc/1Sb) | Software Engineering Intern | Dallas, TX |  | 2026-12-04 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Amazon](https://go.vansh.nyc/1Sa) | Software Engineering Intern | San Francisco, CA |  | 2026-12-04 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Capula](https://go.vansh.nyc/1S9) | Trading and Research Intern | New York, NY |  | 2026-12-04 | 0 | vanshb03-2026, vanshb03-2027 |
 | [STARKEY DE MÉXICO S.A. DE C.V.](https://go.vansh.nyc/1RF) | Systems Engineering Intern | Eden Prairie, MN |  | 2026-12-03 | 1 | vanshb03-2026, vanshb03-2027 |
 | [JPL](https://go.vansh.nyc/1RC) | Interactive / Web Development Intern | Harrisburg, PA |  | 2026-12-03 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Mill](https://go.vansh.nyc/1Ry) | Data Infrastructure Intern | San Bruno, CA |  | 2026-12-03 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -364,7 +367,6 @@
 | [Caesars Entertainment](https://go.vansh.nyc/1QQ) | SOC Cybersecurity Intern | Las Vegas, NV |  | 2026-11-20 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Ralliant](https://go.vansh.nyc/1QM) | System Level Verification Engineer Intern | Remote, United States |  | 2026-11-20 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Worthington Enterprises](https://go.vansh.nyc/1Gj) | AI Intern | Columbus, OH |  | 2026-11-20 | 14 | vanshb03-2026, vanshb03-2027 |
-| [Idaho National Laboratory](https://go.vansh.nyc/1G6) | Spatial Computing Intern | Idaho Falls, ID |  | 2026-11-20 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Piper Sandler](https://go.vansh.nyc/1G3) | Equities Trading Technology Intern | Greenwich, CT |  | 2026-11-20 | 14 | vanshb03-2026, vanshb03-2027 |
 | [TMX Group](https://go.vansh.nyc/1Fp) | Junior Vulnerability Management Analyst Intern | Toronto, Canada |  | 2026-11-20 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Mackenzie Investments](https://go.vansh.nyc/1F8) | AI Program Intern | Toronto, Canada |  | 2026-11-20 | 14 | vanshb03-2026, vanshb03-2027 |
