@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (1812)
+# Data Science, AI & Machine Learning (1811)
 
 [← back to index](../README.md)
 
@@ -131,7 +131,6 @@
 | [Moog](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766) | Computer Science Intern - Data Analytics | Buffalo, NY | Spring 2027 | 2026-12-02 | 3 | simplify-2026 |
 | [Veradigm](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224) | Client Success Analytics Intern | Raleigh, NC | Spring 2027 | 2026-12-02 | 3 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) | Software Engineer Intern - AI Inference Systems | Canada, Remote in Canada | Summer 2027 | 2026-12-02 | 3 | simplify-2026 |
-| [Raymond James Financial](https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Enterprise-Data-Office-Summer-Associate---Pittsburgh--PA_R-0013980) | Enterprise Data Office Summer Associate Intern | Pittsburgh, PA | Summer 2027 | 2026-12-02 | 3 | simplify-2026 |
 | [W.R. Berkley](https://careers-berkley.icims.com/jobs/15835/job?mobile=true&needsRedirect=false) | Data Science Intern | Chesterfield, MO | N/A | 2026-12-02 | 3 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Mission Systems](https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false) | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC, Chantilly, VA, Pittsfield, MA, Scottsdale, AZ | N/A | 2026-12-02 | 3 | simplify-2026 |
 | [RaceTrac](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034) | Operation Data and Analytics Intern | Atlanta, GA | Summer 2027 | 2026-12-02 | 3 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -403,6 +402,7 @@
 | [Samsung](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Business-Operations---Data-Analytics-Intern_R122135) | Business Operations & Data Analytics Intern | Plano, TX | N/A | 2026-11-19 | 16 | simplify-2026 |
 | [Schnucks](https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/XMLNAME-2027-Data-Science---Generative-AI-Internship_R-0043971) | Data Science Generative AI Intern | St. Louis, MO, Missouri, Indiana, Illinois | Spring 2027, Summer 2027 | 2026-11-19 | 16 | simplify-2026 |
 | [TransUnion](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450) | Data Science and Analytics Intern | Chicago, IL | Summer 2027 | 2026-11-19 | 16 | simplify-2026 |
+| [Cadence Design Systems](https://cadence.wd1.myworkdayjobs.com/University_Talent_Intern/job/BOSTON-02/Software-Engineering-Intern_R57179) | Software Engineer Intern | Boston, MA | N/A | 2026-11-19 | 16 | simplify-2026 |
 | [Compassion International](https://compassion.wd5.myworkdayjobs.com/compassioncareers/job/USA---Global-Ministry-Center/XMLNAME-2027-Summer-Internship---Data-and-Software-Engineering_R8840) | Summer Intern - Data and Software Engineering | Colorado Springs, CO | Summer 2027 | 2026-11-19 | 16 | simplify-2026 |
 | [Piper Sandler](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805) | Data Engineering Intern | Minneapolis, MN | Summer 2027 | 2026-11-19 | 16 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Georgian Partners Growth](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application?embed=true) | Physical AI and Robotics Intern | Toronto, ON, Canada | Summer 2027 | 2026-11-19 | 16 | simplify-2026 |
@@ -1815,4 +1815,3 @@
 | [Xterra AI](https://jobs.ashbyhq.com/xterra%20ai/bc481f5a-3365-4048-8533-0c7728db512b/application?embed=true) | Research Scientist Intern | SF | N/A | 2026-04-14 | 235 | simplify-2026 |
 | [Anthropic](https://job-boards.greenhouse.io/anthropic/jobs/5183051008) | Anthropic Fellows Program - ML Systems & Performance | London, UK, SF, Remote in USA, Remote in Canada | N/A | 2026-04-10 | 239 | simplify-2026 |
 | [Anthropic](https://job-boards.greenhouse.io/anthropic/jobs/5183044008) | Anthropic Fellows Program - AI Safety | London, UK, SF, Ontario, Canada, Berkeley, CA, United States | N/A | 2026-04-10 | 239 | simplify-2026 |
-| [Susquehanna International Group (SIG)](https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false) | Machine Learning Intern | Ardmore, PA | Summer 2026 | 2026-04-09 | 240 | simplify-2026 |
