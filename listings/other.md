@@ -1,4 +1,4 @@
-# Other (1922)
+# Other (1923)
 
 [← back to index](../README.md)
 
@@ -6,6 +6,7 @@
 |---|---|---|---|---|---|---|
 | [Seven Research](https://go.vansh.nyc/1Tc) | Machine Learning Engineer Intern | New York, NY |  | 2026-12-05 | 0 | vanshb03-2026, vanshb03-2027 |
 | [North Carolina's Electric Cooperatives](https://go.vansh.nyc/1SR) | Cybersecurity Intern | Raleigh, NC |  | 2026-12-05 | 0 | vanshb03-2026, vanshb03-2027 |
+| [The Home Depot](https://go.vansh.nyc/1Td) | AI Machine Learning Developer Intern | Canada |  | 2026-12-05 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Preference Model](https://go.vansh.nyc/1Tb) | Research Fellow, Alignment & Safety | San Francisco, CA |  | 2026-12-05 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Lazard](https://go.vansh.nyc/1T8) | Data Governance Intern | New York, NY |  | 2026-12-05 | 0 | vanshb03-2026, vanshb03-2027 |
 | [University Corporation for Atmospheric Research](https://go.vansh.nyc/1T9) | NSF Unidata Student Intern | Boulder, CO |  | 2026-12-05 | 0 | vanshb03-2026, vanshb03-2027 |

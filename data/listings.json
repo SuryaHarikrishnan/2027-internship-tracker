@@ -1,5 +1,81 @@
 [
   {
+    "date_updated": 1796490406,
+    "url": "https://go.vansh.nyc/1Td",
+    "locations": [
+      "Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "The Home Depot",
+    "title": "AI Machine Learning Developer Intern",
+    "source": "vanshb03",
+    "id": "e152e38f-0595-4dae-82a0-2a5eef6638b4",
+    "date_posted": 1796428800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Seven Research",
+    "id": "a6f10414-dfbf-4fec-8640-f1df227b5458",
+    "title": "Machine Learning Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796484973,
+    "date_posted": 1796467832,
+    "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/Seven-Research",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Roche",
+    "id": "d3e4e5ce-da04-4b63-8271-001ce4b0123c",
+    "title": "Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796481751,
+    "date_posted": 1796342400,
+    "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Roche",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1796476062,
     "url": "https://go.vansh.nyc/1Tc",
     "locations": [
@@ -237186,7 +237262,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],

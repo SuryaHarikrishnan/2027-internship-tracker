@@ -1,9 +1,10 @@
-# Data Science, AI & Machine Learning (1811)
+# Data Science, AI & Machine Learning (1813)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Seven Research](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) | Machine Learning Engineer Intern | NYC | Summer 2027 | 2026-12-05 | 0 | simplify-2026 |
 | [TerraPower](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) | Operations Technical Data Intern | Everett, WA | Summer 2027 | 2026-12-05 | 0 | simplify-2026 |
 | [Preference Model](https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true) | Research Fellow - Alignment & Safety | SF | Winter 2027, Summer 2027 | 2026-12-05 | 0 | simplify-2026 |
 | [Honeywell](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301) | Full Stack Data Engineer Co-op | Atlanta, GA | N/A | 2026-12-04 | 1 | simplify-2026 |
@@ -30,6 +31,7 @@
 | [TikTok](https://lifeattiktok.com/search/7715237361527572741) | Eco & Social Creation Project Intern | San Jose, CA | Winter 2027 | 2026-12-04 | 1 | simplify-2026 |
 | [Toyota Research Institute](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374/apply) | Automated Driving Advanced Development Intern - Pre-training and Interpretability | Los Altos, CA | N/A | 2026-12-04 | 1 | simplify-2026 |
 | [Keysight Technologies](https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us) | Machine Learning Engineer Intern | Santa Rosa, CA | Summer 2027 | 2026-12-04 | 1 | simplify-2026 |
+| [Roche](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666) | Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution | Santa Clara, CA | Summer 2027 | 2026-12-04 | 1 | simplify-2026 |
 | [Snap](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689) | Research Intern | Bellevue, WA | Summer 2027 | 2026-12-04 | 1 | simplify-2026 |
 | [Tencent](https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458) | Large Model Algorithm Researcher Intern | Palo Alto, CA | N/A | 2026-12-04 | 1 | simplify-2026 |
 | [Applied Materials](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872) | Product Line Management Intern | Santa Clara, CA | Summer 2027 | 2026-12-04 | 1 | simplify-2026 |
