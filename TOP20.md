@@ -8,10 +8,10 @@ Ranked by freshness + company tier + role category.
 
 | # | Company | Role | Location | Terms | Date Posted | Apply |
 |---|---|---|---|---|---|---|
-| 1 | **Amazon** | Software Engineer Intern | San Francisco, CA |  | 2026-12-04 (1d ago) | [Apply](https://go.vansh.nyc/1T1) |
-| 2 | **Microsoft** | Research Intern - AI System Architecture Modeling and Performance | Redmond, WA, Hillsboro, OR | N/A | 2026-12-04 (1d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557115280) |
-| 3 | **Tesla** | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | Summer 2027 | 2026-12-04 (1d ago) | [Apply](https://www.tesla.com/careers/search/job/292179) |
-| 4 | **NVIDIA** | PhD Research Intern - User Simulation and Advanced Synthetic Data Generation | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-03 (2d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933) |
+| 1 | **NVIDIA** | Agentic AI Engineer Intern - Summer 2027 | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-04 (1d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) |
+| 2 | **Amazon** | Software Engineer Intern | San Francisco, CA |  | 2026-12-04 (1d ago) | [Apply](https://go.vansh.nyc/1T1) |
+| 3 | **Microsoft** | Research Intern - AI System Architecture Modeling and Performance | Redmond, WA, Hillsboro, OR | N/A | 2026-12-04 (1d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557115280) |
+| 4 | **Tesla** | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | Summer 2027 | 2026-12-04 (1d ago) | [Apply](https://www.tesla.com/careers/search/job/292179) |
 | 5 | **Meta** | Research Scientist Intern - Agentic Robot Policy | Redmond, WA | N/A | 2026-12-03 (2d ago) | [Apply](https://www.metacareers.com/jobs/2145755106044175) |
 | 6 | **Palantir** | Forward Deployed Software Engineer Intern, US Government | Washington, DC |  | 2026-12-03 (2d ago) | [Apply](https://go.vansh.nyc/1PQ) |
 | 7 | **Apple** | Adaptive Modeling Speech Intern | Cambridge, UK | N/A | 2026-12-02 (3d ago) | [Apply](https://jobs.apple.com/en-us/details/200697450) |
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (35d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-05 02:50 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-05 14:44 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
