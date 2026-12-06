@@ -1,9 +1,13 @@
-# Other (1928)
+# Other (1933)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Squarepoint Capital](https://go.vansh.nyc/1Tw) | Software Developer Intern | Montreal, Canada |  | 2026-12-06 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Capital Blue Cross](https://go.vansh.nyc/1Tx) | AI-Assisted Development Intern | Harrisburg, PA |  | 2026-12-06 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Frost](https://go.vansh.nyc/1Ts) | Security Analyst Intern | San Antonio, TX |  | 2026-12-06 | 0 | vanshb03-2026, vanshb03-2027 |
+| [RGA Reinsurance Company](https://go.vansh.nyc/1Tr) | Global Technology Intern | Creve Coeur, MO |  | 2026-12-06 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Seven Research](https://go.vansh.nyc/1Tc) | Machine Learning Engineer Intern | New York, NY |  | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
 | [North Carolina's Electric Cooperatives](https://go.vansh.nyc/1SR) | Cybersecurity Intern | Raleigh, NC |  | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
 | [CCC Intelligent Solutions](https://go.vansh.nyc/1Tk) | Security Intern | Chicago, IL |  | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -23,8 +27,10 @@
 | [TerraPower](https://go.vansh.nyc/1T0) | AI Developer Intern, Finance | Bellevue, WA |  | 2026-12-04 | 2 | vanshb03-2026, vanshb03-2027 |
 | [TerraPower](https://go.vansh.nyc/1SX) | AI Developer Intern, HR Technology and Workforce Intelligence | Bellevue, WA |  | 2026-12-04 | 2 | vanshb03-2026, vanshb03-2027 |
 | [ATSG](https://go.vansh.nyc/1Sw) | Cybersecurity Intern, ATG | Wilmington, OH |  | 2026-12-04 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Intact Insurance Specialty Solutions](https://go.vansh.nyc/1Tu) | Cybersecurity Intern | Raleigh, NC |  | 2026-12-04 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Capcom](https://go.vansh.nyc/1Sh) | Data Science & Business Analytics Intern | San Francisco, CA, Remote, United States |  | 2026-12-04 | 2 | vanshb03-2026, vanshb03-2027 |
 | [DLH Corporation](https://go.vansh.nyc/1ST) | AI & Technology Support Intern | Remote, United States |  | 2026-12-04 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Rescale](https://go.vansh.nyc/1Tt) | HPC Engineer Intern, Services | Remote, United States |  | 2026-12-04 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Chick-fil-A](https://go.vansh.nyc/1Sf) | Digital Transformation & Technology Software Engineer Intern | Atlanta, GA |  | 2026-12-04 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Chick-fil-A](https://go.vansh.nyc/1Se) | Digital Transformation and Technology Software Engineer Intern | Atlanta, GA |  | 2026-12-04 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Chick-fil-A](https://go.vansh.nyc/1Tg) | Digital Transformation & Technology Software Engineer Intern | United States |  | 2026-12-04 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -334,7 +340,6 @@
 | [MITRE](https://go.vansh.nyc/1GB) | Generative and Agentic AI Intern | McLean, VA |  | 2026-11-23 | 13 | vanshb03-2026, vanshb03-2027 |
 | [GrayMatter Robotics](https://go.vansh.nyc/1QT) | Robotics Engineering Intern, Systems & Applications | Carson, CA |  | 2026-11-23 | 13 | vanshb03-2026, vanshb03-2027 |
 | [Barclays](https://go.vansh.nyc/1LV) | Markets Quantitative Analyst Intern | New York, NY |  | 2026-11-23 | 13 | vanshb03-2026, vanshb03-2027 |
-| [Idaho National Laboratory](https://go.vansh.nyc/1Hw) | Digital Engineering Intern | Idaho Falls, ID |  | 2026-11-23 | 13 | vanshb03-2026, vanshb03-2027 |
 | [Don't Panic Labs](https://go.vansh.nyc/1H7) | Software Engineering Intern 2 | Lincoln, NE |  | 2026-11-23 | 13 | vanshb03-2026, vanshb03-2027 |
 | [Aon](https://go.vansh.nyc/1H4) | IT / Cybersecurity Engineer Intern | Chicago, IL |  | 2026-11-23 | 13 | vanshb03-2026, vanshb03-2027 |
 | [ManTech](https://go.vansh.nyc/1H5) | CNO Developer Intern | Remote, United States |  | 2026-11-23 | 13 | vanshb03-2026, vanshb03-2027 |

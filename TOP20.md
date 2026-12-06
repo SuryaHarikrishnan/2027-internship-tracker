@@ -14,14 +14,14 @@ Ranked by freshness + company tier + role category.
 | 4 | **Tesla** | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | Summer 2027 | 2026-12-04 (2d ago) | [Apply](https://www.tesla.com/careers/search/job/292179) |
 | 5 | **Meta** | Research Scientist Intern - Agentic Robot Policy | Redmond, WA | N/A | 2026-12-03 (3d ago) | [Apply](https://www.metacareers.com/jobs/2145755106044175) |
 | 6 | **Palantir** | Forward Deployed Software Engineer Intern, US Government | Washington, DC |  | 2026-12-03 (3d ago) | [Apply](https://go.vansh.nyc/1PQ) |
-| 7 | **Apple** | Adaptive Modeling Speech Intern | Cambridge, UK | N/A | 2026-12-02 (4d ago) | [Apply](https://jobs.apple.com/en-us/details/200697450) |
-| 8 | **Anduril** | Optical Engineer Intern | Waltham, MA, Boulder, CO | Summer 2027 | 2026-12-01 (5d ago) | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
-| 9 | **Netflix** | Machine Learning/Artificial Intelligence Scientist Intern | LA, Los Gatos, CA, NYC | Summer 2027 | 2026-12-01 (5d ago) | [Apply](https://explore.jobs.netflix.net/careers/job/790319819645) |
-| 10 | **Robinhood** | Software Engineer Intern - iOS | Menlo Park, CA | Summer 2027 | 2026-12-01 (5d ago) | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735) |
-| 11 | **Waymo** | Generative Sensor Simulation Intern - PhD | Mountain View, CA | Summer 2027 | 2026-11-30 (6d ago) | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8414710) |
-| 12 | **Datadog** | Research Science Intern | NYC | N/A | 2026-11-30 (6d ago) | [Apply](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) |
-| 13 | **Snap** | Research Intern | Bellevue, WA | Summer 2027 | 2026-12-04 (2d ago) | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689) |
-| 14 | **Intel** | Research PhD Intern - AI Systems | Hillsboro, OR | N/A | 2026-12-04 (2d ago) | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Research-PhD-Intern---AI-Systems_JR0289305) |
+| 7 | **Intel** | GPU Compiler Engineer Intern | Hillsboro, OR, Folsom, CA | N/A | 2026-12-06 (0d ago) | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517) |
+| 8 | **Apple** | Adaptive Modeling Speech Intern | Cambridge, UK | N/A | 2026-12-02 (4d ago) | [Apply](https://jobs.apple.com/en-us/details/200697450) |
+| 9 | **Anduril** | Optical Engineer Intern | Waltham, MA, Boulder, CO | Summer 2027 | 2026-12-01 (5d ago) | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) |
+| 10 | **Netflix** | Machine Learning/Artificial Intelligence Scientist Intern | LA, Los Gatos, CA, NYC | Summer 2027 | 2026-12-01 (5d ago) | [Apply](https://explore.jobs.netflix.net/careers/job/790319819645) |
+| 11 | **Robinhood** | Software Engineer Intern - iOS | Menlo Park, CA | Summer 2027 | 2026-12-01 (5d ago) | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735) |
+| 12 | **Waymo** | Generative Sensor Simulation Intern - PhD | Mountain View, CA | Summer 2027 | 2026-11-30 (6d ago) | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8414710) |
+| 13 | **Datadog** | Research Science Intern | NYC | N/A | 2026-11-30 (6d ago) | [Apply](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) |
+| 14 | **Snap** | Research Intern | Bellevue, WA | Summer 2027 | 2026-12-04 (2d ago) | [Apply](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689) |
 | 15 | **TikTok** | Product Operations Project Intern - Search Model Data | San Jose, CA | Summer 2027 | 2026-12-04 (2d ago) | [Apply](https://lifeattiktok.com/search/7715241627905100037) |
 
 ## 🚀 Top 5 Startups — YC-backed, actively hiring
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (36d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-06 02:13 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-06 14:44 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
