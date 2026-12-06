@@ -1,4 +1,4 @@
-# Software Engineering (1322)
+# Software Engineering (1321)
 
 [← back to index](../README.md)
 
@@ -23,7 +23,6 @@
 | [Tesla](https://www.tesla.com/careers/search/job/291830) | Software Engineer Intern - Robotaxi | Austin, TX | Summer 2027 | 2026-12-04 | 2 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) | Agentic AI Engineer Intern - Summer 2027 | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-04 | 2 | simplify-2026 |
 | [T-Mobile](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364) | Software Engineering AI & Data Intelligence Intern | Bellevue, WA | Summer 2027 | 2026-12-04 | 2 | simplify-2026 |
-| [Parsons](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---Remote-Any-Location/Computer-Engineering---Intern--Spring-2027-_R189303) | Computer Engineering Intern | Remote in USA | Spring 2027 | 2026-12-04 | 2 | simplify-2026 |
 | [OCLC](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982) | Software Engineer Intern | Dublin, OH | Summer 2027 | 2026-12-04 | 2 | simplify-2026 |
 | [OCLC](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980) | Test Engineer Intern | Dublin, OH | N/A | 2026-12-04 | 2 | simplify-2026 |
 | [NCR Voyix](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3) | Software Engineer Intern | Atlanta, GA | Summer 2027 | 2026-12-04 | 2 | simplify-2026 |

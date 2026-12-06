@@ -1,14 +1,19 @@
-# Other (1933)
+# Other (1938)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [SemiAnalysis](https://go.vansh.nyc/1TB) | AI Tokenomics Intern | San Francisco, CA |  | 2026-12-06 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Squarepoint Capital](https://go.vansh.nyc/1Tw) | Software Developer Intern | Montreal, Canada |  | 2026-12-06 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Capital Blue Cross](https://go.vansh.nyc/1Tx) | AI-Assisted Development Intern | Harrisburg, PA |  | 2026-12-06 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Frost](https://go.vansh.nyc/1Ts) | Security Analyst Intern | San Antonio, TX |  | 2026-12-06 | 0 | vanshb03-2026, vanshb03-2027 |
 | [RGA Reinsurance Company](https://go.vansh.nyc/1Tr) | Global Technology Intern | Creve Coeur, MO |  | 2026-12-06 | 0 | vanshb03-2026, vanshb03-2027 |
+| [ProArch](https://go.vansh.nyc/1TF) | Cybersecurity Intern, Security Consulting | Atlanta, GA |  | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Lindsay](https://go.vansh.nyc/1TE) | Cybersecurity Intern | Omaha, NE |  | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Seven Research](https://go.vansh.nyc/1Tc) | Machine Learning Engineer Intern | New York, NY |  | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Cintas](https://go.vansh.nyc/1TD) | IT Intern, Security, Governance, Risk, & Compliance | Mason, OH |  | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Americo: We’re in this for life!](https://go.vansh.nyc/1TC) | Cybersecurity Intern | Kansas City, MO |  | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
 | [North Carolina's Electric Cooperatives](https://go.vansh.nyc/1SR) | Cybersecurity Intern | Raleigh, NC |  | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
 | [CCC Intelligent Solutions](https://go.vansh.nyc/1Tk) | Security Intern | Chicago, IL |  | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Marathon Petroleum](https://go.vansh.nyc/1Tl) | Digital/Information Technology Co-op | Findlay, OH, San Antonio, TX |  | 2026-12-05 | 1 | vanshb03-2026, vanshb03-2027 |
