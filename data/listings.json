@@ -1,5 +1,160 @@
 [
   {
+    "date_updated": 1796706411,
+    "url": "https://go.vansh.nyc/1UN",
+    "locations": [
+      "Detroit, MI",
+      "Charlotte, NC"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Ally Financial",
+    "title": "Technology Intern, Software Engineering",
+    "source": "vanshb03",
+    "id": "de4d7d37-8517-4ec2-815b-dda53fef8f97",
+    "date_posted": 1796601600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796702543,
+    "url": "https://go.vansh.nyc/1UL",
+    "locations": [
+      "Carlsbad, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "ViaSat",
+    "title": "Cybersecurity Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "8c230c25-a9e1-4f29-b5cb-c6ed0c53ef58",
+    "date_posted": 1796702451,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796702266,
+    "url": "https://go.vansh.nyc/1UH",
+    "locations": [
+      "Northville, MI"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Cooper Standard",
+    "title": "AI & Digital Tools Intern, Fluids Product Development",
+    "source": "vanshb03",
+    "id": "255781d5-edc4-4b1e-9d19-1bc65d20923e",
+    "date_posted": 1796601600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796699258,
+    "url": "https://go.vansh.nyc/1UG",
+    "locations": [
+      "Remote",
+      "United States",
+      "Princeton, NJ"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Bristol Myers Squibb",
+    "title": "Agentic AI & Enterprise Workflow Automation Intern",
+    "source": "vanshb03",
+    "id": "add86af4-ad38-444e-962c-ad8bb7255460",
+    "date_posted": 1796601600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796699226,
+    "url": "https://go.vansh.nyc/1UE",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Smartsheet Job Ads",
+    "title": "Software Engineer Intern, Find Team",
+    "source": "vanshb03",
+    "id": "3abd5378-86e6-4f19-a152-f1b5e6e728ff",
+    "date_posted": 1796686226,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796699226,
+    "url": "https://go.vansh.nyc/1UF",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Smartsheet Job Ads",
+    "title": "Software Engineering Intern, Vsactual",
+    "source": "vanshb03",
+    "id": "fc15cff5-8f4f-4ba3-977b-43cdbc79848f",
+    "date_posted": 1796688194,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "ByteDance",
+    "id": "98b5a9b6-9b3e-4e0a-9a9c-906ca759af1a",
+    "title": "Software Engineer Intern - Infrastructure Distributed Storage",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1796697721,
+    "date_posted": 1796697591,
+    "url": "https://jobs.bytedance.com/en/position/7714139341548554501/detail",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/ByteDance",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "Woven",
@@ -624,7 +779,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -1279,7 +1436,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -1306,7 +1465,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -7886,7 +8047,7 @@
     "company_name": "Ambiq",
     "id": "780a421e-85a2-42ff-b5dd-2ce7fea25aea",
     "title": "Verification Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -62830,7 +62991,7 @@
     "company_name": "Canadian Strategic Missions",
     "id": "0398ec3d-cdf1-4c12-9aab-b7ff257065b7",
     "title": "Engineering Intern - Labs",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -72236,7 +72397,7 @@
     "company_name": "FieldPulse",
     "id": "e2891986-e22a-4697-9681-abff81a91c81",
     "title": "Product Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -162421,7 +162582,7 @@
     "company_name": "GlobalFoundries",
     "id": "aa6b3f61-8852-49af-89cc-be95af37f033",
     "title": "New Product Development Test Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -207940,7 +208101,7 @@
     "company_name": "Meta",
     "id": "966f0f0e-d5c7-48c6-ac8f-b3f2ca30d81a",
     "title": "Software Engineer Intern - Systems and Infrastructure - PhD",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026",
       "Spring 2026",
@@ -210140,7 +210301,7 @@
     "company_name": "Judi Health",
     "id": "8a42bb1e-8594-4567-9b1b-3293a2451a1f",
     "title": "Data Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -222680,7 +222841,7 @@
     "company_name": "Certara",
     "id": "87936000-a3cf-45e2-86db-6a819789493b",
     "title": "Junior Software Developer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -229766,7 +229927,7 @@
     "company_name": "Wilbur-Ellis",
     "id": "832aac0c-1baa-4c0b-b658-f53d040bb204",
     "title": "Branded Products Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],
@@ -242598,7 +242759,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -248851,7 +249012,7 @@
     "company_name": "Centene",
     "id": "a3df12be-fbf0-4c4f-a784-f55100ad8aaa",
     "title": "Data and Analytics Intern - Undergraduate",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -297480,7 +297641,7 @@
     "company_name": "Pennsylvania State University",
     "id": "93e325b1-07c2-48a6-97eb-affa3dd10b6a",
     "title": "AI/ML Research Support Intern - Visualization and Decision Support Division",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026",
       "Spring 2027"

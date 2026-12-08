@@ -13,8 +13,8 @@ Ranked by freshness + company tier + role category.
 | 3 | **Meta** | Embodied AI Intern - Advanced Manufacturing | Seattle, WA | N/A | 2026-12-07 (1d ago) | [Apply](https://www.metacareers.com/jobs/1788979895518004) |
 | 4 | **Apple** | Character Animation with Neural Networks Intern | London, UK | N/A | 2026-12-07 (1d ago) | [Apply](https://jobs.apple.com/en-us/details/200697249) |
 | 5 | **Microsoft** | Software Engineer Intern - CoreAI | SF, Redmond, WA, NYC | Summer 2027 | 2026-12-07 (1d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
-| 6 | **ByteDance** | Software Engineer Intern, Infrastructure Distributed Storage | San Jose, CA |  | 2026-12-08 (0d ago) | [Apply](https://go.vansh.nyc/1UD) |
-| 7 | **Bristol Myers Squibb** | Agentic AI & Enterprise Workflow Automation Intern | Remote in USA, Princeton, NJ | N/A | 2026-12-07 (1d ago) | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336) |
+| 6 | **ByteDance** | Software Engineer Intern - Infrastructure Distributed Storage | San Jose, CA | N/A | 2026-12-08 (0d ago) | [Apply](https://jobs.bytedance.com/en/position/7714139341548554501/detail) |
+| 7 | **Bristol Myers Squibb** | Agentic AI & Enterprise Workflow Automation Intern | Remote, United States, Princeton, NJ |  | 2026-12-07 (1d ago) | [Apply](https://go.vansh.nyc/1UG) |
 | 8 | **Northrop Grumman** | AI and Data Analyst Intern | Falls Church, VA | Summer 2027 | 2026-12-07 (1d ago) | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262) |
 | 9 | **Pinterest** | Software Engineer Intern | Remote in USA | Summer 2027 | 2026-12-07 (1d ago) | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
 | 10 | **AbbVie** | RDQA External Partner Oversight Intern | North Chicago, IL | Summer 2027 | 2026-12-07 (1d ago) | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) |
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (38d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-08 02:43 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-08 05:33 UTC — rankings update with each refresh. See [README](README.md) for all listings.*

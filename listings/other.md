@@ -1,10 +1,13 @@
-# Other (1940)
+# Other (1946)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [ViaSat](https://go.vansh.nyc/1UL) | Cybersecurity Software Engineer Intern | Carlsbad, CA |  | 2026-12-08 | 0 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/1UD) | Software Engineer Intern, Infrastructure Distributed Storage | San Jose, CA |  | 2026-12-08 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Smartsheet Job Ads](https://go.vansh.nyc/1UF) | Software Engineering Intern, Vsactual | Bellevue, WA |  | 2026-12-08 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Smartsheet Job Ads](https://go.vansh.nyc/1UE) | Software Engineer Intern, Find Team | Bellevue, WA |  | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Milliman](https://go.vansh.nyc/1Uk) | AI Product Engineer Intern, CMH Health | Remote, United States |  | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [XPENG Motors](https://go.vansh.nyc/1Ul) | Research Scientist Intern, Foundation Models, World Models, and Closed-Loop RL | Santa Clara, CA |  | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [MerQube](https://go.vansh.nyc/1Ur) | Financial Engineering Intern | New York, NY |  | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -23,6 +26,9 @@
 | [Shure](https://go.vansh.nyc/1TX) | Artificial Intelligence (AI) Engineering Intern | Niles, IL |  | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [KPMG](https://go.vansh.nyc/1TV) | Cyber Security Intern, Risk Services | Montreal, Canada |  | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [ProArch](https://go.vansh.nyc/1TK) | Cybersecurity Intern, Security Consulting | Rochester, NY |  | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Ally Financial](https://go.vansh.nyc/1UN) | Technology Intern, Software Engineering | Detroit, MI, Charlotte, NC |  | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Cooper Standard](https://go.vansh.nyc/1UH) | AI & Digital Tools Intern, Fluids Product Development | Northville, MI |  | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Bristol Myers Squibb](https://go.vansh.nyc/1UG) | Agentic AI & Enterprise Workflow Automation Intern | Remote, United States, Princeton, NJ |  | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [STV](https://go.vansh.nyc/1UB) | Data Analyst Intern | San Francisco, CA |  | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [RAVE Aerospace](https://go.vansh.nyc/1Uz) | Software Engineering Intern, Test Automation | Laramie, WY |  | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Underwriters Laboratories](https://go.vansh.nyc/1Uy) | Data Science Intern | Remote, United States |  | 2026-12-07 | 1 | vanshb03-2026, vanshb03-2027 |
