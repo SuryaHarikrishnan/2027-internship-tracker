@@ -1,4 +1,4 @@
-# Product Management (263)
+# Product Management (265)
 
 [← back to index](../README.md)
 
@@ -7,6 +7,7 @@
 | [Smartsheet](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) | Product Management Intern - AI Experiences Team | Bellevue, WA | Summer 2027 | 2026-12-07 | 1 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | Product Management MBA Intern | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-07 | 1 | simplify-2026 |
 | [CIBC](https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549) | Payments Associate Intern - Master’s Student - Alternate Solutions Group | Toronto, ON, Canada | Summer 2027 | 2026-12-04 | 4 | simplify-2026 |
+| [Nestle](https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors) | Ecommerce Intern | NYC | Summer 2027 | 2026-12-04 | 4 | simplify-2026 |
 | [Tanium](https://job-boards.greenhouse.io/tanium/jobs/8181019) | Product Management Intern | Durham, NC, Walnut Creek, CA, Bellevue, WA, Addison, TX | Summer 2027 | 2026-12-04 | 4 | simplify-2026 |
 | [Live Nation Entertainment](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753) | Product Management Intern - Festiverse - College Associate | NYC | Summer 2027 | 2026-12-04 | 4 | simplify-2026 |
 | [iHeartMedia](https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3) | Digital Product Management Intern | NYC | Summer 2027 | 2026-12-04 | 4 | simplify-2026 |
@@ -177,6 +178,7 @@
 | [Rockwell Automation](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-7261) | Product Management Intern - Digital Client | Mequon, WI | Winter 2026 | 2026-09-30 | 69 | simplify-2026 |
 | [Acuity](https://careers.acuityinc.com/job/Conyers-Intern-Product-Management-Technology-GA-30012/1435075400/?ats=successfactors) | Product Management Technology Intern | Conyers, GA | Summer 2027 | 2026-09-29 | 70 | simplify-2026 |
 | [Acuity](https://careers.acuityinc.com/job/Atlanta-Finance-AI-Product-Management-Intern-Onsite-GA-30309/1434874300/?ats=successfactors) | Finance AI Product Management Intern | Atlanta, GA | Summer 2027 | 2026-09-29 | 70 | simplify-2026 |
+| [Altice USA](https://www.optimumcareers.com/job/Bethpage-Intern-Mobile-Device-Product-Management-NY-11714/1434760800/?ats=successfactors) | Mobile Device Product Management Intern | Bethpage, NY | Winter 2026 | 2026-09-29 | 70 | simplify-2026 |
 | [UL Solutions](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10625) | Product Management Intern | Northbrook, IL, Chicago, IL | Summer 2027 | 2026-09-28 | 71 | simplify-2026 |
 | [W.R. Berkley](https://careers-berkley.icims.com/jobs/14461/job?mobile=true&needsRedirect=false) | Product Management Analyst Intern | Urbandale, IA | Summer 2026 | 2026-09-25 | 74 | simplify-2026 |
 | [Tradeweb](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301930) | Digital Assets Intern | NYC | Summer 2027 | 2026-09-24 | 75 | simplify-2026 |

@@ -1,9 +1,12 @@
-# Quantitative Finance (192)
+# Quantitative Finance (195)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Validus Risk Management](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) | Macro Strategies Intern Co-op | Toronto, ON, Canada | Winter 2027 | 2026-12-08 | 0 | simplify-2026 |
+| [Kroll Bond Rating Agency](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) | Quantitative Modeling Intern | NYC | Summer 2027 | 2026-12-08 | 0 | simplify-2026 |
+| [Arthur J. Gallagher & Co.](https://jobs.ajg.com/jobs/72275?icims=1&lang=en-us) | Actuarial Intern | Leeds, UK | Summer 2027 | 2026-12-08 | 0 | simplify-2026 |
 | [MerQube](https://job-boards.greenhouse.io/merqube/jobs/4734604006) | Financial Engineering Intern | NYC | Summer 2027 | 2026-12-07 | 1 | simplify-2026 |
 | [Rabobank](https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/New-York-NY/GEM-Summer-Commodities-Intern_JR_00146162) | GEM Summer Commodities Intern | NYC | Summer 2027 | 2026-12-07 | 1 | simplify-2026 |
 | [Keyrock](https://jobs.ashbyhq.com/keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1/application?embed=true) | DeFi Quantitative Research Intern - Digital Assets Market Making | London, UK, Brussels, Belgium | Spring 2027 | 2026-12-06 | 2 | simplify-2026 |
