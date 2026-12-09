@@ -1,9 +1,10 @@
-# Other (1936)
+# Other (1938)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Autonomique](https://go.vansh.nyc/1VD) | Robotics/Physical AI Manipulation Intern | Menlo Park, CA |  | 2026-12-09 | 0 | vanshb03-2026, vanshb03-2027 |
 | [ViaSat](https://go.vansh.nyc/1Vj) | Software Engineer Intern | San Jose, CA, Carlsbad, CA, New York, NY |  | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
 | [LinkedIn](https://go.vansh.nyc/1Vf) | Information Security Engineering Intern, Detection and Response | Sunnyvale, CA |  | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Mercury](https://go.vansh.nyc/1Vd) | Software Engineering Intern | New York, NY, San Francisco, CA |  | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -20,6 +21,7 @@
 | [ViaSat](https://go.vansh.nyc/1UL) | Cybersecurity Software Engineer Intern | Carlsbad, CA |  | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/1UD) | Software Engineer Intern, Infrastructure Distributed Storage | San Jose, CA |  | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Smartsheet Job Ads](https://go.vansh.nyc/1UF) | Software Engineering Intern, Vsactual | Bellevue, WA |  | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Generac](https://go.vansh.nyc/1VC) | Software Engineer Co-op | Toronto, Canada |  | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
 | [T-Mobile](https://go.vansh.nyc/1Vu) | Software Engineering Intern, AI & Data Intelligence | Bellevue, WA |  | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Proofpoint](https://go.vansh.nyc/1Vq) | AI Platform Engineer Intern, Enterprise AI Enablement | Sunnyvale, CA |  | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |
 | [IDT](https://go.vansh.nyc/1Vg) | AI Software Engineer Intern | Mount Laurel, NJ |  | 2026-12-08 | 1 | vanshb03-2026, vanshb03-2027 |

@@ -8,7 +8,6 @@
 | [Kroll Bond Rating Agency](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) | Quantitative Modeling Intern | NYC | Summer 2027 | 2026-12-08 | 1 | simplify-2026 |
 | [Arthur J. Gallagher & Co.](https://jobs.ajg.com/jobs/72275?icims=1&lang=en-us) | Actuarial Intern | Leeds, UK | Summer 2027 | 2026-12-08 | 1 | simplify-2026 |
 | [MerQube](https://job-boards.greenhouse.io/merqube/jobs/4734604006) | Financial Engineering Intern | NYC | Summer 2027 | 2026-12-07 | 2 | simplify-2026 |
-| [Rabobank](https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/New-York-NY/GEM-Summer-Commodities-Intern_JR_00146162) | GEM Summer Commodities Intern | NYC | Summer 2027 | 2026-12-07 | 2 | simplify-2026 |
 | [Keyrock](https://jobs.ashbyhq.com/keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1/application?embed=true) | DeFi Quantitative Research Intern - Digital Assets Market Making | London, UK, Brussels, Belgium | Spring 2027 | 2026-12-06 | 3 | simplify-2026 |
 | [Teza Technologies](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true) | Quantitative Research Intern | London, UK, Austin, TX, Yerevan, Armenia | Summer 2027 | 2026-12-04 | 5 | simplify-2026 |
 | [First Citizens BancShares](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us) | Model Risk/Validation Intern - Model Risk Management/Validation | Raleigh, NC | Summer 2027 | 2026-12-03 | 6 | simplify-2026 |
@@ -191,6 +190,7 @@
 | [Susquehanna International Group (SIG)](https://careers-sig.icims.com/jobs/10822/job?mobile=true&needsRedirect=false) | Quantitative Systematic Trading Intern - PhD | Philadelphia, PA, NYC | Summer 2027 | 2026-06-29 | 163 | simplify-2026 |
 | [TransMarket Group](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151569007?gh_jid=5151569007) | Quantitative Trader Intern | Chicago, IL | Winter 2026, Spring 2027, Summer 2027 | 2026-06-02 | 190 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [GSA Capital](https://job-boards.greenhouse.io/gsacapital/jobs/8570661002) | Quantitative Researcher Intern | London, UK, NYC | N/A | 2026-05-29 | 194 | simplify-2026 |
+| [Base Power](https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e/application) | Quantitative Developer Intern | Austin, TX | Summer 2026 | 2026-05-27 | 196 | simplify-2026 |
 | [Susquehanna International Group (SIG)](https://careers-sig.icims.com/jobs/10821/job?mobile=true&needsRedirect=false) | Quantitative Systematic Trading Intern | Ardmore, PA | Summer 2027 | 2026-04-21 | 232 | simplify-2026 |
 | [Susquehanna International Group (SIG)](https://careers-sig.icims.com/jobs/10817/job?mobile=true&needsRedirect=false) | Quantitative Research Intern - PhD: Summer 2027 | Ardmore, PA | Summer 2027 | 2026-04-21 | 232 | simplify-2026 |
 | [Susquehanna International Group (SIG)](https://careers-sig.icims.com/jobs/10823/job?mobile=true&needsRedirect=false) | Quantitative Systematic Trading Intern - Master's: Summer 2027 | Ardmore, PA | Summer 2027 | 2026-04-21 | 232 | simplify-2026 |

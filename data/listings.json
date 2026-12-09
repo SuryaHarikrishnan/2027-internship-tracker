@@ -1,5 +1,47 @@
 [
   {
+    "date_updated": 1796789349,
+    "url": "https://go.vansh.nyc/1VD",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Autonomique",
+    "title": "Robotics/Physical AI Manipulation Intern",
+    "source": "vanshb03",
+    "id": "1da967f0-7a5b-4bb3-962b-ca1abf65a5a7",
+    "date_posted": 1796789267,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796789206,
+    "url": "https://go.vansh.nyc/1VC",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Generac",
+    "title": "Software Engineer Co-op",
+    "source": "vanshb03",
+    "id": "14344e55-d8c3-4bd5-a2e2-4b7f81e9a5c3",
+    "date_posted": 1796688000,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1796782305,
     "url": "https://go.vansh.nyc/1kV",
     "locations": [
@@ -18,6 +60,59 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "The Aerospace Corporation",
+    "id": "8ce759df-3cb0-40d4-b500-41dbd93e5a00",
+    "title": "Computer Science/Data Engineering Intern - Datacentric Platforms and Architectures Department - Information Systems and Cyber Division",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1796782167,
+    "date_posted": 1796688000,
+    "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436",
+    "locations": [
+      "El Segundo, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/The-Aerospace-Corporation",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Samsung Research America",
+    "id": "8383d2e6-d632-42ce-a63a-7b25c42295fd",
+    "title": "Machine Learning Research Engineer Intern - AI Agent Security",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796782029,
+    "date_posted": 1796776348,
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Samsung-Research-America",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -6722,7 +6817,7 @@
     "company_name": "Rabobank",
     "id": "97968f22-4481-4e24-9a6a-e1de62b6d65d",
     "title": "GEM Summer Commodities Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -24959,7 +25054,7 @@
     "company_name": "Synopsys",
     "id": "e501a2aa-2c41-4e32-96d8-08df2a35aeb0",
     "title": "Technical-Engineering Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -176551,7 +176646,7 @@
     "company_name": "Micron Technology",
     "id": "9871f1a0-f26f-46d9-85fc-0ff364df8d99",
     "title": "SMS Pathfinding Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -182504,7 +182599,7 @@
     "company_name": "Patreon",
     "id": "55628d30-a337-40eb-9aa0-d4fe2dc1d4ff",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -182531,7 +182626,7 @@
     "company_name": "Patreon",
     "id": "f6a2b87f-8d79-42e5-b672-1818e34256c5",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -245585,7 +245680,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -257307,7 +257402,7 @@
     "company_name": "Emergent Labs",
     "id": "bff4510b-7399-4839-ba08-b08b5f2b5538",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -286687,7 +286782,7 @@
     "company_name": "Kinaxis",
     "id": "5ac1d7a8-5581-4468-b12a-92c221dd3cd0",
     "title": "Developer Intern - AI Solutions",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -334716,7 +334811,7 @@
     "company_name": "Clyde Companies",
     "id": "88972c67-d774-451f-b5f3-ae9d047a6191",
     "title": "Enterprise Business Solutions Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -379841,7 +379936,7 @@
     "company_name": "Human Computer Lab",
     "id": "93005bff-d5f2-49e9-bcee-112d24984b29",
     "title": "Controls Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -380609,7 +380704,7 @@
     "company_name": "Base Power",
     "id": "55f6de1b-c6ba-4ae1-a357-c089a2c549ac",
     "title": "Firmware Engineer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Fall 2026"
     ],
@@ -435899,32 +435994,6 @@
     "degrees": [
       "Bachelor's"
     ],
-    "url": "https://jobs.dayforcehcm.com/en-US/otg/CANDIDATEPORTAL/jobs/39712",
-    "company_name": "On the Go",
-    "title": "Software Intern",
-    "locations": [
-      "New York, NY"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "DereC4",
-    "id": "11cbf164-5975-475d-8059-97d2aa75e0bf",
-    "date_posted": 1776054371,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1779873153,
-    "sponsorship": "Other",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
     "url": "https://gainsystems.applytojob.com/apply/LYgorNYL2m/Data-Science-Intern",
     "company_name": "GAINS",
     "title": "Data Science Intern",
@@ -436570,7 +436639,7 @@
     "company_name": "Base Power",
     "id": "e2e3917f-309a-4c40-9db2-2b8beedf29be",
     "title": "Software Engineer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2026"
     ],
@@ -436620,7 +436689,7 @@
     "company_name": "Base Power",
     "id": "7d1cf43e-e1f6-4c90-8aff-9370057da6ba",
     "title": "Quantitative Developer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2026"
     ],
@@ -447003,7 +447072,7 @@
     "company_name": "Nuclear Promise X",
     "id": "f86d892b-fb64-4c55-97c8-e0ad57d5c369",
     "title": "Software Developer Intern - Digital Transformation",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -485042,32 +485111,6 @@
     "degrees": [
       "Bachelor's"
     ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1776440234,
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://careers.leonardodrs.com/job/Cypress-2026-Technical-Co-Op-Intern-Software-Engineering-Cypress-CA-CA-90630/1381187400",
-    "company_name": "Leonardo DRS",
-    "title": "Technical Co-Op Intern - Software Engineering",
-    "locations": [
-      "Cypress, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "DereC4",
-    "id": "3b67fbae-f90f-4a69-8f60-ec73bb398ac4",
-    "date_posted": 1776054294,
-    "company_url": "",
-    "is_visible": true,
     "_sources": [
       "simplify-2026"
     ]
