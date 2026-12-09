@@ -1,4 +1,4 @@
-# Product Management (267)
+# Product Management (264)
 
 [← back to index](../README.md)
 
@@ -28,7 +28,6 @@
 | [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794) | Liquidity Product Intern - Liquidity Product Team | Boston, MA | Summer 2027 | 2026-12-02 | 7 | simplify-2026 |
 | [Arch Capital Group](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) | Digital Product Management Intern | Greensboro, NC | Summer 2027 | 2026-12-02 | 7 | simplify-2026 |
 | [Podium](https://job-boards.greenhouse.io/podium81/jobs/8395930) | Product Intern | Lehi, UT | Spring 2027, Summer 2027 | 2026-12-01 | 8 | simplify-2026 |
-| [Hootsuite](https://job-boards.greenhouse.io/hootsuite/jobs/8435156) | Product Management Co-op Intern - Product Management | London, UK | Winter 2027 | 2026-12-01 | 8 | simplify-2026 |
 | [Insulet](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170) | Product Management Intern | Massachusetts | Summer 2027 | 2026-12-01 | 8 | simplify-2026 |
 | [Veradigm](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) | Product Management Intern | Raleigh, NC | Spring 2027 | 2026-12-01 | 8 | simplify-2026 |
 | [Lennox International](https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false) | Product Management Intern | Richardson, TX | N/A | 2026-12-01 | 8 | simplify-2026 |
@@ -50,7 +49,6 @@
 | [Intuitive Surgical](https://jobs.smartrecruiters.com/Intuitive/744000163546809) | Product Management MBA Intern | Sunnyvale, CA | Summer 2027 | 2026-11-24 | 15 | simplify-2026 |
 | [Rubrik](https://www.rubrik.com/company/careers/departments/job.8412766?gh_jid=8412766) | Product Management Intern - Managed Service Provider | Palo Alto, CA | Winter 2027 | 2026-11-24 | 15 | simplify-2026 |
 | [Fanatics](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4519886009) | Product Management Intern - Card Tech | NYC | Summer 2027 | 2026-11-24 | 15 | simplify-2026 |
-| [CrowdStrike](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Product-Engineering-Intern---Falcon-Guardian_R30622) | Product Engineer Intern - Falcon Guardian | Redmond, WA, Sunnyvale, CA | Summer 2027 | 2026-11-24 | 15 | simplify-2026 |
 | [Illumio](https://jobs.ashbyhq.com/illumio/1dbbc51c-ede6-4067-98df-9e4d9d06f6d3/application?embed=true) | Product Manager Intern | Sunnyvale, CA | Summer 2027 | 2026-11-23 | 16 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Illumio](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101/application?embed=true) | Product Management Intern - Solution Economics | Sunnyvale, CA | Summer 2027 | 2026-11-23 | 16 | simplify-2026 |
 | [Illumio](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af/application?embed=true) | Technical Product Management Intern | Sunnyvale, CA | Summer 2027 | 2026-11-23 | 16 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -188,7 +186,6 @@
 | [Colgate-Palmolive](https://jobs.colgate.com/job/Overland-Park-Digital-Product-Management-Intern-KS-66062/1433024300/?ats=successfactors) | Digital Product Management Intern | Overland Park, KS | Summer 2027 | 2026-09-23 | 77 | simplify-2026 |
 | [Keenfinity](https://jobs.smartrecruiters.com/Keenfinity/744000151396749) | Product Development Co-op | Fairport, NY | Winter 2026 | 2026-09-23 | 77 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7686394581777631541/detail) | Product Management Project Intern - Global Payment | San Jose, CA | Summer 2027 | 2026-09-22 | 78 | simplify-2026 |
-| [Rivian](https://careers.rivian.com/jobs/33793?icims=1) | MBA Intern Co-op - Product Management Product Development | Palo Alto, CA | Spring 2027 | 2026-09-22 | 78 | simplify-2026 |
 | [AutoZone](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155427) | Ecommerce Intern | Memphis, TN | Summer 2027 | 2026-09-21 | 79 | simplify-2026 |
 | [General Motors](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Product-Management--MBA-_JR-202620538) | Product Management Intern - Digital Product | Austin, TX, Warren, MI | Summer 2027 | 2026-09-18 | 82 | simplify-2026 |
 | [Tradeweb](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301926) | Emerging Markets Internship | NYC | Summer 2027 | 2026-09-17 | 83 | simplify-2026 |

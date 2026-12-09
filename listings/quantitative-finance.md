@@ -1,4 +1,4 @@
-# Quantitative Finance (186)
+# Quantitative Finance (185)
 
 [← back to index](../README.md)
 
@@ -135,7 +135,6 @@
 | [iSAM](https://job-boards.eu.greenhouse.io/isam/jobs/4949792101) | PhD Quantitative Research Intern | London, UK | Winter 2026, Summer 2027 | 2026-08-10 | 121 | simplify-2026 |
 | [Capula](https://apply.workable.com/capula-investment-management-ltd/j/A15A62A8BE/apply) | Trading and Research Intern | London, UK | Summer 2027 | 2026-08-08 | 123 | simplify-2026 |
 | [DV Trading](https://job-boards.greenhouse.io/dvtrading/jobs/4719118005) | Quantitative Risk Intern | Chicago, IL | Summer 2027 | 2026-08-04 | 127 | simplify-2026 |
-| [Chicago Trading Company](https://job-boards.greenhouse.io/chicagotradingcampus/jobs/4716930005) | Quantitative Trading Intern | Chicago, IL | Summer 2027 | 2026-08-03 | 128 | simplify-2026 |
 | [TransMarket Group](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151581007?gh_jid=5151581007) | Algorithmic Trader Intern | Chicago, IL | Fall 2026 | 2026-08-03 | 128 | simplify-2026 |
 | [Jane Street](https://www.janestreet.com/join-jane-street/apply/8474407002?gh_jid=8474407002) | Quantitative Trader | London, UK | N/A | 2026-08-03 | 128 | simplify-2026 |
 | [Jane Street](https://www.janestreet.com/join-jane-street/apply/8474416002?gh_jid=8474416002) | Quantitative Researcher | London, UK | N/A | 2026-08-03 | 128 | simplify-2026 |
