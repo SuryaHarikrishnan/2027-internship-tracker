@@ -1,4 +1,4 @@
-# Today's Top 20 — 2026-12-08
+# Today's Top 20 — 2026-12-09
 
 Updated with every refresh. Apply today — freshness matters.
 
@@ -8,21 +8,21 @@ Ranked by freshness + company tier + role category.
 
 | # | Company | Role | Location | Terms | Date Posted | Apply |
 |---|---|---|---|---|---|---|
-| 1 | **Amazon** | ASIC Engineer Intern | Cupertino, CA | N/A | 2026-12-08 (0d ago) | [Apply](https://amazon.jobs/en/jobs/10532796/asic-engineer) |
-| 2 | **Boston Dynamics** | Compute Electrical Engineer Co-op | Waltham, MA | Summer 2027, Fall 2027 | 2026-12-08 (0d ago) | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488) |
-| 3 | **Waymo** | Machine Learning Engineer Intern | Mountain View, CA |  | 2026-12-08 (0d ago) | [Apply](https://go.vansh.nyc/1Vb) |
-| 4 | **NVIDIA** | Product Management MBA Intern | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-07 (1d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) |
-| 5 | **Meta** | Embodied AI Intern - Advanced Manufacturing | Seattle, WA | N/A | 2026-12-07 (1d ago) | [Apply](https://www.metacareers.com/jobs/1788979895518004) |
-| 6 | **Apple** | Character Animation with Neural Networks Intern | London, UK | N/A | 2026-12-07 (1d ago) | [Apply](https://jobs.apple.com/en-us/details/200697249) |
-| 7 | **Microsoft** | Software Engineer Intern - CoreAI | SF, Redmond, WA, NYC | Summer 2027 | 2026-12-07 (1d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
-| 8 | **LinkedIn** | Information Security Engineering Intern, Detection and Response | Sunnyvale, CA |  | 2026-12-08 (0d ago) | [Apply](https://go.vansh.nyc/1Vf) |
-| 9 | **AbbVie** | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL |  | 2026-12-08 (0d ago) | [Apply](https://go.vansh.nyc/1Vc) |
-| 10 | **Samsung** | Generative AI Software Engineer Intern | San Jose, CA | N/A | 2026-12-08 (0d ago) | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
-| 11 | **ByteDance** | Software Engineer Intern - Infrastructure Distributed Storage | San Jose, CA | N/A | 2026-12-08 (0d ago) | [Apply](https://jobs.bytedance.com/en/position/7714139341548554501/detail) |
-| 12 | **Bristol Myers Squibb** | Agentic AI & Enterprise Workflow Automation Intern | Remote, United States, Princeton, NJ |  | 2026-12-07 (1d ago) | [Apply](https://go.vansh.nyc/1UG) |
-| 13 | **Northrop Grumman** | AI and Data Analyst Intern | Falls Church, VA | Summer 2027 | 2026-12-07 (1d ago) | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262) |
-| 14 | **Pinterest** | Software Engineer Intern | Remote in USA | Summer 2027 | 2026-12-07 (1d ago) | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) |
-| 15 | **KPMG** | Cybersecurity Incident Response Intern | Montreal, Canada, Quebec City, Canada |  | 2026-12-07 (1d ago) | [Apply](https://go.vansh.nyc/1TZ) |
+| 1 | **Meta** | Research Scientist Intern - Eye Tracking and Health - PhD | Redmond, WA | N/A | 2026-12-09 (0d ago) | [Apply](https://www.metacareers.com/jobs/2406739783423460) |
+| 2 | **NVIDIA** | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-08 (1d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
+| 3 | **Tesla** | Audio Electronic Design Engineer Intern | Palo Alto, CA, Fremont, CA | Summer 2027 | 2026-12-08 (1d ago) | [Apply](https://www.tesla.com/careers/search/job/291563) |
+| 4 | **Amazon** | ASIC Engineer Intern | Cupertino, CA | N/A | 2026-12-08 (1d ago) | [Apply](https://amazon.jobs/en/jobs/10532796/asic-engineer) |
+| 5 | **Boston Dynamics** | Compute Electrical Engineer Co-op | Waltham, MA | Summer 2027, Fall 2027 | 2026-12-08 (1d ago) | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488) |
+| 6 | **Waymo** | Machine Learning Engineer Intern | Mountain View, CA |  | 2026-12-08 (1d ago) | [Apply](https://go.vansh.nyc/1Vb) |
+| 7 | **Apple** | Character Animation with Neural Networks Intern | London, UK | N/A | 2026-12-07 (2d ago) | [Apply](https://jobs.apple.com/en-us/details/200697249) |
+| 8 | **Microsoft** | Software Engineer Intern - CoreAI | SF, Redmond, WA, NYC | Summer 2027 | 2026-12-07 (2d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
+| 9 | **TikTok** | Data Scientist Intern - PhD | San Jose, CA | N/A | 2026-12-09 (0d ago) | [Apply](https://lifeattiktok.com/search/7714184011961010437) |
+| 10 | **LinkedIn** | Information Security Engineering Intern, Detection and Response | Sunnyvale, CA |  | 2026-12-08 (1d ago) | [Apply](https://go.vansh.nyc/1Vf) |
+| 11 | **AbbVie** | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL |  | 2026-12-08 (1d ago) | [Apply](https://go.vansh.nyc/1Vc) |
+| 12 | **Samsung** | Generative AI Software Engineer Intern | San Jose, CA | N/A | 2026-12-08 (1d ago) | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) |
+| 13 | **ByteDance** | Software Engineer Intern - Infrastructure Distributed Storage | San Jose, CA | N/A | 2026-12-08 (1d ago) | [Apply](https://jobs.bytedance.com/en/position/7714139341548554501/detail) |
+| 14 | **Palantir** | Forward Deployed Software Engineer Intern, US Government | Washington, DC |  | 2026-12-03 (6d ago) | [Apply](https://go.vansh.nyc/1PQ) |
+| 15 | **Bristol Myers Squibb** | Agentic AI & Enterprise Workflow Automation Intern | Remote, United States, Princeton, NJ |  | 2026-12-07 (2d ago) | [Apply](https://go.vansh.nyc/1UG) |
 
 ## 🚀 Top 5 Startups — YC-backed, actively hiring
 
@@ -30,11 +30,11 @@ Recent YC companies (W24–S26) with open roles right now.
 
 | # | Company | Role | Location | Terms | Date Posted | Apply |
 |---|---|---|---|---|---|---|
-| 1 | **Nex** | Software Engineer Intern, Sports & Fitness Game Development | San Jose, CA |  | 2026-11-03 (35d ago) | [Apply](https://go.vansh.nyc/1fL) |
-| 2 | **Mosaic** | Artificial Intelligence Co-op Intern | Lithia, FL | Summer 2027 | 2026-11-03 (35d ago) | [Apply](https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Artificial-Intelligence-Co-Op-Intern---Summer-2027_65420) |
-| 3 | **One Robot** | Machine Learning Intern | San Francisco, CA |  | 2026-10-31 (38d ago) | [Apply](https://go.vansh.nyc/13h) |
-| 4 | **Constellation Space** | Graduate Researcher Intern - Machine Learning | Seattle, WA | Fall 2026 | 2026-07-15 (146d ago) | [Apply](https://jobs.ashbyhq.com/constellationspace/b763d4ba-7b77-479b-89a0-f632d9d02f4a/application?embed=true) |
-| 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (38d ago) | [Apply](https://go.vansh.nyc/13m) |
+| 1 | **Nex** | Software Engineer Intern, Sports & Fitness Game Development | San Jose, CA |  | 2026-11-03 (36d ago) | [Apply](https://go.vansh.nyc/1fL) |
+| 2 | **Mosaic** | Artificial Intelligence Co-op Intern | Lithia, FL | Summer 2027 | 2026-11-03 (36d ago) | [Apply](https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Artificial-Intelligence-Co-Op-Intern---Summer-2027_65420) |
+| 3 | **One Robot** | Machine Learning Intern | San Francisco, CA |  | 2026-10-31 (39d ago) | [Apply](https://go.vansh.nyc/13h) |
+| 4 | **Constellation Space** | Graduate Researcher Intern - Machine Learning | Seattle, WA | Fall 2026 | 2026-07-15 (147d ago) | [Apply](https://jobs.ashbyhq.com/constellationspace/b763d4ba-7b77-479b-89a0-f632d9d02f4a/application?embed=true) |
+| 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (39d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-08 23:51 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-09 02:19 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
