@@ -1,9 +1,11 @@
-# Other (1947)
+# Other (1952)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Lockheed Martin](https://go.vansh.nyc/1WM) | AI Intern, IT Health Digital Solutions | Fort Worth, TX, Orlando, FL, Owego, NY, Littleton, CO, Middlebury, CT, Arlington, VA |  | 2026-12-10 | 0 | vanshb03-2026, vanshb03-2027 |
+| [nLIGHT](https://go.vansh.nyc/1WI) | Software Engineering Intern | Camas, WA |  | 2026-12-10 | 0 | vanshb03-2026, vanshb03-2027 |
 | [DFX5](https://go.vansh.nyc/1Wx) | AI Engineer Intern | Toronto, Canada |  | 2026-12-10 | 0 | vanshb03-2026, vanshb03-2027 |
 | [DFX5](https://go.vansh.nyc/1Wu) | AWS Developer Intern | Toronto, Canada |  | 2026-12-10 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Halyard](https://go.vansh.nyc/1Wt) | AI Operator Co-op | Toronto, Canada |  | 2026-12-09 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -39,6 +41,7 @@
 | [HRL Laboratories, LLC](https://go.vansh.nyc/1V3) | GNC Embedded Software Engineer Co-op | Malibu, CA |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Innovative Defense Technologies](https://go.vansh.nyc/1UY) | AI Software Engineer Intern | Mt Laurel, NJ, Arlington, VA |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Innovative Defense Technologies](https://go.vansh.nyc/1UX) | Tactical Software Engineer Intern | Mt Laurel, NJ |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Teradyne](https://go.vansh.nyc/1WN) | Software Engineering Co-op | North Reading, MA |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Samsung Semiconductor](https://go.vansh.nyc/1UO) | Generative AI Software Engineer Intern | San Jose, CA |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Proterra](https://go.vansh.nyc/1WG) | Cybersecurity Intern | Greer, SC |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
 | [ViaSat](https://go.vansh.nyc/1UL) | Cybersecurity Software Engineer Intern | Carlsbad, CA |  | 2026-12-08 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -495,6 +498,7 @@
 | [Lawrence Livermore National Laboratory (LLNL)](https://go.vansh.nyc/1DP) | Cybersecurity Undergraduate Intern, Cyber and Critical Infrastructure | Livermore, CA |  | 2026-11-19 | 21 | vanshb03-2026, vanshb03-2027 |
 | [Ford Motor Company](https://go.vansh.nyc/1DN) | Vehicle Access System Engineering Intern, Advanced EV | Allen Park, MI |  | 2026-11-19 | 21 | vanshb03-2026, vanshb03-2027 |
 | [Compassion International](https://go.vansh.nyc/1DA) | Data and Software Engineering Intern | United States |  | 2026-11-19 | 21 | vanshb03-2026, vanshb03-2027 |
+| [Emerson Collective](https://go.vansh.nyc/1WJ) | Technology Intern, CRM AI Enablement | New York, NY |  | 2026-11-19 | 21 | vanshb03-2026, vanshb03-2027 |
 | [Pivotal Software](https://go.vansh.nyc/1DE) | Autonomy Intern, Path Planning | Palo Alto, CA |  | 2026-11-19 | 21 | vanshb03-2026, vanshb03-2027 |
 | [Lawrence Livermore National Laboratory (LLNL)](https://go.vansh.nyc/1QO) | Computing Undergraduate Intern | Livermore, CA |  | 2026-11-19 | 21 | vanshb03-2026, vanshb03-2027 |
 | [Microsoft](https://go.vansh.nyc/1Dx) | Research Intern, AI/Machine Learning Numerics & Efficiency | Redmond, WA, Mountain View, CA |  | 2026-11-19 | 21 | vanshb03-2026, vanshb03-2027 |
@@ -587,6 +591,7 @@
 | [Milliman](https://go.vansh.nyc/1A1) | AI Product Engineer Intern, CMH Health | Chicago, IL, Brookfield, WI |  | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |
 | [Milliman](https://go.vansh.nyc/1A2) | Data Analytics Intern, IntelliScript | Brookfield, WI |  | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |
 | [Micron Technology](https://go.vansh.nyc/1Ap) | Data Science Intern, SMAI | Boise, ID |  | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |
+| [Nabors](https://go.vansh.nyc/1WL) | IT Cybersecurity Intern | Houston, TX |  | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |
 | [Reliable Robotics Corporation](https://go.vansh.nyc/1AA) | Displays Software Engineer Intern | Mountain View, CA |  | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |
 | [Carnival Corporation](https://go.vansh.nyc/1Av) | Data Analytics Intern | Miami, FL |  | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |
 | [Carnival Corporation](https://go.vansh.nyc/1Ag) | Data & AI Solutions Intern | Miami, FL |  | 2026-11-16 | 24 | vanshb03-2026, vanshb03-2027 |
