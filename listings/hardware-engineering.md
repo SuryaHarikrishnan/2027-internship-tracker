@@ -1,9 +1,10 @@
-# Hardware Engineering (861)
+# Hardware Engineering (863)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Northrop Grumman](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120) | Hardware Electronics Engineering Intern | Apopka, FL | Summer 2027 | 2026-12-10 | 0 | simplify-2026 |
 | [Skyworks](https://careers.skyworksinc.com/job/San-Jose-Systems-Modeling-Summer-Internship-(May-Aug-'27)-CA-95134/1457345200/?ats=successfactors) | Systems Modeling Intern | United States | Summer 2027 | 2026-12-09 | 1 | simplify-2026 |
 | [Skyworks](https://careers.skyworksinc.com/job/San-Jose-RISC-V-Processing-Summer-Internship-(May-Aug-'27)-CA-95134/1457345000/?ats=successfactors) | RISC-5 Processing Intern | United States | Summer 2027 | 2026-12-09 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [nLIGHT](https://jobs.jobvite.com/nlight/job/ozLbBfwQ?nl=1&nl=1&fr=false) | Software Engineer Intern | Camas, WA | Summer 2027 | 2026-12-09 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -19,6 +20,7 @@
 | [Schneider Electric](https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us) | Electrical Engineer Intern | Cedar Rapids, IA | Summer 2027 | 2026-12-09 | 1 | simplify-2026 |
 | [Schneider Electric](https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us) | Firmware/Software Engineer Intern | Cedar Rapids, IA | Summer 2027 | 2026-12-09 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Acquired Data Solutions](https://acquiredata.bamboohr.com/careers/26/) | Test Integration Engineer Intern | Rockville, MD | Summer 2027, Fall 2027 | 2026-12-09 | 1 | simplify-2026 |
+| [Danaher](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Hardware-Engineer-Intern_R1322349) | Hardware Engineer Intern | Irvine, CA | N/A | 2026-12-09 | 1 | simplify-2026 |
 | [Crane Co.](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024) | Test Engineer Intern | Lynnwood, WA | Summer 2027 | 2026-12-09 | 1 | simplify-2026 |
 | [Crane Co.](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033) | Systems Engineering Intern | Lynnwood, WA | Summer 2026 | 2026-12-09 | 1 | simplify-2026 |
 | [ASML](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Sensor-Researcher_J-00358394) | Optical Sensor Researcher Intern | Wilton, CT | Summer 2027 | 2026-12-09 | 1 | simplify-2026 |

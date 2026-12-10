@@ -1,5 +1,100 @@
 [
   {
+    "date_updated": 1796893716,
+    "url": "https://go.vansh.nyc/1WQ",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Morgan Street",
+    "title": "Security Intern",
+    "source": "vanshb03",
+    "id": "39f121f5-59bc-4da3-bf85-c6b47dece1bb",
+    "date_posted": 1796708298,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Northrop Grumman",
+    "id": "1e306da7-c943-41c5-a50a-ab98f3399d60",
+    "title": "Hardware Electronics Engineering Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796889456,
+    "date_posted": 1796860800,
+    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120",
+    "locations": [
+      "Apopka, FL"
+    ],
+    "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Danaher",
+    "id": "66d450d2-ffd0-458d-990b-a4e317c115b9",
+    "title": "Hardware Engineer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1796887262,
+    "date_posted": 1796774400,
+    "url": "https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Hardware-Engineer-Intern_R1322349",
+    "locations": [
+      "Irvine, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Danaher-Corporation",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1796886534,
+    "url": "https://go.vansh.nyc/1WP",
+    "locations": [
+      "Scottsdale, AZ"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Troon",
+    "title": "Information Technology Intern, Security",
+    "source": "vanshb03",
+    "id": "a96bb7bc-1aa7-4355-921b-82b526a0dc76",
+    "date_posted": 1796752780,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1796882976,
     "url": "https://go.vansh.nyc/1WN",
     "locations": [
@@ -18328,7 +18423,7 @@
     "company_name": "T-Mobile",
     "id": "6ee86cce-994f-4bd6-84a4-30d100dce5fc",
     "title": "Data Science Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -20577,7 +20672,7 @@
     "company_name": "KLA",
     "id": "a0b8d03e-a9be-458a-b9a8-afef222cf539",
     "title": "Software Application Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -155611,7 +155706,7 @@
     "company_name": "Booz Allen",
     "id": "765cf08e-bec4-4b7c-b810-b06b2b3d4040",
     "title": "Software Developer Intern - University - Summer Games",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -249022,7 +249117,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -431404,58 +431499,6 @@
     "degrees": [
       "Bachelor's"
     ],
-    "url": "https://apply.workable.com/enfos-inc/j/7364AA5599/",
-    "company_name": "ENFOS",
-    "title": "Frontend Engineering Intern (UI/UX Focus)",
-    "locations": [
-      "Durham, NC"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "4cebcbc9-883a-457c-a1a7-fbc0288f1f52",
-    "date_posted": 1776155713,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1780659649,
-    "sponsorship": "Other",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://jobs.lever.co/gr0/81a6ff41-681b-4be1-828b-8853288c2608",
-    "company_name": "Gr0",
-    "title": "Applied AI Engineering Intern",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "source": "AlmondCroffle",
-    "id": "d39bc256-88ff-4cf1-b908-5b7a6ab21c38",
-    "date_posted": 1776157173,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1780659649,
-    "sponsorship": "Other",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
     "url": "https://www.chargepoint.com/about/opportunities/software-qa-engineering-intern?gh_jid=8505201002",
     "company_name": "ChargePoint",
     "title": "Software QA Engineering - Intern",
@@ -457331,58 +457374,6 @@
   },
   {
     "date_updated": 1778679388,
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://job-boards.greenhouse.io/advancedspace/jobs/4212371009",
-    "company_name": "Advanced Space",
-    "title": "Software Engineering Summer Intern",
-    "locations": [
-      "Westminster, CO"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "300258d8-70c5-4a54-847c-e2343de2fa75",
-    "date_posted": 1776155403,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1778679388,
-    "sponsorship": "Other",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://mgic.wd5.myworkdayjobs.com/en-US/mgic/job/Milwaukee-WI/Data-Engineer-Intern_R2214",
-    "company_name": "MGIC",
-    "title": "Data Engineer Intern",
-    "locations": [
-      "Milwaukee, WI"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "source": "AlmondCroffle",
-    "id": "c8b60657-0160-4c34-bb53-6c0afd254024",
-    "date_posted": 1776156987,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1778679388,
     "sponsorship": "Does Not Offer Sponsorship",
     "active": false,
     "degrees": [
@@ -462437,32 +462428,6 @@
     "source": "AlmondCroffle",
     "id": "208b5435-9c9d-4ee0-becd-6a2fb1192865",
     "date_posted": 1778158094,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1778157806,
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Los-Angeles-CA/Intern---Embedded-Software--System--and-Test-Engineer---2026_R63804",
-    "company_name": "Motorola Solutions",
-    "title": "Intern - Embedded Software, System, and Test Engineer",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "a79e633a-89fa-4478-a125-b90ee614d7d7",
-    "date_posted": 1776155335,
     "company_url": "",
     "is_visible": true,
     "_sources": [
@@ -488385,84 +488350,6 @@
     "degrees": [
       "Bachelor's"
     ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1776440234,
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://careers-berkley.icims.com/jobs/13838/cloud-team-intern/job",
-    "company_name": "Berkley Technology Services",
-    "title": "Cloud Team Intern",
-    "locations": [
-      "Wilmington, DE"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "16a586bd-87ac-4ecc-a9aa-c861aa9535bb",
-    "date_posted": 1776155630,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1776440234,
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://us-erac.icims.com/jobs/549094/intern---software-engineer-%28fleet-it%29%2c-summer-2026/job",
-    "company_name": "Enterprise Mobility",
-    "title": "Intern - Software Engineer (Fleet IT)",
-    "locations": [
-      "St. Louis, MO"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "3c043a3c-bfe7-4456-a607-95c3c0bdc82d",
-    "date_posted": 1776155827,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1776440234,
-    "sponsorship": "Other",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://hyundaiautoeveramerica.applytojob.com/apply/RkFmYUEyd3/Software-Engineer-Intern",
-    "company_name": "Hyundai AutoEver America",
-    "title": "Software Engineer Intern",
-    "locations": [
-      "Irvine, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "0e6b39bd-8f0a-4f96-9108-882267bc2df6",
-    "date_posted": 1776156027,
-    "company_url": "",
-    "is_visible": true,
     "_sources": [
       "simplify-2026"
     ]

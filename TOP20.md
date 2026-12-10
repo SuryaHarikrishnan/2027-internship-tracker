@@ -16,13 +16,13 @@ Ranked by freshness + company tier + role category.
 | 6 | **Tesla** | Audio Electronic Design Engineer Intern | Palo Alto, CA, Fremont, CA | Summer 2027 | 2026-12-08 (2d ago) | [Apply](https://www.tesla.com/careers/search/job/291563) |
 | 7 | **Boston Dynamics** | Compute Electrical Engineer Co-op | Waltham, MA | Summer 2027, Fall 2027 | 2026-12-08 (2d ago) | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488) |
 | 8 | **Apple** | Character Animation with Neural Networks Intern | London, UK | N/A | 2026-12-07 (3d ago) | [Apply](https://jobs.apple.com/en-us/details/200697249) |
-| 9 | **Lockheed Martin** | AI Intern, IT Health Digital Solutions | Fort Worth, TX, Orlando, FL, Owego, NY, Littleton, CO, Middlebury, CT, Arlington, VA |  | 2026-12-10 (0d ago) | [Apply](https://go.vansh.nyc/1WM) |
-| 10 | **TikTok** | Data Analyst Intern | London, UK | Winter 2027 | 2026-12-09 (1d ago) | [Apply](https://lifeattiktok.com/search/7714527106076543285) |
-| 11 | **Genentech** | 2027 Fall Intern - Multiple Teams | South SF | Summer 2027 | 2026-12-09 (1d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225) |
-| 12 | **Qualcomm** | GPU Emulation Engineer Intern | Cambridge, UK | N/A | 2026-12-09 (1d ago) | [Apply](https://qualcomm.eightfold.ai/careers/job/446722594015) |
-| 13 | **Rivian** | Research Park Intern - ML AI Motor Controls Algorithm | Champaign, IL | Spring 2027 | 2026-12-09 (1d ago) | [Apply](https://careers.rivian.com/jobs/40046?icims=1&lang=en-us) |
-| 14 | **Palantir** | Forward Deployed Software Engineer Intern, US Government | Washington, DC |  | 2026-12-03 (7d ago) | [Apply](https://go.vansh.nyc/1PQ) |
-| 15 | **LinkedIn** | Information Security Engineering Intern, Detection and Response | Sunnyvale, CA |  | 2026-12-08 (2d ago) | [Apply](https://go.vansh.nyc/1Vf) |
+| 9 | **Northrop Grumman** | Hardware Electronics Engineering Intern | Apopka, FL | Summer 2027 | 2026-12-10 (0d ago) | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120) |
+| 10 | **Lockheed Martin** | AI Intern, IT Health Digital Solutions | Fort Worth, TX, Orlando, FL, Owego, NY, Littleton, CO, Middlebury, CT, Arlington, VA |  | 2026-12-10 (0d ago) | [Apply](https://go.vansh.nyc/1WM) |
+| 11 | **TikTok** | Data Analyst Intern | London, UK | Winter 2027 | 2026-12-09 (1d ago) | [Apply](https://lifeattiktok.com/search/7714527106076543285) |
+| 12 | **Genentech** | 2027 Fall Intern - Multiple Teams | South SF | Summer 2027 | 2026-12-09 (1d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225) |
+| 13 | **Qualcomm** | GPU Emulation Engineer Intern | Cambridge, UK | N/A | 2026-12-09 (1d ago) | [Apply](https://qualcomm.eightfold.ai/careers/job/446722594015) |
+| 14 | **Rivian** | Research Park Intern - ML AI Motor Controls Algorithm | Champaign, IL | Spring 2027 | 2026-12-09 (1d ago) | [Apply](https://careers.rivian.com/jobs/40046?icims=1&lang=en-us) |
+| 15 | **Palantir** | Forward Deployed Software Engineer Intern, US Government | Washington, DC |  | 2026-12-03 (7d ago) | [Apply](https://go.vansh.nyc/1PQ) |
 
 ## 🚀 Top 5 Startups — YC-backed, actively hiring
 
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (40d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-10 06:35 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-10 09:22 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
