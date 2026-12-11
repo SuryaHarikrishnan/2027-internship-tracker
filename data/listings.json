@@ -1,5 +1,210 @@
 [
   {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Atlas Copco Group",
+    "id": "77e65a94-151e-41d8-b704-d774a496fa6d",
+    "title": "Applications Engineer Intern - AI",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1796984498,
+    "date_posted": 1796984299,
+    "url": "https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors",
+    "locations": [
+      "Houston, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/Atlas-Copco-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Atlas Copco Group",
+    "id": "521dca87-5b35-4077-9bcb-82ffe7104757",
+    "title": "Business Intelligence Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1796984284,
+    "date_posted": 1796984283,
+    "url": "https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors",
+    "locations": [
+      "Rock Hill, SC"
+    ],
+    "company_url": "https://simplify.jobs/c/Atlas-Copco-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Atlas Copco Group",
+    "id": "4638d8c4-9985-444c-9093-7f76d36c0ddc",
+    "title": "Software Engineering Apprentice",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1796984284,
+    "date_posted": 1796984260,
+    "url": "https://www.jobs.atlascopcogroup.com/job/Eastbourne-Software-Engineering-Apprentice-(PC-Eastbourne)-Othe/1464179533/?ats=successfactors",
+    "locations": [
+      "Eastbourne, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/Atlas-Copco-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1796983841,
+    "url": "https://go.vansh.nyc/1XX",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Deloitte",
+    "title": "Analyst Intern, Software Engineering, Innovation CoE",
+    "source": "vanshb03",
+    "id": "852554c9-1a77-4b63-a16b-68fe5c03b735",
+    "date_posted": 1796951296,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796983571,
+    "url": "https://go.vansh.nyc/1XW",
+    "locations": [
+      "San Francisco, CA",
+      "San Jose, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Adobe",
+    "title": "Design Engineer Intern",
+    "source": "vanshb03",
+    "id": "3caf8d49-4929-4817-a1c2-135b4c07b492",
+    "date_posted": 1796860800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796980220,
+    "url": "https://go.vansh.nyc/1XU",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": true,
+    "company_name": "Amazon",
+    "title": "Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo",
+    "source": "vanshb03",
+    "id": "9d6c18e1-096b-4bd8-a10b-d4762649ac8b",
+    "date_posted": 1796947200,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796979974,
+    "url": "https://go.vansh.nyc/1XT",
+    "locations": [
+      "Remote",
+      "United States",
+      "Fort Worth, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "BNSF Railway",
+    "title": "Tech Intern",
+    "source": "vanshb03",
+    "id": "e591c6b4-0079-43a9-82b2-73a464bc245d",
+    "date_posted": 1796976149,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796979935,
+    "url": "https://go.vansh.nyc/1XS",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Deloitte",
+    "title": "Cyber Co-op, T&T",
+    "source": "vanshb03",
+    "id": "2994d306-2d0f-4b5d-828d-31bfc13b7572",
+    "date_posted": 1796951296,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796979934,
+    "url": "https://go.vansh.nyc/1XR",
+    "locations": [
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Johns Hopkins Applied Physics Laboratory",
+    "title": "Security Analyst Intern",
+    "source": "vanshb03",
+    "id": "4ad2ba94-8f09-4cbf-ac79-f7cffdca1648",
+    "date_posted": 1796823712,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1796976619,
     "url": "https://go.vansh.nyc/1XP",
     "locations": [
@@ -39,6 +244,85 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "TikTok",
+    "id": "f644a733-2af7-4cd0-9f5d-a5c4cf759466",
+    "title": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796976385,
+    "date_posted": 1796976222,
+    "url": "https://lifeattiktok.com/search/7716921021072296245",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "TikTok",
+    "id": "b19bf617-b366-4afb-8982-916f11242630",
+    "title": "Machine Learning Engineer Intern - TikTok Privacy and Security",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796976384,
+    "date_posted": 1796976221,
+    "url": "https://lifeattiktok.com/search/7717552744619428101",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "BNSF Railway",
+    "id": "cfb124ef-fcaf-413e-9659-e14ec78a9ee1",
+    "title": "Tech Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796976236,
+    "date_posted": 1796976149,
+    "url": "https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors",
+    "locations": [
+      "Remote in USA",
+      "Fort Worth, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/BNSF-Railway",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -5510,7 +5794,7 @@
     "company_name": "M.C. Dean",
     "id": "a8c55a3f-fbb4-461f-b604-1b13c7104222",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -18372,7 +18656,7 @@
     "company_name": "TikTok",
     "id": "5b5c0a7b-0ccc-4995-b825-529ecad4e2f1",
     "title": "Product Operations Project Intern - Search Model Data",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -25843,7 +26127,7 @@
     "company_name": "General Dynamics Mission Systems",
     "id": "7e94f4c1-747f-4996-aae7-d0497275bee8",
     "title": "Data Engineering and Analytics Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -34793,7 +35077,7 @@
     "company_name": "TikTok",
     "id": "262b80d8-2327-414d-acca-19c0a99325c7",
     "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -43701,7 +43985,7 @@
     "company_name": "ASML",
     "id": "1a8ae110-2814-4db9-b607-7034ec469738",
     "title": "AI Engineer Co-op Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -50699,7 +50983,7 @@
     "company_name": "TikTok",
     "id": "fbf4266e-b848-473e-8302-c9828621276d",
     "title": "Machine Learning Engineer Intern - PhD",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -86585,7 +86869,7 @@
     "company_name": "TikTok",
     "id": "98dc807a-1c66-4aa7-be8a-e92415806904",
     "title": "Research Scientist Intern - Content Ecology - Local Services",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -91893,7 +92177,7 @@
     "company_name": "Bloom Energy",
     "id": "0782c3c1-9f23-435c-8099-773f0d072339",
     "title": "Remote Monitoring Control Center Systems Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],
@@ -108784,7 +109068,7 @@
     "company_name": "TikTok",
     "id": "f303399c-a772-4484-a337-6a409adfe1bf",
     "title": "GEO Content Product Manager Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -142526,7 +142810,7 @@
     "company_name": "SK hynix",
     "id": "b38d656b-48be-4515-bed0-c4d343166b32",
     "title": "SSD Firmware Development Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -181271,7 +181555,7 @@
     "company_name": "Meta",
     "id": "1d987e0c-f34d-40f3-9d6b-aac26b690333",
     "title": "Research Scientist Intern - FAIR Chemistry",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -184883,7 +185167,7 @@
     "company_name": "DP World",
     "id": "a0a234ba-306d-4be2-b894-fa0f79172c2c",
     "title": "Application Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -200171,7 +200455,7 @@
     "company_name": "TikTok",
     "id": "0db77cad-7627-4766-bd99-7c9e76aebc99",
     "title": "Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -211401,7 +211685,7 @@
     "company_name": "TikTok",
     "id": "c9025af2-3ad6-4507-b412-99016466963d",
     "title": "Machine Learning Engineer Intern - E-Commerce User Growth",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -234350,7 +234634,7 @@
     "company_name": "AfterQuery",
     "id": "0dd2a24d-6ed2-46e0-ad44-2b1f11989d18",
     "title": "Research Fellow",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -313250,7 +313534,7 @@
     "company_name": "TikTok",
     "id": "4d6f0e26-8466-48bb-bb61-829dede5babb",
     "title": "Applied Scientist Intern - Business Integrity - Global Frontier Tech Recruitment Program",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -338320,7 +338604,7 @@
     "company_name": "TikTok",
     "id": "4b81bd00-4b97-4ec4-954b-892368c48de0",
     "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -348100,7 +348384,7 @@
     "company_name": "TikTok",
     "id": "9461eef2-85ff-4810-8147-6cf294000c7d",
     "title": "Product Manager Intern - Pgc",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -348153,7 +348437,7 @@
     "company_name": "TikTok",
     "id": "cb7c7665-f749-4ac4-82aa-36376548fdc7",
     "title": "Client Solutions Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -351768,7 +352052,7 @@
     "company_name": "TikTok",
     "id": "7fff5796-fc88-4d04-a6fa-be35e0bdb2e0",
     "title": "AI Product Manager Intern - Product Social",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -356555,7 +356839,7 @@
     "company_name": "TikTok",
     "id": "a908b011-3049-4c5c-831e-b0a4e17ddebf",
     "title": "Machine Learning Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -356581,7 +356865,7 @@
     "company_name": "TikTok",
     "id": "79ddabd2-cd14-4fd6-8aec-f82858b2190e",
     "title": "Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -356803,7 +357087,7 @@
     "company_name": "TikTok",
     "id": "f9783cfd-0933-41da-8102-1c15ae7d9c3c",
     "title": "Software Engineer Intern - Recommendation Infra - Performance Efficiency",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -356830,7 +357114,7 @@
     "company_name": "TikTok",
     "id": "dcab0a63-0790-4990-ad6c-517c42b6436b",
     "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -364551,7 +364835,7 @@
     "company_name": "TikTok",
     "id": "154ae79b-60c6-40a6-9be2-a48637bb96ff",
     "title": "Machine Learning Engineer Intern - E-Commerce Governance",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -366855,7 +367139,7 @@
     "company_name": "TikTok",
     "id": "a0ec26fd-db0f-4eb4-9bed-73b9409cabc5",
     "title": "Product Manager Intern - Content and Services",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -368716,7 +369000,7 @@
     "company_name": "TikTok",
     "id": "5c3d16dc-fd92-4496-aeb5-c3bead9bdd18",
     "title": "Data Science Intern - Advertisement Team",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -374017,7 +374301,7 @@
     "company_name": "TikTok",
     "id": "fdd7e7ec-c300-4a26-931c-56c3adc48425",
     "title": "Data Engineer Intern - Monetization Data",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -375036,7 +375320,7 @@
     "company_name": "TikTok",
     "id": "016ffb65-6a85-485b-b718-14b7c85d9463",
     "title": "Search Safety Operations Intern - Platform Responsibility - Search",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -377247,7 +377531,7 @@
     "company_name": "TikTok",
     "id": "fa4acb7b-e2c6-4b0a-8f93-4d09b537db1b",
     "title": "Software Engineer Intern - Foundation Platform",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -377380,7 +377664,7 @@
     "company_name": "TikTok",
     "id": "0673c550-4c1f-4d6c-b03d-e2185d8183b0",
     "title": "Software Engineer Intern - Media Engine",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -380773,7 +381057,7 @@
     "company_name": "TikTok",
     "id": "14af9b4a-6b3e-473b-844f-542a89afb184",
     "title": "Recommendation Product Manager Intern - Content Ecosystem",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -380934,7 +381218,7 @@
     "company_name": "TikTok",
     "id": "b11dddb4-7bc4-4864-8ee8-ab5d5bb12c9a",
     "title": "Machine Learning Engineer Intern - App Ads and Gaming",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -383260,7 +383544,7 @@
     "company_name": "TikTok",
     "id": "42c0c70a-f3aa-4aab-b737-a65c498589b7",
     "title": "Research Engineer Intern - Monetization Technology - Business Integrity",
-    "active": false,
+    "active": true,
     "terms": [
       "Fall 2026"
     ],
@@ -384578,7 +384862,7 @@
     "company_name": "TikTok",
     "id": "55417269-0302-4607-96a4-1ed2b420ba05",
     "title": "Software Engineer Intern - Trust and Safety Engineering",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -384734,7 +385018,7 @@
     "company_name": "TikTok",
     "id": "ff726677-73d4-416f-9342-25617fee706e",
     "title": "Research Scientist Intern - Foundations & Intelligence Service",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -384921,7 +385205,7 @@
     "company_name": "TikTok",
     "id": "0311ac29-d2ee-4cf9-ae1e-28a3abdb428c",
     "title": "Research Scientist Intern - Neural Graphics and World Models",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -385374,7 +385658,7 @@
     "company_name": "TikTok",
     "id": "d7b543a2-bef9-431a-a9cb-81bf06aa067b",
     "title": "Generative AI Researcher Intern - Intelligent Creation-Vision and Graphics",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -386942,7 +387226,7 @@
     "company_name": "Baseten",
     "id": "1fefa123-5f4a-45e9-b0eb-c51de18773df",
     "title": "Fellow",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -495861,60 +496145,6 @@
     "degrees": [
       "Bachelor's"
     ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "Tencent",
-    "id": "6b4d8345-e963-4503-9cfd-00c53161f3e5",
-    "title": "IT Application Developer \u2013 Intern - AI-Driven IT Ops",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776245712,
-    "date_posted": 1776244861,
-    "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/IT-Application-Developer--AI-Driven-IT-Ops--Intern_R107285",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/Tencent",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Product",
-    "company_name": "Uline",
-    "id": "bb943695-4c72-49a8-ae96-172fe5e8f219",
-    "title": "Product Marketing Internship",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776245051,
-    "date_posted": 1776244799,
-    "url": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Product-Marketing-Internship---Summer-2026_R263043",
-    "locations": [
-      "Waukegan, IL",
-      "Milwaukee, WI",
-      "Pleasant Prairie, WI",
-      "Morton Grove, IL",
-      "Kenosha, WI"
-    ],
-    "company_url": "https://simplify.jobs/c/Uline",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [],
     "_sources": [
       "simplify-2026"
     ]

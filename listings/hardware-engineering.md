@@ -1,4 +1,4 @@
-# Hardware Engineering (866)
+# Hardware Engineering (865)
 
 [← back to index](../README.md)
 
@@ -781,7 +781,6 @@
 | [ByteDance](https://jobs.bytedance.com/en/position/7679562740656933125/detail) | Cloud Acceleration Research Intern - DPU & AI Infra | Seattle, WA | Summer 2027 | 2026-08-31 | 102 | simplify-2026 |
 | [Aerotech](https://aerotech.applytojob.com/apply/FrPUDToawu/ElectricalComputer-Engineering-Internship-Or-Coop-2027) | Electrical/Computer Engineering Intern Co-op | Pittsburgh, PA | Summer 2027 | 2026-08-31 | 102 | simplify-2026 |
 | [Garmin](https://careers.garmin.com/jobs/19858?icims=1) | Software Engineer Intern | Chandler, AZ | Summer 2027 | 2026-08-31 | 102 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [SK hynix](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4387708009) | SSD Firmware Development Engineer Intern | San Jose, CA | Fall 2026 | 2026-08-31 | 102 | simplify-2026 |
 | [Qorvo](https://careers.qorvo.com/job/Hillsboro-Test-Engineering-Intern-OR-97124/1421978100/?ats=successfactors) | Test Engineer Intern | Hillsboro, OR | Fall 2026 | 2026-08-31 | 102 | simplify-2026 |
 | [Qorvo](https://careers.qorvo.com/job/Greensboro-SOI-Design-Intern-NC-27409/1421670100/?ats=successfactors) | SOI Design Engineer Intern | Greensboro, NC | Fall 2026 | 2026-08-31 | 102 | simplify-2026 |
 | [Qorvo](https://careers.qorvo.com/job/Hillsboro-Product-Engineering-Intern-OR-97124/1421976600/?ats=successfactors) | Product Engineering Intern | Hillsboro, OR | Fall 2026 | 2026-08-31 | 102 | simplify-2026 |
