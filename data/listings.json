@@ -1,5 +1,93 @@
 [
   {
+    "date_updated": 1796976619,
+    "url": "https://go.vansh.nyc/1XP",
+    "locations": [
+      "Columbia, SC"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Lucas James Talent Partners",
+    "title": "Data Science Intern",
+    "source": "vanshb03",
+    "id": "2761946a-dbe4-4f90-97e7-835d7a8e7191",
+    "date_posted": 1796811230,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796976619,
+    "url": "https://go.vansh.nyc/1XQ",
+    "locations": [
+      "Vancouver, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Miru Smart Technologies",
+    "title": "Software Developer Co-op",
+    "source": "vanshb03",
+    "id": "d2aa5da6-7205-4d34-98b7-b597026a371f",
+    "date_posted": 1796836012,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Adobe",
+    "id": "1b4c62fa-cacc-4b8f-83f9-0b6e8ba11151",
+    "title": "Design Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796974599,
+    "date_posted": 1796860800,
+    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616",
+    "locations": [
+      "SF",
+      "San Jose, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Adobe",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1796972772,
+    "url": "https://go.vansh.nyc/1XM",
+    "locations": [
+      "Chantilly, VA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "General Dynamics Information Technology",
+    "title": "Data Analytics Associate Intern",
+    "source": "vanshb03",
+    "id": "b014cba4-3022-467d-b9c2-788d8252aafc",
+    "date_posted": 1796860800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1796965935,
     "url": "https://go.vansh.nyc/ef",
     "locations": [
@@ -185,7 +273,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -12008,7 +12098,7 @@
     "company_name": "Zebra Technologies",
     "id": "5d5a6714-9811-45f8-b3da-98bb1cb2524d",
     "title": "Firmware / Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -19632,7 +19722,7 @@
     "company_name": "Johns Hopkins Applied Physics Laboratory",
     "id": "d97fdebd-ff83-49bc-be7c-ef097c4ef136",
     "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -32966,7 +33056,7 @@
     "company_name": "PricewaterhouseCoopers (PwC)",
     "id": "730cf9ce-5005-438e-925b-5b713dc4cbbe",
     "title": "State and Local Tax Intern - Salt - Data Engineering",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -74914,7 +75004,7 @@
     "company_name": "Lightmatter",
     "id": "606c64dc-f35a-44e7-a1d2-74e2b99d8fd8",
     "title": "Product & Test Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -103845,7 +103935,7 @@
     "company_name": "Philadelphia Gas Works",
     "id": "a46e2718-f6d3-482a-b99c-3c15a6aa0d93",
     "title": "Data and Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -129981,7 +130071,7 @@
     "company_name": "Zebra Technologies",
     "id": "f95a9943-a08d-468f-9a14-13f5b26ac3e3",
     "title": "Software Engineer Intern - US",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -138078,7 +138168,7 @@
     "company_name": "Emory University",
     "id": "b4a65dff-0eb6-425c-9886-f9ee7a0f70ea",
     "title": "Postdoctoral Fellow",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -149118,7 +149208,7 @@
     "company_name": "Indie",
     "id": "e925d6fc-4054-4d56-bd4b-a35f60724d50",
     "title": "Design Verification Engineer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -252668,7 +252758,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -263912,7 +264002,7 @@
     "company_name": "Smith+Nephew",
     "id": "e89448c1-21ee-450a-85e8-84ad429d6f3e",
     "title": "Robotics Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -348063,7 +348153,7 @@
     "company_name": "TikTok",
     "id": "cb7c7665-f749-4ac4-82aa-36376548fdc7",
     "title": "Client Solutions Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -356740,7 +356830,7 @@
     "company_name": "TikTok",
     "id": "dcab0a63-0790-4990-ad6c-517c42b6436b",
     "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -368626,7 +368716,7 @@
     "company_name": "TikTok",
     "id": "5c3d16dc-fd92-4496-aeb5-c3bead9bdd18",
     "title": "Data Science Intern - Advertisement Team",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -377157,7 +377247,7 @@
     "company_name": "TikTok",
     "id": "fa4acb7b-e2c6-4b0a-8f93-4d09b537db1b",
     "title": "Software Engineer Intern - Foundation Platform",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -384488,7 +384578,7 @@
     "company_name": "TikTok",
     "id": "55417269-0302-4607-96a4-1ed2b420ba05",
     "title": "Software Engineer Intern - Trust and Safety Engineering",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -385284,7 +385374,7 @@
     "company_name": "TikTok",
     "id": "d7b543a2-bef9-431a-a9cb-81bf06aa067b",
     "title": "Generative AI Researcher Intern - Intelligent Creation-Vision and Graphics",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -477190,32 +477280,6 @@
   {
     "source": "Simplify",
     "category": "Software",
-    "company_name": "General Dynamics Mission Systems",
-    "id": "08be030e-0d92-434c-a26a-9d06868b19d8",
-    "title": "Engineering Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777450811,
-    "date_posted": 1776232944,
-    "url": "https://careers-gdms.icims.com/jobs/71987/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Bloomington, MN"
-    ],
-    "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
     "company_name": "RTX",
     "id": "d94c2b42-76f8-4265-879f-d90ca8557a75",
     "title": "Raytheon Part Time Co-op-Java Software Engineer",
@@ -495851,85 +495915,6 @@
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "Nutanix",
-    "id": "4f463878-c2e7-4f30-986d-ee550a256752",
-    "title": "Software Engineering Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776234619,
-    "date_posted": 1776233288,
-    "url": "https://jobs.jobvite.com/nutanix/job/oTIbyfw4?nl=1&nl=1&fr=false",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/Nutanix",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "General Dynamics Mission Systems",
-    "id": "0ca482e3-1eca-40bc-bd77-c8e3aaaf6832",
-    "title": "Systems Intern - Cybersecurity and Linux Administration",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776234619,
-    "date_posted": 1776232944,
-    "url": "https://careers-gdms.icims.com/jobs/72046/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "San Antonio, TX"
-    ],
-    "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Product",
-    "company_name": "PG&E",
-    "id": "10e05443-775e-460c-858c-b6a0c505ffef",
-    "title": "AC Vehicle-to-Grid Product Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776234619,
-    "date_posted": 1776232986,
-    "url": "https://careers.pge.com/job/Oakland-AC-Vehicle-to-Grid-Product-Intern-CA-94612/1382451100/?ats=successfactors",
-    "locations": [
-      "Oakland, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/PGE",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
     "_sources": [
       "simplify-2026"
     ]

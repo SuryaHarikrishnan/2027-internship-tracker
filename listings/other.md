@@ -1,4 +1,4 @@
-# Other (1959)
+# Other (1962)
 
 [← back to index](../README.md)
 
@@ -28,6 +28,7 @@
 | [Lockheed Martin](https://go.vansh.nyc/1WM) | AI Intern, IT Health Digital Solutions | Fort Worth, TX, Orlando, FL, Owego, NY, Littleton, CO, Middlebury, CT, Arlington, VA |  | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
 | [DFX5](https://go.vansh.nyc/1Wx) | AI Engineer Intern | Toronto, Canada |  | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
 | [DFX5](https://go.vansh.nyc/1Wu) | AWS Developer Intern | Toronto, Canada |  | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
+| [General Dynamics Information Technology](https://go.vansh.nyc/1XM) | Data Analytics Associate Intern | Chantilly, VA |  | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Information Technology](https://go.vansh.nyc/1Xs) | Artificial Intelligence/Machine Learning Intern, Defense Agencies | Falls Church, VA |  | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Proofpoint](https://go.vansh.nyc/1Xt) | AI Integration Intern | Toronto, Canada |  | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Mackenzie Investments](https://go.vansh.nyc/1Xp) | Data Science Intern | Toronto, Canada |  | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -51,11 +52,13 @@
 | [Bayesian Health](https://go.vansh.nyc/1W6) | Data Science Intern | Remote, United States |  | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Iridium](https://go.vansh.nyc/1W4) | Data Engineering Intern | Chandler, AZ |  | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Zotec Partners](https://go.vansh.nyc/1W2) | Information Security Intern | Carmel, IN |  | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Miru Smart Technologies](https://go.vansh.nyc/1XQ) | Software Developer Co-op | Vancouver, Canada |  | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Forward Networks](https://go.vansh.nyc/1W1) | Software Engineer Intern, Java Apps Team | Santa Clara, CA |  | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Persona AI](https://go.vansh.nyc/1VU) | Perception Engineer Intern | Pensacola, FL, Houston, TX |  | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [iCapital Network](https://go.vansh.nyc/1VQ) | Post-Investments Technology Intern | New York, NY |  | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Octaura](https://go.vansh.nyc/1VZ) | Security Engineering Intern | New York, NY |  | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Tools for Humanity](https://go.vansh.nyc/1VJ) | Software Engineering Fellow | San Francisco, CA |  | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Lucas James Talent Partners](https://go.vansh.nyc/1XP) | Data Science Intern | Columbia, SC |  | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Autonomique](https://go.vansh.nyc/1VD) | Robotics/Physical AI Manipulation Intern | Menlo Park, CA |  | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Skyworks](https://go.vansh.nyc/1Xv) | Validation Automation Intern | Hillsboro, OR |  | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Motorola Solutions](https://go.vansh.nyc/1Wq) | Software Engineer Co-op | Gatineau, Canada |  | 2026-12-09 | 2 | vanshb03-2026, vanshb03-2027 |
