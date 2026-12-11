@@ -1,12 +1,18 @@
-# Other (1954)
+# Other (1959)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [ViaSat](https://go.vansh.nyc/1XJ) | System Test Automation Engineer Intern | Germantown, MD |  | 2026-12-11 | 0 | vanshb03-2026, vanshb03-2027 |
+| [TikTok](https://go.vansh.nyc/1XH) | Machine Learning Engineer Intern, Global Monetization Product and Technology | San Jose, CA |  | 2026-12-11 | 0 | vanshb03-2026, vanshb03-2027 |
+| [ViaSat](https://go.vansh.nyc/1XE) | System Test Automation Engineer Intern | Carlsbad, CA |  | 2026-12-11 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Planet](https://go.vansh.nyc/1XA) | Software Engineer Intern, Enterprise AI | San Francisco, CA |  | 2026-12-11 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Mackenzie Investments](https://go.vansh.nyc/1XD) | Data Engineering Intern, Pod Data Enablement | Toronto, Canada |  | 2026-12-11 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Lockheed Martin](https://go.vansh.nyc/1XB) | Software Engineer Intern, Simulation | Orlando, FL |  | 2026-12-11 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Lockheed Martin](https://go.vansh.nyc/1Xx) | Classified Cyber Security Intern | Orlando, FL |  | 2026-12-11 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Seagate Technology](https://go.vansh.nyc/1Xy) | Software Engineering Intern, Edge Engineering Client Software | Fremont, CA |  | 2026-12-11 | 0 | vanshb03-2026, vanshb03-2027 |
-| [Lucid Motors](https://go.vansh.nyc/1Xu) | ADAS Product Benchmarking & Analytics Intern | Newark, CA |  | 2026-12-11 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Hologic, Inc.](https://go.vansh.nyc/1XC) | Software Engineer Co-op | Marlborough, MA |  | 2026-12-11 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Southwest Power Pool](https://go.vansh.nyc/1Xj) | Programmer/Developer Intern, IT Corporate Applications | Little Rock, AR |  | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Mission Systems, Inc.](https://go.vansh.nyc/1Xb) | Software Test Engineering Intern | Dedham, MA |  | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Bosch](https://go.vansh.nyc/1X8) | A.I. Integration Intern | Albion, IN |  | 2026-12-10 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -1439,7 +1445,6 @@
 | [Aerospace Corporation](https://go.vansh.nyc/dx) | Digital Communication Intern | El Segundo, CA |  | 2026-10-21 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Themis Intelligence](https://go.vansh.nyc/Da) | Software Engineer Co-op, Data | Mississauga, Canada |  | 2026-10-21 | 51 | vanshb03-2026, vanshb03-2027 |
 | [DP World](https://go.vansh.nyc/eK) | Network Engineering Intern | Charlotte, NC |  | 2026-10-21 | 51 | vanshb03-2026, vanshb03-2027 |
-| [DP World](https://go.vansh.nyc/ef) | Information Security Intern | Charlotte, NC |  | 2026-10-21 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Aptiv](https://go.vansh.nyc/dC) | AI Product Analyst Intern | San Diego, CA |  | 2026-10-21 | 51 | vanshb03-2026, vanshb03-2027 |
 | [AeroVironment](https://go.vansh.nyc/dk) | Software Engineering Intern | San Diego, CA |  | 2026-10-21 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Rhoda AI](https://go.vansh.nyc/dj) | Software Engineer Intern, Inference | Mountain View, CA |  | 2026-10-21 | 51 | vanshb03-2026, vanshb03-2027 |
