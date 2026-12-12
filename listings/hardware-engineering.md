@@ -1,4 +1,4 @@
-# Hardware Engineering (860)
+# Hardware Engineering (856)
 
 [← back to index](../README.md)
 
@@ -18,6 +18,7 @@
 | [Hologic](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957) | Software Engineer Co-op | Marlborough, MA | Spring 2027 | 2026-12-11 | 1 | simplify-2026 |
 | [Ralliant](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) | Silicon Photonics Engineer Intern | Beaverton, OR | Summer 2027 | 2026-12-11 | 1 | simplify-2026 |
 | [Ralliant](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316) | Quantum Sensing Engineer Intern - Summer 2027 | Beaverton, OR, Boulder, CO | Summer 2027 | 2026-12-11 | 1 | simplify-2026 |
+| [Base Power](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4/application?embed=true) | Hardware Engineer Intern | San Carlos, CA | N/A | 2026-12-11 | 1 | simplify-2026 |
 | [ASML](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439) | EUV Software Engineer Intern | San Diego, CA | N/A | 2026-12-11 | 1 | simplify-2026 |
 | [Hyundai Motor Company](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-NetworkElectrical-Validation-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457637500/?ats=successfactors) | Network/Electrical Validation Engineer Intern | Superior Township, MI | Summer 2027 | 2026-12-10 | 2 | simplify-2026 |
 | [UntilLabs](https://jobs.lever.co/until/42ef2e0b-9320-40f6-80fd-dfd87bb90d46/apply) | Hardware Intern - Instrument Fabrication | California | Winter 2027 | 2026-12-10 | 2 | simplify-2026 |
@@ -38,8 +39,6 @@
 | [Draper](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) | Software Engineering Intern | Cambridge, MA | Summer 2027 | 2026-12-10 | 2 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Radiance Technologies](https://radiancetech.wd12.myworkdayjobs.com/Radiance_External/job/Dayton-Office/Engineering-Technician-Co-op_HR102613) | Engineering Technician Co-op | Dayton, OH | N/A | 2026-12-10 | 2 | simplify-2026 |
 | [Northrop Grumman](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Apopka-FL_R10263120) | Hardware Electronics Engineering Intern | Apopka, FL | Summer 2027 | 2026-12-10 | 2 | simplify-2026 |
-| [Skyworks](https://careers.skyworksinc.com/job/San-Jose-Systems-Modeling-Summer-Internship-(May-Aug-'27)-CA-95134/1457345200/?ats=successfactors) | Systems Modeling Intern | United States | Summer 2027 | 2026-12-09 | 3 | simplify-2026 |
-| [Skyworks](https://careers.skyworksinc.com/job/San-Jose-RISC-V-Processing-Summer-Internship-(May-Aug-'27)-CA-95134/1457345000/?ats=successfactors) | RISC-5 Processing Intern | United States | Summer 2027 | 2026-12-09 | 3 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Qualcomm](https://qualcomm.eightfold.ai/careers/job/446722595202) | GPU Formal Engineer Intern - 6 months | Cambridge, UK | N/A | 2026-12-09 | 3 | simplify-2026 |
 | [Qualcomm](https://qualcomm.eightfold.ai/careers/job/446722594015) | GPU Emulation Engineer Intern | Cambridge, UK | N/A | 2026-12-09 | 3 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/1816476056131136) | Research Scientist Intern - Display Optics & Photonics | Redmond, WA | N/A | 2026-12-09 | 3 | simplify-2026 |
@@ -171,7 +170,6 @@
 | [Neuralink](https://boards.greenhouse.io/neuralink/jobs/8197808003) | Electrical Test Engineer Intern | South SF | Winter 2027 | 2026-11-24 | 18 | simplify-2026 |
 | [CHAOS Industries](https://job-boards.greenhouse.io/chaosindustries/jobs/5306893007) | Hardware Systems Engineer Intern | El Segundo, CA | Summer 2027 | 2026-11-24 | 18 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/1165674205921515) | Battery Engineer Intern - Battery Systems Engineering | Sunnyvale, CA | N/A | 2026-11-24 | 18 | simplify-2026 |
-| [Skyworks](https://careers.skyworksinc.com/job/Hillsboro-Firmware-Co-Op-OR-97006/1453487200/?ats=successfactors) | Firmware Co-op | United States | N/A | 2026-11-24 | 18 | simplify-2026 |
 | [Lightmatter](https://boards.greenhouse.io/lightmatter/jobs/5493962008) | Design Verification Intern | Boston, MA | Summer 2027 | 2026-11-24 | 18 | simplify-2026 |
 | [Lightmatter](https://boards.greenhouse.io/lightmatter/jobs/5474684008) | Design Verification Intern | Mountain View, CA | Summer 2027 | 2026-11-24 | 18 | simplify-2026 |
 | [Indie](https://www.indie.inc/careers/job-opportunities/?gh_jid=5291418007) | Camera Host Tools Intern | San Jose, CA | N/A | 2026-11-24 | 18 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -370,7 +368,6 @@
 | [Carrier Global](https://carrier.wd5.myworkdayjobs.com/jobs/job/CAI19-UTEC-Huntington-111-East-Wayne-Street-Fort-Wayne-IN-46802-USA/Lab-Assistant-Engineering---Co-Op_30220677) | Lab Assistant Engineer Co-op | Fort Wayne, IN | N/A | 2026-10-29 | 44 | simplify-2026 |
 | [Altera](https://altera.wd1.myworkdayjobs.com/altera/job/Marlow-Buckinghamshire-United-Kingdom/Internship---FPGA-Software-Design-Engineer_R02749) | FPGA Software Design Engineer Intern | Marlow, UK | N/A | 2026-10-29 | 44 | simplify-2026 |
 | [Skyworks](https://careers.skyworksinc.com/job/Greensboro-Characterization-Engineering-Intern-NC-27409/1444641100/?ats=successfactors) | Characterization Engineering Intern | United States | N/A | 2026-10-28 | 45 | simplify-2026 |
-| [Skyworks](https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500/?ats=successfactors) | Digital Systems Engineering Intern | United States | N/A | 2026-10-28 | 45 | simplify-2026 |
 | [RosaicLabs](https://jobs.lever.co/rosaiclabs/11a93b50-2472-4ec9-85d9-c99a3a17405e/apply) | CPU Design Verification Engineer Intern | Austin, TX, Santa Clara, CA | N/A | 2026-10-28 | 45 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [HP Inc.](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/San-Francisco-California-United-States-of-America/Software-Engineering-Intern--Connectivity---HP-IQ_UNI4812-1) | Software Engineer Intern - Connectivity | SF | Summer 2027 | 2026-10-28 | 45 | simplify-2026 |
 | [Booz Allen](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Beavercreek-OH/Design-and-Verification-Engineer-Intern_R0252482) | Design and Verification Engineer Intern | Beavercreek, OH | Spring 2030 | 2026-10-28 | 45 | simplify-2026 |
@@ -680,7 +677,6 @@
 | [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---Design-Engineer--HBM_JR110452) | Design Engineer Intern - HBM | Richardson, TX | Winter 2026 | 2026-09-15 | 88 | simplify-2026 |
 | [Graco](https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dexter-Michigan-USA/Electrical-Engineering-Intern_R0023525) | Electrical Engineering Intern | Dexter, MI | Winter 2026 | 2026-09-15 | 88 | simplify-2026 |
 | [Keysight Technologies](https://jobs.keysight.com/jobs/54226?icims=1) | Compound Semiconductor Device Characterization Intern | Santa Rosa, CA | Summer 2027 | 2026-09-14 | 89 | simplify-2026 |
-| [Skyworks](https://careers.skyworksinc.com/job/Milpitas-ProductTest-Engineering-Co-Op-(Jan-June-2027)-CA-95035/1429765300/?ats=successfactors) | Product/Test Engineering Co-op | Milpitas, CA | Winter 2027 | 2026-09-14 | 89 | simplify-2026 |
 | [Google](https://www.google.com/about/careers/applications/jobs/results/136529930677560006) | Silicon Engineering Intern | Madison, WI, Austin, TX, Sunnyvale, CA | Summer 2027 | 2026-09-14 | 89 | simplify-2026 |
 | [Google](https://www.google.com/about/careers/applications/jobs/results/97352132356645574) | Hardware Engineer Intern - PhD | Palo Alto, CA, Cambridge, MA, Madison, WI, Seattle, WA, Washington, DC, SF, Austin, TX, LA, San Jose, CA, Irvine, CA, South SF, Redwood City, CA, Raleigh, NC, San Bruno, CA, Redmond, WA, Durham, NC, Ann Arbor, MI, Santa Cruz, CA, Chicago, IL, Goleta, CA, Pittsburgh, PA, Kirkland, WA, Reston, VA, NYC, Bellevue, WA, Sunnyvale, CA, Mountain View, CA, Portland, OR, Boulder, CO, Atlanta, GA, San Diego, CA | Summer 2027 | 2026-09-14 | 89 | simplify-2026 |
 | [General Dynamics Mission Systems](https://careers-gdms.icims.com/jobs/74748/job?mobile=true&needsRedirect=false) | Systems Engineer Intern | Bloomington, MN | Winter 2026 | 2026-09-14 | 89 | simplify-2026 |

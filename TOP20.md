@@ -16,13 +16,13 @@ Ranked by freshness + company tier + role category.
 | 6 | **NVIDIA** | Research Intern - AI Agent Evaluation and Generation | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-10 (2d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956) |
 | 7 | **Waymo** | Vehicle Dynamics Modeling and Simulation Intern - MS/PhD | Mountain View, CA | Summer 2027 | 2026-12-10 (2d ago) | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8471060) |
 | 8 | **Salesforce** | DevOps Engineer Intern, Security & Government | San Francisco, CA, Bellevue, WA |  | 2026-12-10 (2d ago) | [Apply](https://go.vansh.nyc/1X0) |
-| 9 | **Bristol Myers Squibb** | Data Science Intern - MS/PhD | Boston, MA, Remote in USA, Madison, NJ, Princeton, NJ | Summer 2027 | 2026-12-11 (1d ago) | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664) |
-| 10 | **TikTok** | AI Product Manager Intern | San Jose, CA | Summer 2027 | 2026-12-11 (1d ago) | [Apply](https://lifeattiktok.com/search/7717548092419442949) |
-| 11 | **Genentech** | Technical Development Intern - Pharma - Engineering and Computer Science Focus | South SF | Summer 2027 | 2026-12-11 (1d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522) |
-| 12 | **Northrop Grumman** | Software Engineer Intern | Chantilly, VA | Summer 2027 | 2026-12-11 (1d ago) | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870) |
-| 13 | **Deloitte** | Analyst Intern, Software Engineering, Innovation CoE | Toronto, Canada |  | 2026-12-11 (1d ago) | [Apply](https://go.vansh.nyc/1XX) |
-| 14 | **Lockheed Martin** | Software Engineer Intern, Simulation | Orlando, FL |  | 2026-12-11 (1d ago) | [Apply](https://go.vansh.nyc/1XB) |
-| 15 | **Tesla** | Audio Electronic Design Engineer Intern | Palo Alto, CA, Fremont, CA | Summer 2027 | 2026-12-08 (4d ago) | [Apply](https://www.tesla.com/careers/search/job/291563) |
+| 9 | **Pinterest** | Product Manager Intern | SF | Summer 2027 | 2026-12-12 (0d ago) | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) |
+| 10 | **Bristol Myers Squibb** | Data Science Intern - MS/PhD | Boston, MA, Remote in USA, Madison, NJ, Princeton, NJ | Summer 2027 | 2026-12-11 (1d ago) | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664) |
+| 11 | **TikTok** | AI Product Manager Intern | San Jose, CA | Summer 2027 | 2026-12-11 (1d ago) | [Apply](https://lifeattiktok.com/search/7717548092419442949) |
+| 12 | **Genentech** | Technical Development Intern - Pharma - Engineering and Computer Science Focus | South SF | Summer 2027 | 2026-12-11 (1d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522) |
+| 13 | **Northrop Grumman** | Software Engineer Intern | Chantilly, VA | Summer 2027 | 2026-12-11 (1d ago) | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870) |
+| 14 | **Deloitte** | Analyst Intern, Software Engineering, Innovation CoE | Toronto, Canada |  | 2026-12-11 (1d ago) | [Apply](https://go.vansh.nyc/1XX) |
+| 15 | **Lockheed Martin** | Software Engineer Intern, Simulation | Orlando, FL |  | 2026-12-11 (1d ago) | [Apply](https://go.vansh.nyc/1XB) |
 
 ## 🚀 Top 5 Startups — YC-backed, actively hiring
 
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (42d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-12 01:57 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-12 06:16 UTC — rankings update with each refresh. See [README](README.md) for all listings.*

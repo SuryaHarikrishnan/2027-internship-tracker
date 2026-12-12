@@ -1,9 +1,10 @@
-# Product Management (263)
+# Product Management (264)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Pinterest](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | Product Manager Intern | SF | Summer 2027 | 2026-12-12 | 0 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7717548092419442949) | AI Product Manager Intern | San Jose, CA | Summer 2027 | 2026-12-11 | 1 | simplify-2026 |
 | [Allianz](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors) | Digital Platforms Intern | Richmond, VA | Summer 2027 | 2026-12-11 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028) | Product Manager Intern - Product Delivery and Growth - Commercial Banking | Toronto, ON, Canada | Summer 2027 | 2026-12-11 | 1 | simplify-2026 |

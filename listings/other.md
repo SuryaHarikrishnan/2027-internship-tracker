@@ -1,4 +1,4 @@
-# Other (1972)
+# Other (1973)
 
 [← back to index](../README.md)
 
@@ -29,6 +29,7 @@
 | [Lockheed Martin](https://go.vansh.nyc/1XB) | Software Engineer Intern, Simulation | Orlando, FL |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Lockheed Martin](https://go.vansh.nyc/1Xx) | Classified Cyber Security Intern | Orlando, FL |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Seagate Technology](https://go.vansh.nyc/1Xy) | Software Engineering Intern, Edge Engineering Client Software | Fremont, CA |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Philadelphia Gas Works](https://go.vansh.nyc/1YI) | Data Science Intern, Engineering Services | Philadelphia, PA |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [SAIC](https://go.vansh.nyc/1Yt) | SOC AI Cybersecurity Intern | United States |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Rescale](https://go.vansh.nyc/1Yq) | Software Engineer Intern, Agent Platform | Remote, United States |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/1XU) | Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo | Redmond, WA |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |

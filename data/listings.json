@@ -1,5 +1,104 @@
 [
   {
+    "date_updated": 1797048913,
+    "url": "https://go.vansh.nyc/1YI",
+    "locations": [
+      "Philadelphia, PA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Philadelphia Gas Works",
+    "title": "Data Science Intern, Engineering Services",
+    "source": "vanshb03",
+    "id": "6fff1775-8157-4946-a0cd-38261924b9b2",
+    "date_posted": 1796947200,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Product",
+    "company_name": "Pinterest",
+    "id": "3e3e0ced-0aa4-4a94-80a9-5475332cbc44",
+    "title": "Product Manager Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797044241,
+    "date_posted": 1797034434,
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
+    "locations": [
+      "SF"
+    ],
+    "company_url": "https://simplify.jobs/c/Pinterest",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Base Power",
+    "id": "aeaab060-7a4f-416c-b880-15a875365837",
+    "title": "Hardware Engineer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797042281,
+    "date_posted": 1796947200,
+    "url": "https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4/application?embed=true",
+    "locations": [
+      "San Carlos, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Base-Power",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "General Dynamics Information Technology",
+    "id": "e2d9331b-94d6-4d62-a797-0db5b3525e96",
+    "title": "Artificial Intelligence/Machine Learning Associate Intern",
+    "active": true,
+    "terms": [
+      "Summer 2026"
+    ],
+    "date_updated": 1797041412,
+    "date_posted": 1796947200,
+    "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-2",
+    "locations": [
+      "Falls Church, VA"
+    ],
+    "company_url": "https://simplify.jobs/c/GDIT",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "Associate's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1797034233,
     "url": "https://go.vansh.nyc/1YA",
     "locations": [
@@ -815,7 +914,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -7618,7 +7719,7 @@
     "company_name": "Mass General Brigham",
     "id": "387fa771-46e8-46ba-9b66-984588f751d3",
     "title": "Digital Research AI Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -8549,7 +8650,7 @@
     "company_name": "Skyworks",
     "id": "2ff4c042-63fa-4942-9c02-aea4aff84285",
     "title": "Systems Modeling Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -8577,7 +8678,7 @@
     "company_name": "Skyworks",
     "id": "1c3549b4-fd19-45a3-8a51-a7f7e9fdee03",
     "title": "RISC-5 Processing Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -18454,7 +18555,7 @@
     "company_name": "Philips",
     "id": "3aa5e0ec-86fc-4b98-8172-3e97fe27c59a",
     "title": "Service Operations Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -19785,7 +19886,7 @@
     "company_name": "Skyworks",
     "id": "35ea42df-d69b-4926-b15d-6c676e955727",
     "title": "Audio AI Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -19977,7 +20078,7 @@
     "company_name": "Skyworks",
     "id": "1f106c83-8f75-413f-8c8a-c60c0dcadf47",
     "title": "Digital Systems Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -20059,7 +20160,7 @@
     "company_name": "Skyworks",
     "id": "119db96f-72b5-430c-ab66-31ab464115ab",
     "title": "Firmware Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -20155,7 +20256,7 @@
     "company_name": "Skyworks",
     "id": "059b7ccd-48a8-4ea4-8211-92f979643e43",
     "title": "Product/Test Engineering Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -255659,7 +255760,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -314973,7 +315074,7 @@
     "company_name": "Centific",
     "id": "479646d1-48e1-47d1-9c04-1e57036052b1",
     "title": "Robotics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
