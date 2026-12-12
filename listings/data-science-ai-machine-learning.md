@@ -1,9 +1,11 @@
-# Data Science, AI & Machine Learning (1803)
+# Data Science, AI & Machine Learning (1804)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Tiffany & Co.](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207) | Digital Product Analytics Intern | NYC | N/A | 2026-12-12 | 0 | simplify-2026 |
+| [Tiffany & Co.](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64210) | MBA Internship - Global Pricing & Product Reporting Analytics | NYC | N/A | 2026-12-12 | 0 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/1129574636745960) | Research Scientist Intern - Machine Perception for Input and Interaction | Burlingame, CA, Redmond, WA, Menlo Park, CA | N/A | 2026-12-11 | 1 | simplify-2026 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557136624) | Research Intern - OneDrive - SharePoint | Redmond, WA | Summer 2027 | 2026-12-11 | 1 | simplify-2026 |
 | [Port Authority NY NJ](https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false) | Summer Intern - Data Analysis & Performance Reporting | Jersey City, NJ | Summer 2027 | 2026-12-11 | 1 | simplify-2026 |
@@ -318,7 +320,6 @@
 | [Magna](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147) | AI Vision & Machine Learning Co-op | Brampton, ON, Canada | N/A | 2026-12-01 | 11 | simplify-2026 |
 | [RaceTrac](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169) | Compliance Intern | Atlanta, GA | Summer 2027 | 2026-12-01 | 11 | simplify-2026 |
 | [RaceTrac](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038) | Fuels and Energy Data and AI Intern | Atlanta, GA | Summer 2027 | 2026-12-01 | 11 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [State of Nebraska](https://son.wd108.myworkdayjobs.com/NebraskaStateCareers/job/Lincoln-NE/Data-Internship--Spring-2027-_JR2026-00030841-1) | Data Intern | Lincoln, NE | Spring 2027 | 2026-12-01 | 11 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Federal Home Loan Bank of Indianapolis](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Analytics-Engineer-Intern_R645) | Analytics Engineer Intern | Indianapolis, IN | N/A | 2026-12-01 | 11 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214) | Deep Learning Applied Research Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-01 | 11 | simplify-2026 |
 | [GE Aerospace](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship--Enterprise-Optimization_R5044005-1) | Enterprise Optimization Intern | Niskayuna, NY | Summer 2027 | 2026-12-01 | 11 | simplify-2026 |
@@ -1257,7 +1258,6 @@
 | [ibotta](https://jobs.ashbyhq.com/ibotta/3a27a6fc-5d2c-4b88-8b19-8f9f7094f899/application?embed=true) | Business Intelligence Intern | Denver, CO | Summer 2027 | 2026-09-29 | 74 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Honeywell](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158958) | Artificial Intelligence/Machine Learning Co-op | United States | Spring 2027 | 2026-09-29 | 74 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Electronic Arts](https://jobs.ea.com/en_US/careers/JobDetail/AI-Engineer-Intern/216223) | AI Engineer Intern - AI Platform | Vancouver, BC, Canada | Summer 2026 | 2026-09-29 | 74 | simplify-2026 |
-| [Neighbor](https://jobs.lever.co/neighbor/b5f73774-1d5a-4edc-a184-d1734731cd9c/apply) | Data Scientist Intern - Current PhD | Lehi, UT | Summer 2027 | 2026-09-29 | 74 | simplify-2026 |
 | [Risepoint](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Engineering-Co-Op_JR101355) | Analytics Engineering Co-op | Remote in USA | Winter 2027 | 2026-09-29 | 74 | simplify-2026 |
 | [Risepoint](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Solutions-Co-Op_JR101354) | Analytics Solutions Co-op | Remote in USA | Winter 2027 | 2026-09-29 | 74 | simplify-2026 |
 | [ICF International](https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--AI-Engineer--Reston--VA-_R2603312-1) | AI Engineer Intern | Reston, VA | Summer 2027 | 2026-09-29 | 74 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -1590,6 +1590,7 @@
 | [University of Texas at Austin](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/UT-MAIN-CAMPUS/Graduate-Research-Assistant--Quantitative-and-Systems-Health-Services_R_00048152) | Graduate Research Assistant - Quantitative and Systems Health Services | Austin, TX | N/A | 2026-08-17 | 117 | simplify-2026 |
 | [Goldman Sachs](https://higher.gs.com/roles/171535?type=students) | Quantitative Strategist Associate Intern - The Core Quantitative Strats | NYC | Summer 2027 | 2026-08-15 | 119 | simplify-2026 |
 | [Vendelux](https://jobs.ashbyhq.com/vendelux/ec44a794-9622-444e-a789-491fa12726dd/application?embed=true) | Data Intern | NYC | Fall 2026 | 2026-08-15 | 119 | simplify-2026 |
+| [Skyworks](https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors) | Audio AI Engineer Intern | Hillsboro, OR | Summer 2027 | 2026-08-15 | 119 | simplify-2026 |
 | [The Nuclear Company](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5391923008) | Data Science & Machine Learning Fellow Intern | Washington, DC | Summer 2027 | 2026-08-14 | 120 | simplify-2026 |
 | [The Nuclear Company](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5391888008) | AI Applied Research Intern | Washington, DC | Spring 2027 | 2026-08-14 | 120 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279236) | Planning Analytics Intern - Summer 2027 | Westerville, OH | Summer 2027 | 2026-08-14 | 120 | simplify-2026 |
@@ -1769,6 +1770,7 @@
 | [ByteDance](https://jobs.bytedance.com/en/position/7623552847531493685/detail) | Student Researcher Intern - Seed Model - AI Foundation Model Infrastructure | Seattle, WA | Summer 2027 | 2026-06-04 | 191 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7623547506849679621/detail) | Student Researcher Intern - Seed Model - Multimodal Interaction & World Model | San Jose, CA | N/A | 2026-06-04 | 191 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7629161683395889413/detail) | Intelligent Sensing Intern - Global Frontier Tech Recruitment Program | San Jose, CA | Summer 2026 | 2026-06-04 | 191 | simplify-2026 |
+| [ByteDance](https://jobs.bytedance.com/en/position/7629159699020024069/detail) | AI Vision Research Scientist Intern - Global Frontier Tech Recruitment Program | San Jose, CA | Fall 2026 | 2026-06-04 | 191 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7623552947364317445/detail) | Student Researcher Intern | Seattle, WA | Summer 2027 | 2026-06-04 | 191 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7623543230203939077/detail) | Student Researcher - Seed Model - Vision | San Jose, CA | N/A | 2026-06-04 | 191 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7623551375612627253/detail) | Student Researcher - Seed Model - Speech | San Jose, CA | N/A | 2026-06-04 | 191 | simplify-2026 |
@@ -1799,11 +1801,10 @@
 | [Huawei](https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training) | Intern Researcher - AI Foundation Model Training | Markham, ON, Canada | N/A | 2026-04-28 | 228 | simplify-2026 |
 | [Stifel](https://stifel.jibeapply.com/jobs/9137?icims=1) | Data Analyst Intern | St. Louis, MO | Summer 2026 | 2026-04-24 | 232 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [TikTok](https://lifeattiktok.com/search/7631063087262419205) | Applied Scientist Intern - Business Integrity - Global Frontier Tech Recruitment Program | San Jose, CA | Fall 2026 | 2026-04-22 | 234 | simplify-2026 |
+| [ByteDance](https://jobs.bytedance.com/en/position/7629483617265289525/detail) | Research Scientist Intern - Multiple Teams | San Jose, CA | N/A | 2026-04-21 | 235 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7629488401364060469/detail) | Applied Scientist Intern | San Jose, CA | N/A | 2026-04-18 | 238 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7629187524074342709) | Research Scientist Intern - E-commerce Recommendation - LLM Applications | San Jose, CA | Summer 2026 | 2026-04-17 | 239 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7629250876813642037) | Research Scientist Intern - TikTok Search / Generative AI - LLM | San Jose, CA | Summer 2027 | 2026-04-17 | 239 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7629188397976586501) | Research Scientist Intern - E-commerce Recommendation - Multiple Teams | Seattle, WA | Summer 2026 | 2026-04-17 | 239 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7629166796528535813/detail) | AI Vision Research Scientist Intern | San Jose, CA | Summer 2026 | 2026-04-17 | 239 | simplify-2026 |
 | [Tencent](https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Hunyuan-Multimodal-Algorithm-Researcher-Intern-Omni-Modal---_R107051-1) | Hunyuan Multimodal Algorithm Researcher Intern - Omni Modal | Palo Alto, CA | Summer 2026 | 2026-04-16 | 240 | simplify-2026 |
-| [ByteDance](https://jobs.bytedance.com/en/position/7629159746370406661/detail) | Research Scientist Intern - Multiple Teams | San Jose, CA | Summer 2026 | 2026-04-16 | 240 | simplify-2026 |
-| [ByteDance](https://jobs.bytedance.com/en/position/7629159699020024069/detail) | AI Vision Research Scientist Intern - Global Tech Research Program - PhD | San Jose, CA | Summer 2026 | 2026-04-16 | 240 | simplify-2026 |

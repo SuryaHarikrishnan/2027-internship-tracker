@@ -1,4 +1,4 @@
-# Other (1973)
+# Other (1974)
 
 [← back to index](../README.md)
 
@@ -43,6 +43,7 @@
 | [The Clearing House](https://go.vansh.nyc/1Y8) | Identity and Access Management Intern | New York, NY |  | 2026-12-10 | 2 | vanshb03-2026, vanshb03-2027 |
 | [State of North Carolina](https://go.vansh.nyc/1X1) | From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal Reproduction | United States |  | 2026-12-10 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Salesforce](https://go.vansh.nyc/1X0) | DevOps Engineer Intern, Security & Government | San Francisco, CA, Bellevue, WA |  | 2026-12-10 | 2 | vanshb03-2026, vanshb03-2027 |
+| [City of New York](https://go.vansh.nyc/1YJ) | Business Analyst Intern, QA College Aide | New York, NY |  | 2026-12-10 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Port Authority NY NJ](https://go.vansh.nyc/1WX) | Regional Planning Intern | New York, NY |  | 2026-12-10 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Winklevoss Capital](https://go.vansh.nyc/1X3) | Software Engineering Intern | New York, NY |  | 2026-12-10 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Universal Health Services](https://go.vansh.nyc/1Yf) | Information Security Analyst Intern | Tredyffrin, PA |  | 2026-12-10 | 2 | vanshb03-2026, vanshb03-2027 |

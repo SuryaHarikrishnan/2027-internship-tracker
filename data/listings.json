@@ -1,5 +1,105 @@
 [
   {
+    "date_updated": 1797063341,
+    "url": "https://go.vansh.nyc/1YJ",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "City of New York",
+    "title": "Business Analyst Intern, QA College Aide",
+    "source": "vanshb03",
+    "id": "7f62be33-43b9-4e2a-864c-0e4b6fb3be30",
+    "date_posted": 1796918925,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Product",
+    "company_name": "Tiffany & Co.",
+    "id": "28fed68d-e21d-4f19-a42a-b2a0147da2bc",
+    "title": "Product Marketing Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797062432,
+    "date_posted": 1797062225,
+    "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64168",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/Tiffany-And-Co",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Tiffany & Co.",
+    "id": "70f68552-0fd1-4469-a7bc-0a23b691b025",
+    "title": "Digital Product Analytics Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797062265,
+    "date_posted": 1797062224,
+    "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/Tiffany-And-Co",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Tiffany & Co.",
+    "id": "678cb0e1-9dee-45d8-a11c-dc774593d4f9",
+    "title": "MBA Internship - Global Pricing & Product Reporting Analytics",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797062224,
+    "date_posted": 1797062220,
+    "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64210",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/Tiffany-And-Co",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1797048913,
     "url": "https://go.vansh.nyc/1YI",
     "locations": [
@@ -8650,7 +8750,7 @@
     "company_name": "Skyworks",
     "id": "2ff4c042-63fa-4942-9c02-aea4aff84285",
     "title": "Systems Modeling Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -8678,7 +8778,7 @@
     "company_name": "Skyworks",
     "id": "1c3549b4-fd19-45a3-8a51-a7f7e9fdee03",
     "title": "RISC-5 Processing Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -19886,7 +19986,7 @@
     "company_name": "Skyworks",
     "id": "35ea42df-d69b-4926-b15d-6c676e955727",
     "title": "Audio AI Engineer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -20078,7 +20178,7 @@
     "company_name": "Skyworks",
     "id": "1f106c83-8f75-413f-8c8a-c60c0dcadf47",
     "title": "Digital Systems Engineering Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -20160,7 +20260,7 @@
     "company_name": "Skyworks",
     "id": "119db96f-72b5-430c-ab66-31ab464115ab",
     "title": "Firmware Co-op",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -20256,7 +20356,7 @@
     "company_name": "Skyworks",
     "id": "059b7ccd-48a8-4ea4-8211-92f979643e43",
     "title": "Product/Test Engineering Co-op",
-    "active": false,
+    "active": true,
     "terms": [
       "Winter 2027"
     ],
@@ -34330,7 +34430,7 @@
     "company_name": "State of Nebraska",
     "id": "b94eca58-f201-40b0-8b39-e0f84c2d8d74",
     "title": "Data Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -243515,7 +243615,7 @@
     "company_name": "Neighbor",
     "id": "d67c968b-8ef6-4c00-a980-42d4de678d22",
     "title": "Data Scientist Intern - Current PhD",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -255760,7 +255860,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -316290,6 +316390,32 @@
       "San Jose, CA"
     ],
     "company_url": "https://simplify.jobs/c/TikTok",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "ByteDance",
+    "id": "1ec0a2b6-2cc9-4667-b452-854d4f0c6865",
+    "title": "AI Vision Research Scientist Intern - Global Frontier Tech Recruitment Program",
+    "active": true,
+    "terms": [
+      "Fall 2026"
+    ],
+    "date_updated": 1788459682,
+    "date_posted": 1780610906,
+    "url": "https://jobs.bytedance.com/en/position/7629159699020024069/detail",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/ByteDance",
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [
@@ -391578,31 +391704,6 @@
     "degrees": [
       "PhD"
     ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Hardware",
-    "company_name": "Neuralink",
-    "id": "537bd6bc-bea5-4f19-ac76-008320fabb19",
-    "title": "Electrical Engineer Intern - Implant Embedded Systems",
-    "active": true,
-    "terms": [
-      "Fall 2026"
-    ],
-    "date_updated": 1785536641,
-    "date_posted": 1776325814,
-    "url": "https://boards.greenhouse.io/neuralink/jobs/7702527003",
-    "locations": [
-      "Austin, TX",
-      "South SF"
-    ],
-    "company_url": "https://simplify.jobs/c/Neuralink",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [],
     "_sources": [
       "simplify-2026"
     ]
@@ -489968,6 +490069,32 @@
     ]
   },
   {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "ByteDance",
+    "id": "13994ae1-e484-4b8d-857a-36fdc5cddde3",
+    "title": "Research Scientist Intern - Multiple Teams",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1776733928,
+    "date_posted": 1776733679,
+    "url": "https://jobs.bytedance.com/en/position/7629483617265289525/detail",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/ByteDance",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1776727688,
     "url": "https://go.vansh.nyc/1C",
     "locations": [
@@ -497188,58 +497315,6 @@
     "sponsorship": "Other",
     "degrees": [
       "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "ByteDance",
-    "id": "1ec0a2b6-2cc9-4667-b452-854d4f0c6865",
-    "title": "AI Vision Research Scientist Intern - Global Tech Research Program - PhD",
-    "active": true,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776324782,
-    "date_posted": 1776323173,
-    "url": "https://jobs.bytedance.com/en/position/7629159699020024069/detail",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/ByteDance",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "ByteDance",
-    "id": "1b59e09e-ab8d-40f0-ab29-f6a0a5ad3ade",
-    "title": "Research Scientist Intern - Multiple Teams",
-    "active": true,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776324782,
-    "date_posted": 1776323180,
-    "url": "https://jobs.bytedance.com/en/position/7629159746370406661/detail",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/ByteDance",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "PhD"
     ],
     "_sources": [
       "simplify-2026"
