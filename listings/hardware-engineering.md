@@ -1,4 +1,4 @@
-# Hardware Engineering (861)
+# Hardware Engineering (865)
 
 [← back to index](../README.md)
 
@@ -53,6 +53,7 @@
 | [Schneider Electric](https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us) | Electrical Engineer Intern | Cedar Rapids, IA | Summer 2027 | 2026-12-09 | 3 | simplify-2026 |
 | [Schneider Electric](https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us) | Firmware/Software Engineer Intern | Cedar Rapids, IA | Summer 2027 | 2026-12-09 | 3 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Acquired Data Solutions](https://acquiredata.bamboohr.com/careers/26/) | Test Integration Engineer Intern | Rockville, MD | Summer 2027, Fall 2027 | 2026-12-09 | 3 | simplify-2026 |
+| [General Dynamics Mission Systems](https://careers-gdms.icims.com/jobs/88072/job?mobile=true&needsRedirect=false) | Test Automation Engineering Intern | Scottsdale, AZ | N/A | 2026-12-09 | 3 | simplify-2026 |
 | [Danaher](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Hardware-Engineer-Intern_R1322349) | Hardware Engineer Intern | Irvine, CA | N/A | 2026-12-09 | 3 | simplify-2026 |
 | [Crane Co.](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024) | Test Engineer Intern | Lynnwood, WA | Summer 2027 | 2026-12-09 | 3 | simplify-2026 |
 | [Crane Co.](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033) | Systems Engineering Intern | Lynnwood, WA | Summer 2026 | 2026-12-09 | 3 | simplify-2026 |
@@ -593,6 +594,7 @@
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513-1) | Firmware Engineer Intern - MS - Summer 2027 | Santa Clara, CA | Summer 2027 | 2026-10-01 | 72 | simplify-2026 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/IC-Validation-Engineer-Intern---BS-MS---2027-Co-Op_2603925) | IC Validation Engineer Intern Co-op - BS/MS | Ottawa, ON, Canada | Winter 2026 | 2026-10-01 | 72 | simplify-2026 |
 | [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295) | DRAM Architecture Research Intern | San Jose, CA, Boise, ID | Winter 2026 | 2026-10-01 | 72 | simplify-2026 |
+| [Base Power](https://jobs.ashbyhq.com/base-power/7284737d-7e04-43e0-af1f-858103f64e97/application?embed=true) | Electrical Engineering Intern | Austin, TX, San Carlos, CA | Winter 2026 | 2026-09-30 | 73 | simplify-2026 |
 | [Rivian](https://careers.rivian.com/jobs/33833?icims=1) | Engineering Intern/Co-op - Design Verification - Neural Engine | Palo Alto, CA | Spring 2027 | 2026-09-30 | 73 | simplify-2026 |
 | [Muon Space](https://job-boards.greenhouse.io/muonspace/jobs/5247725007) | Flight Software Engineer Intern | San Jose, CA | Summer 2027 | 2026-09-30 | 73 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Product-Development-Engineer-Intern_2641521-1) | Product Development Engineer Intern | Milpitas, CA, Ann Arbor, MI | Winter 2026 | 2026-09-30 | 73 | simplify-2026 |
@@ -648,6 +650,7 @@
 | [Skyworks](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431936000/?ats=successfactors) | Applications Engineer Intern | United States | N/A | 2026-09-21 | 82 | simplify-2026 |
 | [Skyworks](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431940600/?ats=successfactors) | Digital Design Intern | United States | N/A | 2026-09-21 | 82 | simplify-2026 |
 | [Skyworks](https://careers.skyworksinc.com/job/Austin-Timing-IC-Validation-Summer-Intern-TX-78702/1431925700/?ats=successfactors) | Timing IC-Validation Intern | Austin, TX | Summer 2027 | 2026-09-21 | 82 | simplify-2026 |
+| [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537) | Test Engineering Intern | Irvine, CA, Santa Clara, CA, Westlake Village, CA | Summer 2027 | 2026-09-21 | 82 | simplify-2026 |
 | [Symbotic](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101) | Hardware Engineer Intern - Hardware Engineering | Wilmington, MA | N/A | 2026-09-21 | 82 | simplify-2026 |
 | [Symbotic](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976) | Hardware Engineer | Wilmington, MA | N/A | 2026-09-21 | 82 | simplify-2026 |
 | [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Technology-Physical-Design-and-Block-Level-PPA-Optimization_JR109584) | DRAM Technology Physical Design and Block-Level PPA Optimization Intern | Boise, ID | Winter 2026 | 2026-09-21 | 82 | simplify-2026 |
@@ -692,6 +695,7 @@
 | [North Atlantic Industries](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501330) | Electrical Design Engineer Intern | Bohemia, NY | Summer 2027 | 2026-09-14 | 89 | simplify-2026 |
 | [Emerson Electric](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010830) | Analog Hardware Design Intern | Austin, TX | Winter 2026 | 2026-09-14 | 89 | simplify-2026 |
 | [Dell Technologies](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297770) | Hardware Engineering Intern - Infrastructure Solutions Group | Round Rock, TX, Hopkinton, MA | Summer 2027 | 2026-09-14 | 89 | simplify-2026 |
+| [Formlabs](https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394) | Hardware R&D Engineering Intern | Somerville, MA | Summer 2027 | 2026-09-14 | 89 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [MBDA](https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Stevenage/Electronics-Engineer---Undergraduate-Placement-2027_R38678) | Electronics Engineer | Stevenage, UK | N/A | 2026-09-14 | 89 | simplify-2026 |
 | [Viavi Solutions](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Germantown-MD-USA/Software-Engineering-Co-Op_260005140-1) | Software Engineer Co-op | Germantown, MD | Winter 2026 | 2026-09-14 | 89 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Circuits---2027_JR2024174) | PhD Research Intern - Circuits | Santa Clara, CA, Durham, NC | Summer 2027 | 2026-09-13 | 90 | simplify-2026 |

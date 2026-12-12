@@ -1,9 +1,11 @@
-# Other (1974)
+# Other (1978)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Leidos](https://go.vansh.nyc/1YO) | Software Engineering Intern | Huntsville, AL |  | 2026-12-12 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Tiffany & Co.](https://go.vansh.nyc/1YM) | Digital Product Analytics Intern | New York, NY |  | 2026-12-12 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Johns Hopkins Applied Physics Laboratory](https://go.vansh.nyc/1Yr) | Software Development Intern, Multi-Mission Planning Development | Laurel, MD |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Blue Sky Innovators](https://go.vansh.nyc/1YA) | DevSecOps and Cybersecurity Intern, CCI | Reston, VA |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [VT Industries](https://go.vansh.nyc/1Yo) | Software QA Intern | Holstein, IA |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -30,6 +32,7 @@
 | [Lockheed Martin](https://go.vansh.nyc/1XB) | Software Engineer Intern, Simulation | Orlando, FL |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Lockheed Martin](https://go.vansh.nyc/1Xx) | Classified Cyber Security Intern | Orlando, FL |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Seagate Technology](https://go.vansh.nyc/1Xy) | Software Engineering Intern, Edge Engineering Client Software | Fremont, CA |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
+| [WGU](https://go.vansh.nyc/1YP) | Software Product Intern | Salt Lake City, UT |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Philadelphia Gas Works](https://go.vansh.nyc/1YI) | Data Science Intern, Engineering Services | Philadelphia, PA |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [SAIC](https://go.vansh.nyc/1Yt) | SOC AI Cybersecurity Intern | United States |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Rescale](https://go.vansh.nyc/1Yq) | Software Engineer Intern, Agent Platform | Remote, United States |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -198,6 +201,7 @@
 | [Invitation Homes](https://go.vansh.nyc/1Sb) | Software Engineering Intern | Dallas, TX |  | 2026-12-04 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/1Sa) | Software Engineering Intern | San Francisco, CA |  | 2026-12-04 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Capula](https://go.vansh.nyc/1S9) | Trading and Research Intern | New York, NY |  | 2026-12-04 | 8 | vanshb03-2026, vanshb03-2027 |
+| [Cantor Fitzgerald](https://go.vansh.nyc/1YL) | FPGA Technology Intern | New York, NY |  | 2026-12-03 | 9 | vanshb03-2026, vanshb03-2027 |
 | [STARKEY DE MÉXICO S.A. DE C.V.](https://go.vansh.nyc/1RF) | Systems Engineering Intern | Eden Prairie, MN |  | 2026-12-03 | 9 | vanshb03-2026, vanshb03-2027 |
 | [JPL](https://go.vansh.nyc/1RC) | Interactive / Web Development Intern | Harrisburg, PA |  | 2026-12-03 | 9 | vanshb03-2026, vanshb03-2027 |
 | [Mill](https://go.vansh.nyc/1Ry) | Data Infrastructure Intern | San Bruno, CA |  | 2026-12-03 | 9 | vanshb03-2026, vanshb03-2027 |
