@@ -23,6 +23,7 @@
 | [ViaSat](https://go.vansh.nyc/1XJ) | System Test Automation Engineer Intern | Germantown, MD |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [TikTok](https://go.vansh.nyc/1XH) | Machine Learning Engineer Intern, Global Monetization Product and Technology | San Jose, CA |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [ViaSat](https://go.vansh.nyc/1XE) | System Test Automation Engineer Intern | Carlsbad, CA |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Johns Hopkins Applied Physics Laboratory](https://go.vansh.nyc/1YK) | Electrical & Computer Engineer Intern, Miniature Device Technologies | United States |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Planet](https://go.vansh.nyc/1XA) | Software Engineer Intern, Enterprise AI | San Francisco, CA |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Deloitte](https://go.vansh.nyc/1XX) | Analyst Intern, Software Engineering, Innovation CoE | Toronto, Canada |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Mackenzie Investments](https://go.vansh.nyc/1XD) | Data Engineering Intern, Pod Data Enablement | Toronto, Canada |  | 2026-12-11 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -1384,7 +1385,6 @@
 | [Wells Fargo](https://go.vansh.nyc/1R1) | Technology Intern, Cybersecurity | Charlotte, NC |  | 2026-10-26 | 47 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Mission Systems, Inc.](https://go.vansh.nyc/W0) | Software Test Engineering Intern, Space and Embedded Crypto | Scottsdale, AZ |  | 2026-10-26 | 47 | vanshb03-2026, vanshb03-2027 |
 | [Genuine Parts Company](https://go.vansh.nyc/1R4) | Microsoft SQL Server DBA Intern | Birmingham, AL |  | 2026-10-26 | 47 | vanshb03-2026, vanshb03-2027 |
-| [Wells Fargo](https://go.vansh.nyc/1Q1) | Technology Intern, Data Engineering | Iselin, NJ, Charlotte, NC, Irving, TX |  | 2026-10-26 | 47 | vanshb03-2026, vanshb03-2027 |
 | [Booz Allen Hamilton](https://go.vansh.nyc/1mV) | Systems Engineer Intern | Dayton, OH |  | 2026-10-26 | 47 | vanshb03-2026, vanshb03-2027 |
 | [ADT](https://go.vansh.nyc/UH) | Cybersecurity & Risk Intern | Boca Raton, FL |  | 2026-10-26 | 47 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Mission Systems](https://go.vansh.nyc/T5) | Software Test Engineer Intern | Pittsburgh, PA |  | 2026-10-26 | 47 | vanshb03-2026, vanshb03-2027 |

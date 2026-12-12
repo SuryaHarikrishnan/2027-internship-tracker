@@ -1,4 +1,4 @@
-# Hardware Engineering (860)
+# Hardware Engineering (861)
 
 [← back to index](../README.md)
 
@@ -108,6 +108,7 @@
 | [KLA](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2) | Systems Engineering Intern | Milpitas, CA | N/A | 2026-12-04 | 8 | simplify-2026 |
 | [ASML](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209) | Electrical Connectivity Design Engineering Intern - Electronics Development | Wilton, CT | Summer 2027 | 2026-12-04 | 8 | simplify-2026 |
 | [Sunday Robotics](https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true) | Robotics Systems Engineer Intern | Redwood City, CA | Spring 2027 | 2026-12-04 | 8 | simplify-2026 |
+| [Cantor Fitzgerald](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628) | FPGA Technology Intern | NYC | Summer 2027 | 2026-12-03 | 9 | simplify-2026 |
 | [SiMa.ai](https://jobs.jobvite.com/simaai/job/o9raBfw5?nl=1&nl=1&fr=false) | VLSI CAD and Design Methodologies Intern | San Jose, CA | Winter 2027 | 2026-12-03 | 9 | simplify-2026 |
 | [Texas Instruments](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016) | Product/Test Engineer Intern - Atd | Dallas, TX | N/A | 2026-12-03 | 9 | simplify-2026 |
 | [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20290087) | Software Engineering Intern - Summer 2027 | Austin, TX | Summer 2027 | 2026-12-03 | 9 | simplify-2026 |

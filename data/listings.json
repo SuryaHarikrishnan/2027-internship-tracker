@@ -1,5 +1,75 @@
 [
   {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Cantor Fitzgerald",
+    "id": "6f84c9e5-41a6-406f-b76d-7ffb73c6719c",
+    "title": "FPGA Technology Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797069638,
+    "date_posted": 1796342158,
+    "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/Cantor-Fitzgerald",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1797066651,
+    "url": "https://go.vansh.nyc/1Q1",
+    "locations": [
+      "Iselin, NJ",
+      "Charlotte, NC",
+      "Irving, TX"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Wells Fargo",
+    "title": "Technology Intern, Data Engineering",
+    "source": "vanshb03",
+    "id": "906e57e2-a99d-49f9-9f64-d7ce0ef59608",
+    "date_posted": 1792972800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797066588,
+    "url": "https://go.vansh.nyc/1YK",
+    "locations": [
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Johns Hopkins Applied Physics Laboratory",
+    "title": "Electrical & Computer Engineer Intern, Miniature Device Technologies",
+    "source": "vanshb03",
+    "id": "9816fe1f-5e51-4175-a69e-52c194a5ab8e",
+    "date_posted": 1796954018,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1797063341,
     "url": "https://go.vansh.nyc/1YJ",
     "locations": [
@@ -29185,29 +29255,6 @@
   },
   {
     "date_updated": 1796285116,
-    "url": "https://go.vansh.nyc/1Q1",
-    "locations": [
-      "Iselin, NJ",
-      "Charlotte, NC",
-      "Irving, TX"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Wells Fargo",
-    "title": "Technology Intern, Data Engineering",
-    "source": "vanshb03",
-    "id": "906e57e2-a99d-49f9-9f64-d7ce0ef59608",
-    "date_posted": 1792972800,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1796285116,
     "url": "https://go.vansh.nyc/1Q2",
     "locations": [
       "New York, NY"
@@ -55049,7 +55096,7 @@
     "company_name": "WEP Clinical",
     "id": "880b1885-c063-47e9-a837-0a19b875ac2a",
     "title": "IT Intern: AI & Transformation",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -79751,7 +79798,7 @@
     "company_name": "Garner Health",
     "id": "238b4335-e95e-471b-ad55-a3d3da60a5f6",
     "title": "Associate Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026",
       "Spring 2027"
@@ -200355,7 +200402,7 @@
     "company_name": "Evercore",
     "id": "7ea8d45a-67d3-43f9-ba9e-9166c90992d9",
     "title": "Summer Analyst: Global Technology Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2028"
     ],
@@ -255860,7 +255907,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],

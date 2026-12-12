@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (1804)
+# Data Science, AI & Machine Learning (1803)
 
 [← back to index](../README.md)
 
@@ -656,7 +656,6 @@
 | [REGENT](https://jobs.ashbyhq.com/regent/8c76e568-34ce-49d0-ade8-fcc6bdf656cf/application?embed=true) | State Estimation Intern | North Kingstown, RI | N/A | 2026-11-11 | 31 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/1560905132724186) | Research Intern - Neural Network Training and Hardware-Software Co-Design | Redmond, WA | N/A | 2026-11-10 | 32 | simplify-2026 |
 | [Apple](https://jobs.apple.com/en-us/details/200694037) | Machine Learning Engineer Intern - Personal Agentic Search | Cambridge, UK | N/A | 2026-11-10 | 32 | simplify-2026 |
-| [WEP Clinical](https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply) | IT Intern: AI & Transformation | Morrisville, NC | N/A | 2026-11-10 | 32 | simplify-2026 |
 | [Arista Networks](https://jobs.smartrecruiters.com/AristaNetworks/744000160961018) | Data Analytics Intern | Austin, TX | N/A | 2026-11-10 | 32 | simplify-2026 |
 | [Addepar](https://job-boards.greenhouse.io/addepar1/jobs/8935678002) | Data Projects Intern | Edinburgh, UK | Summer 2027 | 2026-11-10 | 32 | simplify-2026 |
 | [Addepar](https://job-boards.greenhouse.io/addepar1/jobs/8910310002) | Portfolio Data Analyst Intern | Edinburgh, UK | Summer 2027 | 2026-11-10 | 32 | simplify-2026 |
