@@ -1,5 +1,89 @@
 [
   {
+    "date_updated": 1797147916,
+    "url": "https://go.vansh.nyc/1Z3",
+    "locations": [
+      "Mount Vernon, WA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Paccar",
+    "title": "Vehicle Software and Diagnostics Engineer Intern",
+    "source": "vanshb03",
+    "id": "3ce50d4e-8064-4808-a072-2fc1c93f8e6e",
+    "date_posted": 1796860800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797147666,
+    "url": "https://go.vansh.nyc/1Z2",
+    "locations": [
+      "Jersey City, NJ"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Port Authority NY NJ",
+    "title": "Data Analysis & Performance Reporting Intern",
+    "source": "vanshb03",
+    "id": "aca2f422-21a0-481a-8def-ee5a01c0dfc3",
+    "date_posted": 1797031672,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797147592,
+    "url": "https://go.vansh.nyc/1Z0",
+    "locations": [
+      "Fort Worth, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Tarrant Regional Water District",
+    "title": "Cyber Security Student Assistant Intern",
+    "source": "vanshb03",
+    "id": "94242bc8-4cca-4335-94a4-83f8f0fe4d66",
+    "date_posted": 1797033600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797147592,
+    "url": "https://go.vansh.nyc/1Z1",
+    "locations": [
+      "Richmond, VA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "CarMax",
+    "title": "Technology Intern, Auto Finance Credit",
+    "source": "vanshb03",
+    "id": "0e7ab930-0349-40d7-95f0-7cc5312fb690",
+    "date_posted": 1797120000,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1797138708,
     "url": "https://go.vansh.nyc/1NM",
     "locations": [
@@ -11669,6 +11753,58 @@
     "sponsorship": "Other",
     "degrees": [
       "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "TikTok",
+    "id": "74c89fde-4677-4b10-b706-43f45065e8e4",
+    "title": "Research Scientist Intern - LLM Applications",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796810660,
+    "date_posted": 1781503910,
+    "url": "https://lifeattiktok.com/search/7629187524074342709",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "TikTok",
+    "id": "55c29391-7472-4e4d-a26f-2f38c7efc55e",
+    "title": "Research Scientist Intern-E-commerce Recommendation - LLM Applications",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796809682,
+    "date_posted": 1781503914,
+    "url": "https://lifeattiktok.com/search/7629188397976586501",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "company_url": "https://simplify.jobs/c/TikTok",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
     ],
     "_sources": [
       "simplify-2026"
@@ -64760,7 +64896,7 @@
     "company_name": "Thomson Reuters",
     "id": "c747d4ed-3d3e-4384-891a-5c604173888e",
     "title": "Research Intern - Multiple Teams",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -118287,7 +118423,7 @@
     "company_name": "Cintas",
     "id": "93fee1f3-52c2-4e39-b47d-88c9185693aa",
     "title": "IT Intern \u2013 Engineer - Customer Channels",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -256332,7 +256468,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],

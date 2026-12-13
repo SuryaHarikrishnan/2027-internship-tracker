@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (1796)
+# Data Science, AI & Machine Learning (1797)
 
 [← back to index](../README.md)
 
@@ -495,7 +495,6 @@
 | [Plains All American Pipeline](https://plains.wd1.myworkdayjobs.com/plains/job/Houston-TX/Intern--Operations-Management-System--Digital---AI-Innovation_R0015266-1) | Operations Management System Intern - Digital & AI Innovation | Houston, TX | Summer 2027 | 2026-11-20 | 23 | simplify-2026 |
 | [Draper](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Operational-Analysis-Intern--Summer-2027-_JR003182) | Operational Analysis Intern - Summer 2027 | Cambridge, MA | Summer 2027 | 2026-11-20 | 23 | simplify-2026 |
 | [First Bank & Trust](https://bankeasy.wd5.myworkdayjobs.com/bank-easy-job-openings/job/Brookings-SD-East/Data-Analyst-Intern_R-100864) | Data Analyst Intern | Brookings, SD, Sioux Falls, SD | N/A | 2026-11-20 | 23 | simplify-2026 |
-| [Thomson Reuters](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-Kingdom-London/Research-Intern---Agentic-AI---NLP---ML_JREQ205375) | Research Intern - Multiple Teams | London, UK | N/A | 2026-11-20 | 23 | simplify-2026 |
 | [Centier Bank](https://centier.wd501.myworkdayjobs.com/centierbankcareers/job/Merrillville-IN/Marketing-Analyst-Intern_R2999) | Marketing Analyst Intern | Merrillville, IN | N/A | 2026-11-20 | 23 | simplify-2026 |
 | [First PREMIER Bank](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Analytics-Internship_R-507-1) | Analytics Intern | Sioux Falls, SD | N/A | 2026-11-20 | 23 | simplify-2026 |
 | [Trener Robotics](https://jobs.ashbyhq.com/trener-robotics/49c2c8a6-7016-4c54-895e-9a3a4a060a74/application?embed=true) | Robotics Engineer / Lab Technician Intern | San Jose, CA | N/A | 2026-11-20 | 23 | simplify-2026 |
@@ -1749,6 +1748,8 @@
 | [SDSU Research Foundation](https://careers-sdsurf.icims.com/jobs/20513/job?mobile=true&needsRedirect=false) | Undergraduate Student - Port Contamination Project | San Diego, CA | N/A | 2026-06-16 | 180 | simplify-2026 |
 | [Huawei](https://huaweicanada.recruitee.com/o/intern-researcher-aiml-technology-insight-and-planning) | Researcher Intern - AI/ML Technology Insight and Planning | Vancouver, BC, Canada | N/A | 2026-06-15 | 181 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7633668456744503557) | Applied Scientist Intern - Multiple Teams | Seattle, WA | Summer 2027 | 2026-06-15 | 181 | simplify-2026 |
+| [TikTok](https://lifeattiktok.com/search/7629188397976586501) | Research Scientist Intern-E-commerce Recommendation - LLM Applications | Seattle, WA | Summer 2027 | 2026-06-15 | 181 | simplify-2026 |
+| [TikTok](https://lifeattiktok.com/search/7629187524074342709) | Research Scientist Intern - LLM Applications | San Jose, CA | Summer 2027 | 2026-06-15 | 181 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7629248119245261061) | Applied Scientist Intern - Monetization Technology - Global Frontier Tech Recruitment Program | San Jose, CA | Fall 2026 | 2026-06-15 | 181 | simplify-2026 |
 | [Boston Consulting Group](https://careers.bcg.com/global/en/job/56634) | Forward Deployed AI Scientist Intern - United Kingdom - BCG X | London, UK | Winter 2026 | 2026-06-14 | 182 | simplify-2026 |
 | [Pennsylvania State University](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-Berks/Part-Time---Science---Summer-Research_REQ_0000079403-1) | Science | Reading, PA | N/A | 2026-06-13 | 183 | simplify-2026 |
