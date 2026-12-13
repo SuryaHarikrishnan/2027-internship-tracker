@@ -23,6 +23,7 @@
 | [Rocket Lab](https://go.vansh.nyc/1Yi) | Flight Software Intern | Long Beach, CA |  | 2026-12-11 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Space Kinetic](https://go.vansh.nyc/1Yz) | Software Engineer Intern, Firmware | El Segundo, CA |  | 2026-12-11 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Space Kinetic](https://go.vansh.nyc/1Yx) | Software Engineering Development Program Intern, Path to Hire | El Segundo, CA |  | 2026-12-11 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Port Authority NY NJ](https://go.vansh.nyc/1YZ) | Engineering Technology Solutions Intern | Jersey City, NJ |  | 2026-12-11 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Alayacare](https://go.vansh.nyc/1Yd) | Fullstack Developer Intern | Montreal, Canada |  | 2026-12-11 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Dana](https://go.vansh.nyc/1Y2) | Electrical Design and Embedded Software Engineer Intern | Boucherville, Canada |  | 2026-12-11 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Atlas Copco Group](https://go.vansh.nyc/1XY) | Applications Engineer Intern, AI | Houston, TX |  | 2026-12-11 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -300,7 +301,6 @@
 | [Moloco](https://go.vansh.nyc/1NU) | Machine Learning Engineer Intern | Menlo Park, CA, Seattle, WA |  | 2026-12-01 | 12 | vanshb03-2026, vanshb03-2027 |
 | [Moloco](https://go.vansh.nyc/1NT) | Software Engineer Intern | Menlo Park, CA, Seattle, WA |  | 2026-12-01 | 12 | vanshb03-2026, vanshb03-2027 |
 | [Lucid Motors](https://go.vansh.nyc/1NS) | IT Infrastructure Intern | Newark, CA |  | 2026-12-01 | 12 | vanshb03-2026, vanshb03-2027 |
-| [Rodriguez Services](https://go.vansh.nyc/1NM) | Full-Stack Software Engineer Intern | Remote, United States |  | 2026-12-01 | 12 | vanshb03-2026, vanshb03-2027 |
 | [Crane Co.](https://go.vansh.nyc/1NJ) | Data Analytics Intern, IT Programs | Lynnwood, WA |  | 2026-12-01 | 12 | vanshb03-2026, vanshb03-2027 |
 | [CACI](https://go.vansh.nyc/1NI) | Digital Signal Processing Intern | Sterling, VA |  | 2026-12-01 | 12 | vanshb03-2026, vanshb03-2027 |
 | [PricewaterhouseCoopers (PwC)](https://go.vansh.nyc/1NH) | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL, Dallas, TX, Chicago, IL, Washington, DC, New York, NY, Houston, TX |  | 2026-12-01 | 12 | vanshb03-2026, vanshb03-2027 |

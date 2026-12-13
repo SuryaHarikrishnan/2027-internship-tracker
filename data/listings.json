@@ -1,5 +1,48 @@
 [
   {
+    "date_updated": 1797138708,
+    "url": "https://go.vansh.nyc/1NM",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Rodriguez Services",
+    "title": "Full-Stack Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "c512b55d-ff6f-40a5-ab07-b00c9296a114",
+    "date_posted": 1796152089,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797138600,
+    "url": "https://go.vansh.nyc/1YZ",
+    "locations": [
+      "Jersey City, NJ"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Port Authority NY NJ",
+    "title": "Engineering Technology Solutions Intern",
+    "source": "vanshb03",
+    "id": "1814b15f-9096-416c-ac50-a2fa9436c510",
+    "date_posted": 1797000409,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1797124213,
     "url": "https://go.vansh.nyc/1YX",
     "locations": [
@@ -7968,7 +8011,7 @@
     "company_name": "Northrop Grumman",
     "id": "1e306da7-c943-41c5-a50a-ab98f3399d60",
     "title": "Hardware Electronics Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -37383,28 +37426,6 @@
     "source": "vanshb03",
     "id": "c1133ec9-4872-4ee7-8a29-6ef52065c7a0",
     "date_posted": 1789143373,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1796152335,
-    "url": "https://go.vansh.nyc/1NM",
-    "locations": [
-      "Remote",
-      "United States"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Rodriguez Services",
-    "title": "Full-Stack Software Engineer Intern",
-    "source": "vanshb03",
-    "id": "c512b55d-ff6f-40a5-ab07-b00c9296a114",
-    "date_posted": 1796152089,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -213532,7 +213553,7 @@
     "company_name": "BorgWarner",
     "id": "03eb8bf0-819f-42fb-9468-e63bf47f7af3",
     "title": "Systems Integration Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],
@@ -495784,110 +495805,6 @@
     "degrees": [
       "Bachelor's",
       "MBA"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "TikTok",
-    "id": "0774f31a-26bd-433d-bc51-3d4bbb820b0d",
-    "title": "Research Scientist Intern - TikTok Search / Generative AI - LLM",
-    "active": true,
-    "terms": [
-      "Summer 2027"
-    ],
-    "date_updated": 1776406681,
-    "date_posted": 1776406269,
-    "url": "https://lifeattiktok.com/search/7629250876813642037",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/TikTok",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "TikTok",
-    "id": "74c89fde-4677-4b10-b706-43f45065e8e4",
-    "title": "Research Scientist Intern - E-commerce Recommendation - LLM Applications",
-    "active": true,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776406603,
-    "date_posted": 1776406270,
-    "url": "https://lifeattiktok.com/search/7629187524074342709",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/TikTok",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "TikTok",
-    "id": "55c29391-7472-4e4d-a26f-2f38c7efc55e",
-    "title": "Research Scientist Intern - E-commerce Recommendation - Multiple Teams",
-    "active": true,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776406389,
-    "date_posted": 1776406269,
-    "url": "https://lifeattiktok.com/search/7629188397976586501",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "company_url": "https://simplify.jobs/c/TikTok",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "Revvity",
-    "id": "08f71030-18c7-45c1-854d-1869ede00c6f",
-    "title": "Web and Marketing Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776406235,
-    "date_posted": 1776406090,
-    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Waltham/Intern---Web-and-Marketing_JR-044137",
-    "locations": [
-      "Waltham, MA"
-    ],
-    "company_url": "https://simplify.jobs/c/Revvity",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
     ],
     "_sources": [
       "simplify-2026"

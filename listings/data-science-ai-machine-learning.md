@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (1799)
+# Data Science, AI & Machine Learning (1796)
 
 [← back to index](../README.md)
 
@@ -1800,6 +1800,3 @@
 | [TikTok](https://lifeattiktok.com/search/7631063087262419205) | Applied Scientist Intern - Business Integrity - Global Frontier Tech Recruitment Program | San Jose, CA | Fall 2026 | 2026-04-22 | 235 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7629483617265289525/detail) | Research Scientist Intern - Multiple Teams | San Jose, CA | N/A | 2026-04-21 | 236 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7629488401364060469/detail) | Applied Scientist Intern | San Jose, CA | N/A | 2026-04-18 | 239 | simplify-2026 |
-| [TikTok](https://lifeattiktok.com/search/7629187524074342709) | Research Scientist Intern - E-commerce Recommendation - LLM Applications | San Jose, CA | Summer 2026 | 2026-04-17 | 240 | simplify-2026 |
-| [TikTok](https://lifeattiktok.com/search/7629250876813642037) | Research Scientist Intern - TikTok Search / Generative AI - LLM | San Jose, CA | Summer 2027 | 2026-04-17 | 240 | simplify-2026 |
-| [TikTok](https://lifeattiktok.com/search/7629188397976586501) | Research Scientist Intern - E-commerce Recommendation - Multiple Teams | Seattle, WA | Summer 2026 | 2026-04-17 | 240 | simplify-2026 |
