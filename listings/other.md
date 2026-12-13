@@ -1,10 +1,14 @@
-# Other (1979)
+# Other (1983)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
 | [Schneider Electric](https://go.vansh.nyc/1YU) | Security Analyst Intern | Victoria, Canada |  | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
+| [DocuSign](https://go.vansh.nyc/1YX) | Product Manager Intern, Abuse Protection | San Francisco, CA |  | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
+| [DocuSign](https://go.vansh.nyc/1YY) | Product Manager Intern, Innovation | San Francisco, CA |  | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Terranova](https://go.vansh.nyc/1YW) | Embedded Systems Engineer Intern | Berkeley, CA |  | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Venerable](https://go.vansh.nyc/1YV) | IT Intern | West Chester, PA |  | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Genuine Parts Company](https://go.vansh.nyc/1YS) | Technology Intern, Cybersecurity | United States |  | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Leidos](https://go.vansh.nyc/1YO) | Software Engineering Intern | Huntsville, AL |  | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Tiffany & Co.](https://go.vansh.nyc/1YM) | Digital Product Analytics Intern | New York, NY |  | 2026-12-12 | 1 | vanshb03-2026, vanshb03-2027 |
