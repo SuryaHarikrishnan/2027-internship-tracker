@@ -72,6 +72,7 @@
 | [Ambiq](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009) | Physical Design Intern | Austin, TX | Summer 2027 | 2026-12-08 | 5 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [ViaSat](https://careers.viasat.com/jobs/12557?icims=1&lang=en-us) | Software Engineer Intern | California, San Jose, CA, Carlsbad, CA, NYC | Summer 2027 | 2026-12-08 | 5 | simplify-2026 |
 | [Ambiq](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469543009) | Analog Engineer Intern | Austin, TX | N/A | 2026-12-08 | 5 | simplify-2026 |
+| [Banner Engineering](https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2) | Electrical Engineer Intern | Plymouth, MN | Summer 2027 | 2026-12-08 | 5 | simplify-2026 |
 | [Noblis](https://careers.noblis.org/jobs/29435?icims=1&lang=en-us) | Computer Hardware Integration Intern | Virginia Beach, VA, San Diego, CA | Spring 2027, Summer 2027 | 2026-12-08 | 5 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Echodyne](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) | Radar Verification & Flight Test Intern | Kirkland, WA | Summer 2027 | 2026-12-08 | 5 | simplify-2026 |
 | [Amentum](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Digital---Logic-Design-Engineer-Spring-Intern_R0177459) | Digital & Logic Design Engineer Intern | Huntsville, AL | Spring 2027 | 2026-12-08 | 5 | simplify-2026 |
@@ -82,6 +83,7 @@
 | [Nokia](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797) | Bell Labs Platform & ASIC Research Intern | New Jersey | Summer 2027 | 2026-12-07 | 6 | simplify-2026 |
 | [Textron](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346597) | Electrical Engineer 1 Intern | Hunt Valley, Cockeysville, MD | N/A | 2026-12-07 | 6 | simplify-2026 |
 | [Ralliant](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206) | Hardware Engineer Intern | Beaverton, OR | Summer 2027 | 2026-12-07 | 6 | simplify-2026 |
+| [Robert Bosch Venture Capital](https://jobs.smartrecruiters.com/BoschGroup/744000165827644) | Scalable Firmware Update Systems Intern | Pittsburgh, PA | N/A | 2026-12-07 | 6 | simplify-2026 |
 | [Honeywell Aerospace](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99122790) | Embedded Software Engineer Intern | Tewkesbury, UK | Summer 2027 | 2026-12-07 | 6 | simplify-2026 |
 | [Crane Co.](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045) | Software Engineer Intern | Saddle Brook, NJ | N/A | 2026-12-07 | 6 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Boston Dynamics](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465) | Platform Electrical Engineer Co-op | Waltham, MA | Summer 2027 | 2026-12-07 | 6 | simplify-2026 |
@@ -92,7 +94,6 @@
 | [Austin Sensing Company](https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f/application?embed=true) | Electrical Engineer Intern | Austin, TX | Summer 2027 | 2026-12-07 | 6 | simplify-2026 |
 | [Austin Sensing Company](https://jobs.ashbyhq.com/austinsensing/67d7327b-8808-4030-bfeb-e7760e397c1e/application?embed=true) | Printed Circuit Board Engineering Intern | Austin, TX | N/A | 2026-12-07 | 6 | simplify-2026 |
 | [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Advanced-Packaging-TD--Package-Health_JR119553) | Advanced Packaging TD Intern - Package Health | Boise, ID | N/A | 2026-12-07 | 6 | simplify-2026 |
-| [Thermo Fisher Scientific](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Hillsboro-Oregon-USA/Co-op--Research---Development_R-01366598-1) | Research & Development Co-op - FIB Technologies Group | Hillsboro, OR | N/A | 2026-12-07 | 6 | simplify-2026 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006-1) | RTL Design Intern | Santa Clara, CA | Summer 2027 | 2026-12-07 | 6 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005) | Synthesis and STA Intern | Santa Clara, CA | Summer 2027 | 2026-12-07 | 6 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Electrical-Engineering-Intern_2643759-1) | Electrical Engineer Intern | Milpitas, CA | Summer 2027 | 2026-12-07 | 6 | simplify-2026 |
@@ -649,7 +650,6 @@
 | [Skyworks](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431936000/?ats=successfactors) | Applications Engineer Intern | United States | N/A | 2026-09-21 | 83 | simplify-2026 |
 | [Skyworks](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431940600/?ats=successfactors) | Digital Design Intern | United States | N/A | 2026-09-21 | 83 | simplify-2026 |
 | [Skyworks](https://careers.skyworksinc.com/job/Austin-Timing-IC-Validation-Summer-Intern-TX-78702/1431925700/?ats=successfactors) | Timing IC-Validation Intern | Austin, TX | Summer 2027 | 2026-09-21 | 83 | simplify-2026 |
-| [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537) | Test Engineering Intern | Irvine, CA, Santa Clara, CA, Westlake Village, CA | Summer 2027 | 2026-09-21 | 83 | simplify-2026 |
 | [Symbotic](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R8101) | Hardware Engineer Intern - Hardware Engineering | Wilmington, MA | N/A | 2026-09-21 | 83 | simplify-2026 |
 | [Symbotic](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington-MA---ITC/Hardware-Engineer_R7976) | Hardware Engineer | Wilmington, MA | N/A | 2026-09-21 | 83 | simplify-2026 |
 | [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-Technology-Physical-Design-and-Block-Level-PPA-Optimization_JR109584) | DRAM Technology Physical Design and Block-Level PPA Optimization Intern | Boise, ID | Winter 2026 | 2026-09-21 | 83 | simplify-2026 |

@@ -20,9 +20,9 @@ Ranked by freshness + company tier + role category.
 | 10 | **Tesla** | Audio Electronic Design Engineer Intern | Palo Alto, CA, Fremont, CA | Summer 2027 | 2026-12-08 (5d ago) | [Apply](https://www.tesla.com/careers/search/job/291563) |
 | 11 | **Boston Dynamics** | Compute Electrical Engineer Co-op | Waltham, MA | Summer 2027, Fall 2027 | 2026-12-08 (5d ago) | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488) |
 | 12 | **Apple** | Character Animation with Neural Networks Intern | London, UK | N/A | 2026-12-07 (6d ago) | [Apply](https://jobs.apple.com/en-us/details/200697249) |
-| 13 | **Bristol Myers Squibb** | Data Science Intern - MS/PhD | Boston, MA, Remote in USA, Madison, NJ, Princeton, NJ | Summer 2027 | 2026-12-11 (2d ago) | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664) |
-| 14 | **TikTok** | AI Product Manager Intern | San Jose, CA | Summer 2027 | 2026-12-11 (2d ago) | [Apply](https://lifeattiktok.com/search/7717548092419442949) |
-| 15 | **Genentech** | Technical Development Intern - Pharma - Engineering and Computer Science Focus | South SF | Summer 2027 | 2026-12-11 (2d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522) |
+| 13 | **Siemens** | Software & Quality Assurance Intern, EBS | Huntsville, AL |  | 2026-12-11 (2d ago) | [Apply](https://go.vansh.nyc/1Z7) |
+| 14 | **Bristol Myers Squibb** | Data Science Intern - MS/PhD | Boston, MA, Remote in USA, Madison, NJ, Princeton, NJ | Summer 2027 | 2026-12-11 (2d ago) | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664) |
+| 15 | **TikTok** | AI Product Manager Intern | San Jose, CA | Summer 2027 | 2026-12-11 (2d ago) | [Apply](https://lifeattiktok.com/search/7717548092419442949) |
 
 ## 🚀 Top 5 Startups — YC-backed, actively hiring
 
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (43d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-13 09:01 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-13 20:26 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
