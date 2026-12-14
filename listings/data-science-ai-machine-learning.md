@@ -1,10 +1,35 @@
-# Data Science, AI & Machine Learning (1792)
+# Data Science, AI & Machine Learning (1805)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [The State Bar of California](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21159) | Office of Research & Statistics Intern | SF | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [7-Eleven](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) | Robotics Engineer Intern | Irving, TX | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [Scotiabank](https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors) | Canadian Banking – Technology & Analysis Co-op Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [CVS Health](https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224) | Data Engineer Intern | Hartford, CT, NYC, Woonsocket, RI, Wellesley, MA | N/A | 2026-12-14 | 0 | simplify-2026 |
+| [Scotiabank](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors) | Wealth Management Data Analytics Internship/Co-op | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [Tiffany & Co.](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64115) | Retail Performance Intern - Retail Excellence - North America | NYC | N/A | 2026-12-14 | 0 | simplify-2026 |
+| [BioMarin](https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false) | AI Data Scientist Intern | Remote in USA | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [City of Woodstock](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) | GIS Co-op | Woodstock, ON, Canada | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [GAI Consultants](https://recruiting.ultipro.com/GAI1001GAII/JobBoard/9e7a337c-fc28-4f1a-baf7-5872b4fb4763/OpportunityDetail?opportunityId=f253244d-4834-4a22-a36d-b39154c76a15) | Project Analyst Intern - Data and Research | Orlando, FL | N/A | 2026-12-14 | 0 | simplify-2026 |
+| [Medpace](https://careers.medpace.com/jobs/14444?icims=1&lang=en-us) | Data Engineer Intern | Cincinnati, OH | Summer 2027 | 2026-12-14 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
+| [Johns Hopkins Applied Physics Laboratory](https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us) | Quantum Computing Research Intern | Laurel, MD | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [Tesla](https://www.tesla.com/careers/search/job/291817) | Data Analyst Intern | London, UK | Winter 2027 | 2026-12-14 | 0 | simplify-2026 |
 | [Tiffany & Co.](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) | Global Retail Client Experience Intern | NYC | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [HERE Technologies](https://careers-here.icims.com/jobs/85991/job?mobile=true&needsRedirect=false) | Physical-AI Research Intern | Chicago, IL | N/A | 2026-12-14 | 0 | simplify-2026 |
+| [KION Group](https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS/job/Grand-Rapids-MI-United-States/Quality-Intern_JR-0099334) | Quality Intern | Grand Rapids, MI | N/A | 2026-12-14 | 0 | simplify-2026 |
+| [Ewing Marion Kauffman Foundation](https://kauffman.wd1.myworkdayjobs.com/External/job/Headquarters/Data---AI-Analyst-Intern_R215) | Data & AI Analyst Intern | Kansas City, MO | N/A | 2026-12-14 | 0 | simplify-2026 |
+| [Baxter International](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) | Commercial Analytics Intern | Deerfield, IL | N/A | 2026-12-14 | 0 | simplify-2026 |
+| [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852) | Machine Learning Scientist Intern - AI for Drug Discovery - AIDD | South SF | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [Mistral AI](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e/application?embed=true) | Applied Scientist Intern | Palo Alto, CA, SF, NYC | N/A | 2026-12-14 | 0 | simplify-2026 |
+| [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359) | Translational Pharmacokinetics & Pharmacodynamics Intern - Translational Pharmacokinetics & Pharmacodynamics - Development Sciences | South SF | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832) | 2027 Summer Intern - Agentic AI for Drug Discovery | SF | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [Constellation Brands](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Engineering_R-41686) | Engineering Intern | San Antonio, TX | N/A | 2026-12-14 | 0 | simplify-2026 |
+| [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150) | Data Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [Global Partners](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) | Data Science Intern | Newton, MA | Summer 2027 | 2026-12-14 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
+| [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150-1) | Data Analyst Co-op Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089-1) | Business Intelligence Developer/Engineer Intern - Cdo | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
 | [Invenergy](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) | Data Engineer Intern - Operations Engineering | Chicago, IL | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
 | [Rockwell Automation](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110) | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | Summer 2027 | 2026-12-14 | 0 | simplify-2026 |
 | [HoYoverse](https://jobs.ashbyhq.com/hoyoverse/1d684f49-4b83-4b89-8c4e-64ae3e972694/application?embed=true) | Pretraining Infrastructure Researcher Intern | Mountain View, CA | N/A | 2026-12-14 | 0 | simplify-2026 |
@@ -28,10 +53,10 @@
 | [Komatsu](https://komatsu.jobs/job/Warrendale-Data-Science-Intern-PA-15086/1456411300/?ats=successfactors) | Data Science Intern | Warrendale, PA | N/A | 2026-12-11 | 3 | simplify-2026 |
 | [Komatsu](https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors) | Robotics Intern | Warrendale, PA | N/A | 2026-12-11 | 3 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Allianz](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-Graduate-Data-Science-Internship-Hybrid-MN-55416/1458606033/?ats=successfactors) | Graduate Data Science Intern | Minneapolis, MN | Summer 2027 | 2026-12-11 | 3 | simplify-2026 |
-| [Allianz](https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors) | Data Science Intern | Richmond, VA | Summer 2027 | 2026-12-11 | 3 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Atlas Copco Group](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors) | Business Intelligence Intern | Rock Hill, SC | N/A | 2026-12-11 | 3 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [TikTok](https://lifeattiktok.com/search/7716921021072296245) | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | Summer 2027 | 2026-12-11 | 3 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7717552744619428101) | Machine Learning Engineer Intern - TikTok Privacy and Security | San Jose, CA | Summer 2027 | 2026-12-11 | 3 | simplify-2026 |
+| [Indianapolis Colts](https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221) | Business Analytics Intern | Indianapolis, IN | N/A | 2026-12-11 | 3 | simplify-2026 |
 | [BioMarin](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) | Data Management Science Intern | Remote in USA | Summer 2027 | 2026-12-11 | 3 | simplify-2026 |
 | [Lucid Motors](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) | ADAS Product Benchmarking & Analytics Intern | Newark, CA | Summer 2027 | 2026-12-11 | 3 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Information Technology](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Summer-2026-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ232949-2) | Artificial Intelligence/Machine Learning Associate Intern | Falls Church, VA | Summer 2026 | 2026-12-11 | 3 | simplify-2026 |
@@ -64,9 +89,11 @@
 | [Rivian](https://careers.rivian.com/jobs/41266?icims=1&lang=en-us) | Data Analytics Intern | Champaign, IL | Spring 2027 | 2026-12-10 | 4 | simplify-2026 |
 | [Port Authority NY NJ](https://jobs.jobvite.com/panynj/job/o34cBfwE?nl=1&nl=1&fr=false) | Summer Intern - Regional Planning | NYC | Summer 2027 | 2026-12-10 | 4 | simplify-2026 |
 | [Nokia](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) | Quantum Information Research Intern | New Providence, NJ | Summer 2027 | 2026-12-10 | 4 | simplify-2026 |
+| [Landmark Credit Union](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382) | Data Analytics Intern | Brookfield, WI | Summer 2027 | 2026-12-10 | 4 | simplify-2026 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557132215) | Research Intern - Quantum Error Correction | Redmond, WA | N/A | 2026-12-10 | 4 | simplify-2026 |
 | [Standard Aero](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) | Data Analyst Intern | Winnipeg, MB, Canada | Summer 2027 | 2026-12-10 | 4 | simplify-2026 |
 | [DFX5](https://dfx5hq.bamboohr.com/careers/67/) | AI Engineer Intern | Toronto, ON, Canada | N/A | 2026-12-10 | 4 | simplify-2026 |
+| [Aevius Labs](https://jobs.ashbyhq.com/aevius/717a22c0-0e2b-4427-8928-0c580ab85968/application?embed=true) | Research Intern - Applied Clinical Intelligence | Boston, MA, SF, NYC | N/A | 2026-12-10 | 4 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956) | Research Intern - AI Agent Evaluation and Generation | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-10 | 4 | simplify-2026 |
 | [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-AI---AI-for-Biology---Translation--AIBT-_202612-131156) | Clinical AI Intern - AI for Biology & Translation - AIBT | South SF | Summer 2027 | 2026-12-10 | 4 | simplify-2026 |
 | [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Multimodal-AI---Lab-Automation_202612-130830) | 2027 Summer Intern - Multimodal AI - Lab Automation | South SF | Summer 2027 | 2026-12-10 | 4 | simplify-2026 |
@@ -99,7 +126,6 @@
 | [Emerson Collective](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) | Data Intern | Chicago, IL | Summer 2027 | 2026-12-09 | 5 | simplify-2026 |
 | [Westinghouse Electric Company](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) | Summer Intern - Reporting & Analytics | Cranberry Township, PA | Summer 2027 | 2026-12-09 | 5 | simplify-2026 |
 | [iCapital Network](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002) | AI Intern | NYC | Summer 2027 | 2026-12-09 | 5 | simplify-2026 |
-| [Stifel](https://stifel.jibeapply.com/jobs/11510?icims=1&lang=en-us) | Data Analyst Intern - Summer 2027 | St. Louis, MO | Summer 2027 | 2026-12-09 | 5 | simplify-2026 |
 | [Redapt](https://job-boards.greenhouse.io/redapt/jobs/5507059008) | Artificial Intelligence Intern - AI | Las Vegas, NV | Summer 2027 | 2026-12-09 | 5 | simplify-2026 |
 | [Keysight Technologies](https://jobs.keysight.com/jobs/60402?icims=1&lang=en-us) | Machine Learning Engineer Intern | Loveland, CO, Santa Rosa, CA | Summer 2027 | 2026-12-09 | 5 | simplify-2026 |
 | [Samsung Research America](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002) | Wireless Connectivity & AI Incubation Research Intern | Plano, TX | Summer 2027 | 2026-12-09 | 5 | simplify-2026 |
@@ -107,6 +133,7 @@
 | [Post Holdings](https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us) | Applied Analytics Intern | St. Louis, MO | Summer 2027 | 2026-12-09 | 5 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Rivian](https://careers.rivian.com/jobs/40046?icims=1&lang=en-us) | Research Park Intern - ML AI Motor Controls Algorithm | Champaign, IL | Spring 2027 | 2026-12-09 | 5 | simplify-2026 |
 | [iCapital Network](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002) | Business Solutions Intern | NYC | Summer 2027 | 2026-12-09 | 5 | simplify-2026 |
+| [Propio Language Services](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158) | Data Analytics Intern | Overland Park, KS | Summer 2027 | 2026-12-09 | 5 | simplify-2026 |
 | [Samsung Research America](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002) | Machine Learning Research Engineer Intern - AI Agent Security | Mountain View, CA | Summer 2027 | 2026-12-09 | 5 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7714184011961010437) | Data Scientist Intern - PhD | San Jose, CA | N/A | 2026-12-09 | 5 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/2406739783423460) | Research Scientist Intern - Eye Tracking and Health - PhD | Redmond, WA | N/A | 2026-12-09 | 5 | simplify-2026 |
@@ -139,6 +166,7 @@
 | [Madison International Realty](https://madisonint.bamboohr.com/careers/21/) | Business Analytics Intern | NYC | Spring 2027 | 2026-12-08 | 6 | simplify-2026 |
 | [National Life](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009) | Data Science Intern - Summer 2027 | Montpelier, VT, Addison, TX | Summer 2027 | 2026-12-08 | 6 | simplify-2026 |
 | [Innovative Defense Technologies](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq) | AI Software Engineer Intern | Mt Laurel Township, NJ, Arlington County, Arlington, VA | N/A | 2026-12-08 | 6 | simplify-2026 |
+| [Interactive Brokers](https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3025) | Marketing Data Analytics and Automation Intern | Greenwich, CT | N/A | 2026-12-08 | 6 | simplify-2026 |
 | [Samsung](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) | Generative AI Software Engineer Intern | San Jose, CA | N/A | 2026-12-08 | 6 | simplify-2026 |
 | [Woven](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply) | Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion | Palo Alto, CA | N/A | 2026-12-08 | 6 | simplify-2026 |
 | [Synopsys](https://synopsys.avature.net/careers/JobDetail/20005) | R&D Intern - AI-Driven FPGA | Sunnyvale, CA | Summer 2027 | 2026-12-08 | 6 | simplify-2026 |
@@ -156,7 +184,7 @@
 | [Bland & Associates](https://blandandassociates.bamboohr.com/careers/86/) | Accounting & MIS Intern | Omaha, NE | N/A | 2026-12-07 | 7 | simplify-2026 |
 | [XPENG Motors](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) | Research Scientist Intern - Multiple Teams | Santa Clara, CA | N/A | 2026-12-07 | 7 | simplify-2026 |
 | [AbbVie](https://jobs.smartrecruiters.com/AbbVie/3743990017292445) | RDQA External Partner Oversight Intern | North Chicago, IL | Summer 2027 | 2026-12-07 | 7 | simplify-2026 |
-| [RAVE Aerospace](https://apply.workable.com/raveaerospace/j/181611F66A/apply) | Engineering Analytics Intern | Brea, CA | N/A | 2026-12-07 | 7 | simplify-2026 |
+| [RAVE Aerospace](https://apply.workable.com/raveaerospace/j/181611F66A/apply) | Engineering Analytics Intern | Brea, CA | N/A | 2026-12-07 | 7 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Robert Bosch Venture Capital](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) | AI for Embedded System Intern | Pittsburgh, PA | Spring 2027, Summer 2027, Fall 2027 | 2026-12-07 | 7 | simplify-2026 |
 | [GRVTY](https://job-boards.greenhouse.io/grvty/jobs/4538647009) | AI Scientist Intern | Cambridge, MA | N/A | 2026-12-07 | 7 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [iCapital Network](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002) | Data Governance Intern - Engineering and Analytics | NYC | Summer 2027 | 2026-12-07 | 7 | simplify-2026 |
@@ -164,6 +192,7 @@
 | [Apple](https://jobs.apple.com/en-us/details/200697249) | Character Animation with Neural Networks Intern | London, UK | N/A | 2026-12-07 | 7 | simplify-2026 |
 | [UK Atomic Energy Authority](https://jobs.smartrecruiters.com/UKAtomicEnergyAuthority/744000165698490) | Mechatronics Intern - Race | Abingdon, UK | N/A | 2026-12-07 | 7 | simplify-2026 |
 | [Apple](https://jobs.apple.com/en-us/details/200698078) | Applied ML Intern - Applied Machine Learning - Developer Publications Intelligence | London, UK | N/A | 2026-12-07 | 7 | simplify-2026 |
+| [ArchWell Health](https://jobs.dayforcehcm.com/en-US/archwellhealth/CANDIDATEPORTAL/jobs/30583) | Medical Economics Intern | Nashville, TN | N/A | 2026-12-07 | 7 | simplify-2026 |
 | [Bristol Myers Squibb](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335) | Spatial Omics Data Platform & AI Agents Intern | Cambridge, MA, Princeton, NJ | N/A | 2026-12-07 | 7 | simplify-2026 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267) | Data Team Co-op | Vancouver, BC, Canada | Summer 2027 | 2026-12-07 | 7 | simplify-2026 |
 | [Bristol Myers Squibb](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297) | Deep Learning & Foundation Models for Drug Discovery Intern | Cambridge, MA | Summer 2027 | 2026-12-07 | 7 | simplify-2026 |
@@ -225,26 +254,27 @@
 | [Toyota Research Institute](https://jobs.lever.co/tri/9bab5af0-4687-44ec-892f-ccfe3a7e68e4/apply) | Postdoctoral Researcher Intern - Trustworthy Learning under Uncertainty - Robotics | Los Altos, CA | N/A | 2026-12-03 | 11 | simplify-2026 |
 | [4AG Robotics](https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc) | Multidisciplinary Data Analyst Co-op | British Columbia, Canada, Salmon Arm, BC, Canada | Winter 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/2145755106044175) | Research Scientist Intern - Agentic Robot Policy | Redmond, WA | N/A | 2026-12-03 | 11 | simplify-2026 |
+| [Alexander Group](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2165194) | Associate Commercial Data Scientist Intern | NYC | N/A | 2026-12-03 | 11 | simplify-2026 |
 | [Mill](https://job-boards.greenhouse.io/mill/jobs/4760480005) | Data Infrastructure Intern - Spring 2027 | San Bruno, CA | Spring 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [Solidigm](https://jobs.smartrecruiters.com/Solidigm/744000165085689) | AI Software Engineer Intern | Longmont, CO | N/A | 2026-12-03 | 11 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [GHD](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28887) | Consulting Intern | London, UK | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [Huawei](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1) | Researcher Intern - Physical AI | Montreal, QC, Canada | N/A | 2026-12-03 | 11 | simplify-2026 |
 | [SOCOTEC UK & Ireland](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000165009689) | AI Intern | London, UK, Altrincham, UK, Bretby, Burton-on-Trent, UK | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
+| [Give and Go](https://jobs.dayforcehcm.com/en-US/gnghcm/CANDIDATEPORTAL/jobs/6745) | Data Analyst Intern | Etobicoke, ON, Canada | N/A | 2026-12-03 | 11 | simplify-2026 |
 | [Qualcomm](https://qualcomm.eightfold.ai/careers/job/446722470696) | AI/ML Research Intern - Autonomous Agents | Markham, ON, Canada | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933) | PhD Research Intern - User Simulation and Advanced Synthetic Data Generation | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs-Research-Associate-Intern_1219930) | Research Associate Intern | Milpitas, CA | N/A | 2026-12-03 | 11 | simplify-2026 |
 | [Life Time](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Analytics-Intern_R-177991) | Digital Analytics Intern | United States | N/A | 2026-12-03 | 11 | simplify-2026 |
 | [Life Time](https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181) | Machine Learning Intern | United States | N/A | 2026-12-03 | 11 | simplify-2026 |
-| [GlobalFoundries](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230) | Commercial Data & Insights Intern | Austin, TX, Santa Clara, CA | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [Blue Cross Blue Shield of Massachusetts](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112) | Healthcare Data Analytics & Cost Reporting Intern | Hingham, MA | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [Arkansas Blue Cross](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896) | Data Engineer Intern | Little Rock, AR | Summer 2027 | 2026-12-03 | 11 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Cambridge Associates](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493) | Data Science & AI Engineer Intern | Boston, MA | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
-| [Motorola Solutions](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) | Data Scientist Intern | Schaumburg, IL | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
+| [Motorola Solutions](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) | Data Scientist Intern | Schaumburg, IL | Summer 2027 | 2026-12-03 | 11 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1) | Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and | Ann Arbor, MI | N/A | 2026-12-03 | 11 | simplify-2026 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-1) | Scanning Electron Microscopy Digital Twin Intern | Ann Arbor, MI | N/A | 2026-12-03 | 11 | simplify-2026 |
 | [Canadian Tire](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743) | Business Analyst Student Intern - Months | Mississauga, ON, Canada | Winter 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [Manulife Financial](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126) | Business Intelligence Analyst Co-op | Waterloo, ON, Canada | N/A | 2026-12-03 | 11 | simplify-2026 |
 | [Environmental Defense Fund](https://osv-edf.wd5.myworkdayjobs.com/en-US/Confidential/job/Remote---US-Home/Louisiana-Flood-Resilience-Intern_REQ-002801) | Flood Resilience Intern | New Orleans, LA, Remote in USA | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
+| [Johnson Controls](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512) | Digital Engineering Intern | New Freedom, PA | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [General Dynamics Mission Systems](https://careers-gdms.icims.com/jobs/78113/job?mobile=true&needsRedirect=false) | Data Engineering and Analytics Intern | Scottsdale, AZ | N/A | 2026-12-03 | 11 | simplify-2026 |
 | [Analysis Group](https://datasciencecareers-analysisgroup.icims.com/jobs/3290/job?mobile=true&needsRedirect=false) | Senior Data Science Intern | Montreal, QC, Canada | N/A | 2026-12-03 | 11 | simplify-2026 |
 | [Analysis Group](https://datasciencecareers-analysisgroup.icims.com/jobs/3289/job?mobile=true&needsRedirect=false) | Senior Data Science Intern | Boston, MA | Spring 2027 | 2026-12-03 | 11 | simplify-2026 |
@@ -267,6 +297,7 @@
 | [Klick](https://jobs.smartrecruiters.com/Klick1/744000164670459) | Associate Analyst Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-02 | 12 | simplify-2026 |
 | [Intuitive Surgical](https://jobs.smartrecruiters.com/Intuitive/744000164668289) | Medical Imaging Intern | Sunnyvale, CA | Summer 2027 | 2026-12-02 | 12 | simplify-2026 |
 | [Snorkel AI](https://job-boards.greenhouse.io/snorkelai/jobs/6277005004) | Research Intern | SF, NYC | N/A | 2026-12-02 | 12 | simplify-2026 |
+| [SAS](https://global-sas.icims.com/jobs/43372/job?mobile=true&needsRedirect=false) | AI and Data Science Intern | Marlow, UK | N/A | 2026-12-02 | 12 | simplify-2026 |
 | [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1) | Summer Intern - AI for Drug Discovery | NYC | Summer 2027 | 2026-12-02 | 12 | simplify-2026 |
 | [Revelyst](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1) | Marketing Analyst Intern | Irvine, CA | Summer 2027 | 2026-12-02 | 12 | simplify-2026 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019) | Computer Vision / Algorithm Engineering Intern | Milpitas, CA | N/A | 2026-12-02 | 12 | simplify-2026 |
@@ -298,7 +329,7 @@
 | [Texas Instruments](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328) | Machine Learning Research Engineer Intern - Kilby Labs | Dallas, TX | Summer 2027 | 2026-12-01 | 13 | simplify-2026 |
 | [Toyota Research Institute](https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704/apply) | Research Scientist Intern - Human-Scale Mobility | Los Altos, CA | N/A | 2026-12-01 | 13 | simplify-2026 |
 | [OpenSesame](https://boards.greenhouse.io/opensesame/jobs/8435502) | AI Intern | Remote in USA | Summer 2027 | 2026-12-01 | 13 | simplify-2026 |
-| [Data Systems Analysts](https://job-boards.greenhouse.io/dsa-coop/jobs/5498454008) | Critical Infrastructure Protection Engineer Co-op | Charlottesville, VA | N/A | 2026-12-01 | 13 | simplify-2026 |
+| [Data Systems Analysts](https://job-boards.greenhouse.io/dsa-coop/jobs/5498454008) | Critical Infrastructure Protection Engineer Co-op | Charlottesville, VA | N/A | 2026-12-01 | 13 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Moloco](https://job-boards.greenhouse.io/moloco/jobs/8220103003) | Machine Learning Engineer Intern | Seattle, WA, Menlo Park, CA | Summer 2027 | 2026-12-01 | 13 | simplify-2026 |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006) | HR Operations & AI Intern | Needham, MA, NYC, Bay Harbor Islands, FL | Spring 2027 | 2026-12-01 | 13 | simplify-2026 |
 | [Snorkel AI](https://job-boards.greenhouse.io/snorkelai/jobs/6275583004) | Research Intern - Frontier Benchmarks & Environments | SF, NYC | N/A | 2026-12-01 | 13 | simplify-2026 |
@@ -340,17 +371,17 @@
 | [Paccar](https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-WA-98273-9671/1461903833/?ats=successfactors) | Summer Internship - Advanced Controls - Automated Vehicle Diagnostics | Mount Vernon, WA | Summer 2027 | 2026-11-30 | 14 | simplify-2026 |
 | [Keysight Technologies](https://jobs.keysight.com/jobs/58554?icims=1&lang=en-us) | Applied AI Intern - RAG & Agents | Santa Rosa, CA | N/A | 2026-11-30 | 14 | simplify-2026 |
 | [PatientPoint](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) | Data Governance Engineer Intern | Cincinnati, OH | N/A | 2026-11-30 | 14 | simplify-2026, vanshb03-2026, vanshb03-2027 |
+| [Aptima](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689571) | AI Engineer Intern | Woburn, MA | Summer 2027 | 2026-11-30 | 14 | simplify-2026 |
+| [Aptima](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689641) | Research Engineer Intern - Human-AI Systems | Woburn, MA | Summer 2027 | 2026-11-30 | 14 | simplify-2026 |
 | [SPLC](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002) | Development Intern - Systems & Data Integrity | Atlanta, GA, Montgomery, AL | Summer 2027 | 2026-11-30 | 14 | simplify-2026 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8414710) | Generative Sensor Simulation Intern - PhD | Mountain View, CA | Summer 2027 | 2026-11-30 | 14 | simplify-2026 |
 | [Datadog](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) | Research Science Intern | NYC | N/A | 2026-11-30 | 14 | simplify-2026 |
-| [Roche](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-130266) | Computational Science Intern | Santa Clara, CA | Summer 2027 | 2026-11-30 | 14 | simplify-2026 |
 | [Bank of Montreal](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930) | Data Analyst Intern Co-op | Toronto, ON, Canada | Summer 2027 | 2026-11-30 | 14 | simplify-2026 |
 | [Signet Jewelers](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Business-Analyst-Intern--Remote-_REQ_84702) | Business Analyst Intern | Akron, OH | Summer 2027 | 2026-11-30 | 14 | simplify-2026 |
 | [Arkansas Blue Cross](https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Northwest-Arkansas-Corporate-Building/Health-Economics-Intern_R0013898) | Health Economics Intern | Arkansas | Fall 2027 | 2026-11-30 | 14 | simplify-2026 |
 | [Coco Robotics](https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a/application?embed=true) | ML Engineer Intern | LA | N/A | 2026-11-30 | 14 | simplify-2026 |
 | [ASML](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--AI---Computational-Science--Virtual-Source_J-00359008) | AI & Computational Science Intern | San Diego, CA | Summer 2027 | 2026-11-30 | 14 | simplify-2026 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387) | Engineering AI Analytics for Robotics Intern | Milpitas, CA | N/A | 2026-11-30 | 14 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [National Laboratory of the Rockies](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Spring-Semester-Undergraduate-Intern---Vehicle-Infrastructure-Analysis_R14639) | Spring Semester Undergraduate Intern - Vehicle Infrastructure Analysis | Golden, CO | Spring 2027 | 2026-11-30 | 14 | simplify-2026 |
 | [RaceTrac](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043) | Payment Analytics Intern | Atlanta, GA | Summer 2027 | 2026-11-30 | 14 | simplify-2026 |
 | [Thornton Tomasetti](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675) | AI & Computer Vision Intern | NYC | Summer 2027 | 2026-11-30 | 14 | simplify-2026 |
 | [Bank of Montreal](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) | Regulatory Data Analyst Co-op Intern | Chicago, IL | Summer 2027 | 2026-11-30 | 14 | simplify-2026 |
@@ -381,7 +412,6 @@
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8415223) | Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation | Mountain View, CA | Summer 2027 | 2026-11-25 | 19 | simplify-2026 |
 | [SambaNova Systems](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) | AI Performance Engineer Intern | Austin, TX, San Jose, CA | Summer 2026 | 2026-11-25 | 19 | simplify-2026 |
 | [ConnectPrep](https://apply.workable.com/connectprep/j/9F465A2E1A/apply) | Data Analyst Intern | Washington | N/A | 2026-11-25 | 19 | simplify-2026 |
-| [Harvard Companies](https://hmi-harvard.icims.com/jobs/41029/job?mobile=true&needsRedirect=false) | AI Engineer Intern | Miami, FL | N/A | 2026-11-25 | 19 | simplify-2026 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557079428) | Research Intern - AI Systems Architecture - Efficient LLM Inference | Redmond, WA | Summer 2026 | 2026-11-25 | 19 | simplify-2026 |
 | [Samsung](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8216717003) | LLM Inference Acceleration Architecture Intern - Moe & Attention-FFN Disaggregation | San Jose, CA | N/A | 2026-11-25 | 19 | simplify-2026 |
 | [Lumentum](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Sales-Support-and-Market-Analyst_20261647) | Sales Support and Market Analyst Intern | San Jose, CA | Summer 2026 | 2026-11-25 | 19 | simplify-2026 |
@@ -402,6 +432,8 @@
 | [Eulerity](https://job-boards.greenhouse.io/eulerity/jobs/4731948006) | Finance Data Analyst Intern - Finance | NYC | N/A | 2026-11-24 | 20 | simplify-2026 |
 | [KPMG](https://careers.kpmg.ca/jobs/38148?icims=1&lang=en-us) | Junior Risk Analyst Intern | Toronto, ON, Canada, Victoria, BC, Canada, Saskatoon, SK, Canada, Calgary, AB, Canada, Vaughan, ON, Canada, Hamilton, ON, Canada, Edmonton, AB, Canada, St. John's, NL, Canada, Regina, SK, Canada, London, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Prince George, BC, Canada, Fredericton, NB, Canada | N/A | 2026-11-24 | 20 | simplify-2026 |
 | [Synopsys](https://synopsys.avature.net/careers/JobDetail/19801) | Materials Data Intern | Cambridge, UK | Summer 2026 | 2026-11-24 | 20 | simplify-2026 |
+| [HighTower Advisors](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329) | Enterprise Data Governance and Operations Intern | Chicago, IL | Summer 2027 | 2026-11-24 | 20 | simplify-2026 |
+| [ASRC Federal](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32059) | Business Systems Development & Data Integration Intern | Aberdeen Proving Ground, MD | Summer 2027 | 2026-11-24 | 20 | simplify-2026 |
 | [Mistral AI](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b/application?embed=true) | AI Scientist Intern - Agentic Engineering - AI4Engineering | London, UK, Île-de-France, France, Amsterdam, Netherlands, Linz, Austria, Munich, Germany | N/A | 2026-11-24 | 20 | simplify-2026 |
 | [Mistral AI](https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2/application?embed=true) | AI Scientist Intern - Physics Models | London, UK, Île-de-France, France, Amsterdam, Netherlands, Linz, Austria, Munich, Germany | N/A | 2026-11-24 | 20 | simplify-2026 |
 | [Camping World](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088) | AI Intern | Chicago, IL, Lincolnshire, IL | Summer 2027 | 2026-11-24 | 20 | simplify-2026 |
@@ -417,6 +449,7 @@
 | [Capital Technology Group](https://boards.greenhouse.io/capitaltg/jobs/5307074007) | Data Engineering and Data Science Intern | Silver Spring, MD | Summer 2026 | 2026-11-23 | 21 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Samsung Research America](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002) | Computer Vision Intern | Mountain View, CA | Spring 2027, Summer 2027 | 2026-11-23 | 21 | simplify-2026 |
 | [Samsung Research America](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955762002) | PhD Intern - AI Research | Mountain View, CA | Spring 2027, Summer 2027 | 2026-11-23 | 21 | simplify-2026 |
+| [ASRC Federal](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31982) | Knowledge Management Intern | Aberdeen Proving Ground, MD | Summer 2027 | 2026-11-23 | 21 | simplify-2026 |
 | [Red Bull](https://jobs.smartrecruiters.com/RedBull/744000163139439) | RBII Team Analysis Intern | Morristown, NJ | Spring 2027 | 2026-11-23 | 21 | simplify-2026 |
 | [Samsung](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374) | Data Engineer Intern | Plano, TX | N/A | 2026-11-23 | 21 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [University of Texas at Austin](https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Analytics-Intern--Texas-Institute-for-Electronics_R_00050136) | Analytics Intern | Austin, TX | N/A | 2026-11-23 | 21 | simplify-2026 |
@@ -461,7 +494,6 @@
 | [John Deere](https://johndeere.eightfold.ai/careers/job/137484575742) | Data Analytics Student Intern - Data and Analytics | Des Moines, IA, Waterloo, IA, Moline, IL | N/A | 2026-11-20 | 24 | simplify-2026 |
 | [Modern Woodmen of America](https://recruiting.ultipro.com/mod1003mwa/JobBoard/8990acfc-04f3-d65f-0565-a772e1a0157b/OpportunityDetail?opportunityId=f691b9ac-4ef9-479c-8338-1b7294ee6da1) | Data Analyst Intern | Rock Island, IL | Summer 2026 | 2026-11-20 | 24 | simplify-2026 |
 | [VanEck](https://vaneck.rec.pro.ukg.net/VAN1502VEAC/JobBoard/9158c56d-61c9-447f-98b1-4ba0b04ca31d/OpportunityDetail?opportunityId=138d23f1-aadf-46e5-9efa-be0bdd2bd979) | Business Intelligence Intern | NYC | Summer 2026 | 2026-11-20 | 24 | simplify-2026 |
-| [Method](https://job-boards.greenhouse.io/method/jobs/8207621003) | Data Design Resident Intern - Data Design | London, UK | N/A | 2026-11-20 | 24 | simplify-2026 |
 | [The Allen Institute for AI](https://job-boards.greenhouse.io/thealleninstitute/jobs/8404052) | Research Intern - Climate Modeling | Seattle, WA | Summer 2027 | 2026-11-20 | 24 | simplify-2026 |
 | [Biohub](https://job-boards.greenhouse.io/biohub/jobs/8400682) | AI Research Scientist Intern | Redwood City, CA, NYC | Summer 2027 | 2026-11-20 | 24 | simplify-2026 |
 | [Resultant](https://jobs.smartrecruiters.com/Resultant/744000162782371) | Data & Analytics Consultant Intern | Indianapolis, IN | Summer 2027 | 2026-11-20 | 24 | simplify-2026 |
@@ -471,7 +503,6 @@
 | [Smule](https://smule.bamboohr.com/careers/29/) | Applied Research Scientist Intern | Salt Lake City, UT | N/A | 2026-11-20 | 24 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Smule](https://smule.bamboohr.com/careers/31/) | Machine Learning Engineer Intern | Salt Lake City, UT | N/A | 2026-11-20 | 24 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Smule](https://smule.bamboohr.com/careers/30/) | Research Engineer Intern | Salt Lake City, UT | N/A | 2026-11-20 | 24 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [AI Security Institute](https://job-boards.eu.greenhouse.io/aisi/jobs/5043106101) | Red Team Researcher Resident - Red Team | London, UK, Edinburgh, UK, Cardiff, UK, Bristol, UK, Darlington, UK, Birmingham, UK, Salford, UK | N/A | 2026-11-20 | 24 | simplify-2026 |
 | [Park National Bank](https://recruiting.ultipro.com/par1025pnatb/JobBoard/78198a68-8e94-4f76-b970-3a27214b2ee3/OpportunityDetail?opportunityId=06b7fd8f-690d-4645-a0ff-a1900cef7bb1) | Data Engineering/Data Science Intern | Newark, OH | N/A | 2026-11-20 | 24 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Park National Bank](https://recruiting.ultipro.com/par1025pnatb/JobBoard/78198a68-8e94-4f76-b970-3a27214b2ee3/OpportunityDetail?opportunityId=c0ff78ff-35ff-41dc-ac4e-e5915f9735a4) | Business Intelligence Intern | Newark, OH | N/A | 2026-11-20 | 24 | simplify-2026 |
 | [Centralized Supply Chain Services](https://recruiting2.ultipro.com/INF1006CSCSV/JobBoard/cfbf4143-cfd9-45da-b8f8-e9d4ef4379a5/OpportunityDetail?opportunityId=a2ce0cf6-5514-4817-976f-974dcc0ca215) | Data Quality Intern | Lenexa, KS | N/A | 2026-11-20 | 24 | simplify-2026 |
@@ -538,8 +569,6 @@
 | [KLA](https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/PROLITH-Applications-Intern_2643111-1) | PROLITH Applications Intern | Austin, TX | N/A | 2026-11-18 | 26 | simplify-2026 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Marketing-Analyst-Intern_2642982) | Marketing Analyst Intern | Milpitas, CA | N/A | 2026-11-18 | 26 | simplify-2026 |
 | [Sallie Mae](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Data-Lifecycle-and-Governance-Intern_R26_000697) | Data Lifecycle and Governance Intern | Newark, DE | Summer 2027 | 2026-11-18 | 26 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [CME Group](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/New-York---300-Vesey-Street/Quantitative-Data---AI-Analytics-Intern---Year-Round_35061) | Quantitative Data & AI Analytics Intern | NYC | N/A | 2026-11-18 | 26 | simplify-2026 |
-| [Amer Sports](https://careers-wilson.icims.com/jobs/5238/job?mobile=true&needsRedirect=false) | Golf Product Insights and Data Intern | Chicago, IL | Summer 2026 | 2026-11-18 | 26 | simplify-2026 |
 | [Crusoe](https://jobs.ashbyhq.com/crusoe/8d1d162e-7bed-44fb-aff8-6af75b62937b/application?embed=true) | AI Applied Research PhD Intern | SF, Sunnyvale, CA | Summer 2027 | 2026-11-18 | 26 | simplify-2026 |
 | [Toyota Research Institute](https://jobs.lever.co/tri/7f676d3c-6a86-4b00-a9fd-c1009035fe49/apply) | Robotics Intern - Agentic Robotics | Cambridge, MA | N/A | 2026-11-17 | 27 | simplify-2026 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557075074) | Research Intern - Frontier Tuning | Boston, MA, SF, Redmond, WA, NYC, Sunnyvale, CA, Mountain View, CA, Baltimore, MD | Summer 2027 | 2026-11-17 | 27 | simplify-2026 |
@@ -626,7 +655,6 @@
 | [Environmental Defense Fund](https://osv-edf.wd5.myworkdayjobs.com/Confidential/job/Remote---US-Home/Florida-Consumer-Energy-Analytics-Intern_REQ-002752) | Consumer Energy Analytics Intern | Remote in USA, St. Petersburg, FL | Summer 2027 | 2026-11-12 | 32 | simplify-2026 |
 | [White Cap Supply Holdings](https://whitecap.wd1.myworkdayjobs.com/careers/job/Corporate-Intern---Product-Data-Management_WCJR-036650) | Product Data Management Intern | Remote in USA | N/A | 2026-11-12 | 32 | simplify-2026 |
 | [Moderna](https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--Investigator-Site-Budgets---Contracts-and-Data-Integration---Reporting_R20170) | Investigator Site Budgets & Contracts Co-op - Data Integration & Reporting | Cambridge, MA | N/A | 2026-11-12 | 32 | simplify-2026 |
-| [Eversource Energy](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Dorchester-MA/XMLNAME-2027-Summer--GIS-Intern--MA-_R-032519) | GIS Intern | Dorchester, Boston, MA | Summer 2027 | 2026-11-12 | 32 | simplify-2026 |
 | [Vizient](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Contract-Operations---Analytics_36238R-1) | Contract Operations Intern - Analytics | Irving, TX | Summer 2027 | 2026-11-12 | 32 | simplify-2026 |
 | [Rhoda AI](https://jobs.ashbyhq.com/rhoda-ai/20056166-79de-420b-8569-d0b15ee83599/application?embed=true) | Research Intern | Mountain View, CA | N/A | 2026-11-12 | 32 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Toyota Research Institute](https://jobs.lever.co/tri/e01def2d-0ee0-4f24-bf38-0b52a8047ea7/apply) | Future Product Innovation Research Intern - Human Computer Interaction | Los Altos, CA | N/A | 2026-11-11 | 33 | simplify-2026 |
@@ -651,7 +679,6 @@
 | [REGENT](https://jobs.ashbyhq.com/regent/8c76e568-34ce-49d0-ade8-fcc6bdf656cf/application?embed=true) | State Estimation Intern | North Kingstown, RI | N/A | 2026-11-11 | 33 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/1560905132724186) | Research Intern - Neural Network Training and Hardware-Software Co-Design | Redmond, WA | N/A | 2026-11-10 | 34 | simplify-2026 |
 | [Apple](https://jobs.apple.com/en-us/details/200694037) | Machine Learning Engineer Intern - Personal Agentic Search | Cambridge, UK | N/A | 2026-11-10 | 34 | simplify-2026 |
-| [WEP Clinical](https://jobs.lever.co/wepclinical/5d90ac52-4e43-48aa-8f01-18e7c9d1155b/apply) | IT Intern: AI & Transformation | Morrisville, NC | N/A | 2026-11-10 | 34 | simplify-2026 |
 | [Arista Networks](https://jobs.smartrecruiters.com/AristaNetworks/744000160961018) | Data Analytics Intern | Austin, TX | N/A | 2026-11-10 | 34 | simplify-2026 |
 | [Addepar](https://job-boards.greenhouse.io/addepar1/jobs/8935678002) | Data Projects Intern | Edinburgh, UK | Summer 2027 | 2026-11-10 | 34 | simplify-2026 |
 | [Addepar](https://job-boards.greenhouse.io/addepar1/jobs/8910310002) | Portfolio Data Analyst Intern | Edinburgh, UK | Summer 2027 | 2026-11-10 | 34 | simplify-2026 |
@@ -670,7 +697,7 @@
 | [Epic Games](https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004) | AI Programmer Intern | Cary, NC | N/A | 2026-11-09 | 35 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Integration Innovation (i3)](https://i3-corps.jibeapply.com/jobs/5490?icims=1&lang=en-us) | Data Management Intern | Huntsville, AL | Summer 2027 | 2026-11-09 | 35 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Johns Hopkins Applied Physics Laboratory](https://careers.jhuapl.edu/jobs/60673?icims=1&lang=en-us) | Artificial Intelligence Intern - Information Fusion | Laurel, MD | Summer 2027 | 2026-11-09 | 35 | simplify-2026 |
-| [Enova](https://job-boards.greenhouse.io/enova/jobs/8366036) | Analytics Intern | Chicago, IL | Summer 2027 | 2026-11-09 | 35 | simplify-2026 |
+| [Enova](https://job-boards.greenhouse.io/enova/jobs/8366036) | Analytics Intern | Chicago, IL | Summer 2027 | 2026-11-09 | 35 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Paccar](https://jobs.paccar.com/job/Chillicothe-Data-Analyst-Intern-OH-45601-8829/1455610233/?ats=successfactors) | Data Analyst Intern | Chillicothe, OH | N/A | 2026-11-09 | 35 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Haskell](https://haskell.jibeapply.com/jobs/7415?icims=1&lang=en-us) | AI Engineering Design Intern for Facility Design | Jacksonville, FL | Summer 2027 | 2026-11-09 | 35 | simplify-2026 |
 | [Reasonable AI](https://apply.workable.com/reasonable/j/383AD7E2BA/apply) | Student Researcher Program Intern - Formal Reasoning - LLM Post-Training | London, UK, Budapest, Hungary | N/A | 2026-11-09 | 35 | simplify-2026 |
@@ -750,7 +777,6 @@
 | [KLA Corporation](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Algorithm-Engineering-Intern_2641512) | Algorithm Engineering Intern | Ann Arbor, MI | N/A | 2026-11-04 | 40 | simplify-2026 |
 | [National Laboratory of the Rockies](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern----Artificial-Learning-and-Intelligence-for-Transportation-Safety-and-Operations_R14590) | Graduate Intern - Artificial Learning and Intelligence for Transportation Safety and Operations | Golden, CO | N/A | 2026-11-04 | 40 | simplify-2026 |
 | [Bose](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/DSP-ML-Research-Engineer-Intern---Summer-2027_R29371) | DSP/ML Research Engineer Intern | Framingham, MA | Summer 2027 | 2026-11-04 | 40 | simplify-2026 |
-| [Bose](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/DSP-ML-Research-Engineer-Co-op---Spring-2027_R29370) | DSP/ML Research Engineer Co-op | Framingham, MA | Spring 2027 | 2026-11-04 | 40 | simplify-2026 |
 | [Amgen](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Grad-Intern---R-D-TSRS-Data-Sciences-Operations---Analytic--Summer-2027-_R-260585) | Graduate Intern | Remote in USA | Summer 2027 | 2026-11-04 | 40 | simplify-2026 |
 | [Vizient](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Pharmacy-Aggregation_35995R-1) | Pharmacy Aggregation Intern | Washington, DC, Centennial, CO, Remote in USA, Edina, MN, Chicago, IL, Alpharetta, GA, Cape Girardeau, MO, Irving, TX | Summer 2027 | 2026-11-04 | 40 | simplify-2026 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Applications-Engineering-Intern_2642296-1) | Applications Engineer Intern | Ann Arbor, MI | N/A | 2026-11-04 | 40 | simplify-2026 |
@@ -833,7 +859,6 @@
 | [Qualcomm](https://qualcomm.eightfold.ai/careers/job/446721858024) | Deep Learning Research Intern - Embodied AI - Interim Engineering Intern - Systems | Markham, ON, Canada | Summer 2027 | 2026-10-29 | 46 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/2082008865811696) | Research Scientist Intern - Muse RL and Agents Team - PhD | London, UK, Zürich, Switzerland | N/A | 2026-10-29 | 46 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/1847186939636437) | Research Scientist Intern - AI Core Machine Learning | London, UK | N/A | 2026-10-29 | 46 | simplify-2026 |
-| [AXA](https://careers.axa.com/jobs/25498?icims=1) | Underwriting Data & Analytics Intern | NYC | Summer 2027 | 2026-10-29 | 46 | simplify-2026 |
 | [Huawei](https://huaweicanada.recruitee.com/o/intern-researcher-ai-agents-1) | Intern Researcher - AI Agents | Montreal, QC, Canada | N/A | 2026-10-29 | 46 | simplify-2026 |
 | [Federal Home Loan Bank of Dallas](https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/XMLNAME-2027-Spring-Digital-Transformation-Intern_REQ-456) | Digital Transformation Intern | Irving, TX | Spring 2027 | 2026-10-29 | 46 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Great American Insurance Company](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/IT-Data-Intern---Summer-2027_R9820) | IT Data Intern | Cincinnati, OH | Summer 2027 | 2026-10-29 | 46 | simplify-2026 |
@@ -950,7 +975,6 @@
 | [Trace Labs](https://jobs.ashbyhq.com/tracelabs/dec74a24-a2d5-46d2-b5b9-e7a4e3f29525/application?embed=true) | Robotics Engineer Intern - Hardware & Software | NYC | N/A | 2026-10-23 | 52 | simplify-2026 |
 | [Trace Labs](https://jobs.ashbyhq.com/tracelabs/68034b74-c6d1-4f10-afb4-b3912efe7e96/application?embed=true) | Research Intern | NYC | N/A | 2026-10-23 | 52 | simplify-2026 |
 | [Toyota Research Institute](https://jobs.lever.co/tri/71e99c38-aa29-4414-956d-cc526644b9b7/apply) | Human Aware Interactions and Learning Intern | Cambridge, MA | N/A | 2026-10-22 | 53 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Qualcomm](https://qualcomm.eightfold.ai/careers/job/446721686396) | AI and DSP Applications Engineer Intern | Markham, ON, Canada | Summer 2027 | 2026-10-22 | 53 | simplify-2026 |
 | [Lawrence Livermore National Laboratory (LLNL)](https://jobs.smartrecruiters.com/LLNL/3743990016356547) | Atomistic and Data-Driven Modeling of Materials for Energy Applications Intern | Livermore, CA | N/A | 2026-10-22 | 53 | simplify-2026 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8306867) | Research Intern - Multimodal Foundation Models | Mountain View, CA | Summer 2027 | 2026-10-22 | 53 | simplify-2026 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8306841) | 2027 Summer Intern - AI Foundations - Recipes | Mountain View, CA | Summer 2027 | 2026-10-22 | 53 | simplify-2026 |
@@ -1030,7 +1054,6 @@
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557042156) | Research Intern - MSR AI Interaction and Learning | Redmond, WA, NYC | N/A | 2026-10-16 | 59 | simplify-2026 |
 | [Linea Energy](https://ats.rippling.com/linea-energy/jobs/1247c5f0-eedf-4f15-9f81-065445d89d01) | GIS Intern | Austin, TX | Fall 2026 | 2026-10-16 | 59 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/1141752241867684) | Research Scientist Intern - Multimodal Behavioral Modeling - Hearing Science | Redmond, WA | N/A | 2026-10-16 | 59 | simplify-2026 |
-| [John Deere](https://johndeere.eightfold.ai/careers/job/137483907415) | Process Automation Student Intern - Process Automation - Data and Analytics | Greeneville, TN | N/A | 2026-10-16 | 59 | simplify-2026 |
 | [Scale AI](https://job-boards.greenhouse.io/scaleai/jobs/4744402005) | Safety Research Scholar Intern | Remote in USA | N/A | 2026-10-16 | 59 | simplify-2026 |
 | [Cummins](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2436714) | IT Systems Intern - Engine Plant IT Systems | Darlington, UK | Summer 2027 | 2026-10-16 | 59 | simplify-2026 |
 | [ISO New England](https://job-boards.greenhouse.io/studentinternships/jobs/4453371009) | Dynamic Dashboard Development and Energy Market Analyst Intern - Dynamic Dashboard Development & Energy Market Analyst | Holyoke, MA | Summer 2026 | 2026-10-16 | 59 | simplify-2026 |
@@ -1106,17 +1129,14 @@
 | [TRC Companies](https://careers.trccompanies.com/jobs/27074?icims=1) | Safety Intern | Exton, PA | Summer 2027 | 2026-10-13 | 62 | simplify-2026 |
 | [Huawei](https://huaweicanada.recruitee.com/o/intern-researcher-applied-3d-aigc) | Researcher Applied 3D AIGC Intern | Markham, ON, Canada | N/A | 2026-10-13 | 62 | simplify-2026 |
 | [Huawei](https://huaweicanada.recruitee.com/o/intern-researcher-audio-speech-acoustic-ai) | Audio Researcher Intern - Speech & Acoustic AI | Markham, ON, Canada | N/A | 2026-10-13 | 62 | simplify-2026 |
-| [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278852) | Data Analytics Intern | Delaware, OH | Summer 2027 | 2026-10-13 | 62 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557039243) | Research Intern - Agentic Graph Learning | Redmond, WA | N/A | 2026-10-13 | 62 | simplify-2026 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Computer-Vision-Machine-Learning-Intern_2641921) | Computer Vision/Machine Learning Intern | Milpitas, CA | N/A | 2026-10-13 | 62 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [DriveTime](https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Analyst-Intern--Summer-2027-_R16502) | Data Analytics Intern | Dallas, TX, Tempe, AZ | Summer 2027 | 2026-10-13 | 62 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Pennsylvania State University](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Teaching-Assistant---BA-840_REQ_0000083427-1) | Teaching Assistant Intern | Pennsylvania | Fall 2026 | 2026-10-13 | 62 | simplify-2026 |
 | [Bose](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Co-op_R29274) | Audio Machine Learning Co-op | Framingham, MA | Winter 2027 | 2026-10-13 | 62 | simplify-2026 |
-| [The Toro Company](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Perry-OK/IT-Business-Analyst-Intern---Ditch-Witch_JR17608) | IT Business Analyst Intern | Perry, OK | Summer 2027 | 2026-10-13 | 62 | simplify-2026 |
 | [Scout Clean Energy](https://apply.workable.com/scout-clean-energy/j/56C8F2E503/apply) | Geospatial Intern | Boulder, CO | Summer 2027 | 2026-10-12 | 63 | simplify-2026 |
 | [Koch Industries](https://koch.avature.net/en_US/careers/JobDetail/195465) | Digital Technology & Data Intern | Auburn Hills, MI | Summer 2027 | 2026-10-12 | 63 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Meta](https://www.metacareers.com/jobs/2586686598441521) | Research Scientist Intern - Robotics | Redmond, WA | N/A | 2026-10-12 | 63 | simplify-2026 |
-| [Google](https://www.google.com/about/careers/applications/jobs/results/81809776362562246) | People Analytics Intern | SF, Chicago, IL, NYC, Mountain View, CA, Atlanta, GA | Summer 2027 | 2026-10-12 | 63 | simplify-2026 |
 | [Bosch Home Comfort](https://jobs.smartrecruiters.com/BoschGroup/744000154911489) | Robotics Research Intern | Sunnyvale, CA | N/A | 2026-10-12 | 63 | simplify-2026 |
 | [Bridge Neurotech](https://jobs.ashbyhq.com/bridgeneurotech/50041fa1-417b-4269-8675-8c8746ed93bf/application?embed=true) | Machine Learning Software Engineer Intern | Redwood City, CA | N/A | 2026-10-12 | 63 | simplify-2026 |
 | [Hex Technologies](https://jobs.ashbyhq.com/hex/f2562cd7-abf2-434b-85ff-0a5016fbf0d6/application?embed=true) | AI Engineer Intern | SF | Summer 2026 | 2026-10-12 | 63 | simplify-2026 |
@@ -1278,7 +1298,6 @@
 | [DoorDash](https://job-boards.greenhouse.io/doordashusa/jobs/8233953) | Machine Learning Intern - PhD | Seattle, WA, SF, NYC, Sunnyvale, CA | Summer 2027 | 2026-09-25 | 80 | simplify-2026 |
 | [Atlassian](https://campus-americas.icims.com/jobs/26271/data-scientist-intern%2c-2027-summer-u.s./job) | Data Scientist Intern | Seattle, WA | Summer 2027 | 2026-09-25 | 80 | simplify-2026 |
 | [TRC Companies](https://careers.trccompanies.com/jobs/26961?icims=1) | GIS Intern | Seattle, WA, Houston, TX, Lakewood, CO, Raleigh, NC, Chicago, IL, Phoenix, AZ | Summer 2027 | 2026-09-25 | 80 | simplify-2026 |
-| [Maricopa Association of Governments](https://azmag.wd108.myworkdayjobs.com/magcareers/job/Phoenix-AZ/Socioeconomic-Data-Intern_JR24) | Socioeconomic Data Intern | Phoenix, AZ | Winter 2026 | 2026-09-25 | 80 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Pacific Life](https://pacificlife.wd1.myworkdayjobs.com/en-US/PacificLifeCareers/job/Newport-Beach-CA-700/Summer-2027-Data-Engineering-Internship_R17828) | Data Engineering Intern | Newport Beach, CA | Summer 2027 | 2026-09-25 | 80 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Mill](https://job-boards.greenhouse.io/mill/jobs/4737741005) | Computer Vision Intern - Multiple Teams | San Bruno, CA | N/A | 2026-09-24 | 81 | simplify-2026 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8227640) | Intern - Multiple Teams | Mountain View, CA | Summer 2027 | 2026-09-24 | 81 | simplify-2026 |
@@ -1292,11 +1311,11 @@
 | [Colgate-Palmolive](https://jobs.colgate.com/job/Overland-Park-CX-Measurement-Analyst-Intern-KS-66062/1432946400/?ats=successfactors) | CX Measurement Analyst Intern | Overland Park, KS | Summer 2027 | 2026-09-23 | 82 | simplify-2026 |
 | [West Bend Insurance](https://careers-thesilverlining.icims.com/jobs/3786/job?mobile=true&needsRedirect=false) | Data Solution Engineer Intern | Madison, WI, West Bend, WI | Summer 2027 | 2026-09-23 | 82 | simplify-2026 |
 | [Ernst & Young](https://eyglobal.yello.co/jobs/b62Iqxo_xKj_eGnRD4WuOw?job_board_id=c1riT--B2O-KySgYWsZO1Q) | Assurance Intern - Data and Intelligence Delivery | Salt Lake City, UT, Indianapolis, IN, Houston, TX, Des Moines, IA, Detroit, MI, Tampa, FL, Dallas, TX, Greenville, SC, St. Louis, MO, Alpharetta, GA, Phoenix, AZ, Atlanta, GA, Grandview Heights, OH | Winter 2027 | 2026-09-23 | 82 | simplify-2026 |
-| [Zipline](https://www.zipline.com/open-roles/8002829003?gh_jid=8002829003) | Autonomy Intern | South SF | Summer 2027 | 2026-09-23 | 82 | simplify-2026 |
 | [Pramaana Labs](https://jobs.ashbyhq.com/pramaana-labs/83f179da-9bc8-4146-b217-817b79e78fa0/application?embed=true) | Research Intern | Palo Alto, CA, Bengaluru, Karnataka, India | N/A | 2026-09-23 | 82 | simplify-2026 |
 | [HP Inc.](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Reading-Berkshire-United-Kingdom/Placement-Year---Business-Analyst-Intern_UNI4893-1) | Business Analyst Intern | Reading, UK | Summer 2027 | 2026-09-23 | 82 | simplify-2026 |
 | [Zekelman Industries](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Troy-MI/Intern--Business-Intelligence_JR002769) | Business Intelligence Intern - Program Development | Austin, TX, Troy, MI | Summer 2027 | 2026-09-23 | 82 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Electronic-Design-Automation---2027_JR2026471) | Research Intern - Electronic Design Automation | Santa Clara, CA | Summer 2027 | 2026-09-23 | 82 | simplify-2026 |
+| [Booz Allen](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027---Quantum-Research-Intern_R0250129) | Quantum Research Intern - Summer 2027 | Washington, DC | Summer 2027 | 2026-09-23 | 82 | simplify-2026 |
 | [Clearwater Analytics](https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Data-Management---Reporting-Intern_R12095) | Data Management & Reporting Intern | NYC | Winter 2026 | 2026-09-23 | 82 | simplify-2026 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8223735) | Machine Learning Engineer Intern - MS/PhD | SF | Summer 2027 | 2026-09-22 | 83 | simplify-2026 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8221956) | Data Science Intern - PhD | SF, Mountain View, CA | Summer 2027 | 2026-09-22 | 83 | simplify-2026 |
@@ -1327,7 +1346,6 @@
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8203191) | Learning-Based Behavior Intern | Mountain View, CA | Summer 2027 | 2026-09-18 | 87 | simplify-2026 |
 | [The Brattle Group](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005) | Energy Analyst Intern - Economics | Boston, MA | Summer 2027 | 2026-09-18 | 87 | simplify-2026 |
 | [The Brattle Group](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4736066005) | Energy Analyst Intern - Economics - Multiple Teams | Toronto, ON, Canada | Summer 2027 | 2026-09-18 | 87 | simplify-2026 |
-| [Together AI](https://job-boards.greenhouse.io/togetherai/jobs/5238468007) | Research Intern - Frontier Agents | SF | Summer 2027 | 2026-09-18 | 87 | simplify-2026 |
 | [Rivian](https://careers.rivian.com/jobs/33800?icims=1) | Supply Chain Data, AI and Business Intelligence Co-op Intern | Normal, IL | Winter 2027 | 2026-09-18 | 87 | simplify-2026 |
 | [WTW](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605997) | Data Scientist Intern - P&C Insurance | London, UK, Reigate, UK | Summer 2027 | 2026-09-18 | 87 | simplify-2026 |
 | [Upstart](https://careers.upstart.com/jobs?gh_jid=8213476) | Applied Scientist Intern | Remote in USA | Winter 2026 | 2026-09-18 | 87 | simplify-2026 |
@@ -1345,7 +1363,6 @@
 | [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/PhD-Research-Intern_1213426) | PhD Research Intern | Milpitas, CA | N/A | 2026-09-17 | 88 | simplify-2026 |
 | [Watts Water](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/North-Andover-MA/Product-Data-Analyst--Marketing-Intern_10017538) | Product Marketing Data Analyst Intern | North Andover, MA | Summer 2027 | 2026-09-17 | 88 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Generalist-Embodied-Agents-Research---2027_JR2025103) | PhD Research Intern - Generalist Embodied Agents Research | Remote in USA, Santa Clara, CA | Summer 2027 | 2026-09-17 | 88 | simplify-2026 |
-| [Avis Budget Group](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---Data-Analytics-Intern-Summer-2027_R0190389) | Data Analytics Intern | Parsippany-Troy Hills, NJ | Summer 2027 | 2026-09-17 | 88 | simplify-2026 |
 | [Cyvl](https://jobs.ashbyhq.com/cyvl/f44bb1cf-7100-46f7-b3c2-6d2a566d4b0d/application?embed=true) | Data Operations Intern - Summer 2027 | Boston, MA, Somerville, MA | Summer 2027 | 2026-09-16 | 89 | simplify-2026 |
 | [Mercor](https://jobs.ashbyhq.com/mercor/11516609-e54b-4087-87c2-e84a8bafbb5a/application?embed=true) | Data Science Intern | SF | Winter 2026 | 2026-09-16 | 89 | simplify-2026 |
 | [GM financial](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260775) | Economic Analysis Intern | Fort Worth, TX | Winter 2026 | 2026-09-16 | 89 | simplify-2026 |
@@ -1426,7 +1443,6 @@
 | [HNTB](https://hntb.wd5.myworkdayjobs.com/hntb_university_careers/job/Nashville-TN-City-Center/GIS-Intern---Summer-2027_R-31562-2) | GIS Intern - Summer 2027 | Nashville, TN | Summer 2027 | 2026-09-11 | 94 | simplify-2026 |
 | [The Toro Company](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Spatial-Data-R-D-Intern---The-Toro-Company_JR17187) | Spatial Data R&D Intern | Bloomington, MN | Summer 2027 | 2026-09-11 | 94 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Zipline](https://www.zipline.com/open-roles/7990632003?gh_jid=7990632003) | Data Analytics Intern | South SF | Summer 2027 | 2026-09-10 | 95 | simplify-2026 |
-| [Bedrock Robotics](https://jobs.ashbyhq.com/bedrock-robotics/0331551e-c18e-428a-8e91-e6cb25c9c2e8/application?embed=true) | Onboard Infrastructure Engineer Intern - ML Inference | SF | Summer 2027 | 2026-09-10 | 95 | simplify-2026 |
 | [Bedrock Robotics](https://jobs.ashbyhq.com/bedrock-robotics/c51d682e-58ee-44de-886f-4cfacb56d2e1/application?embed=true) | Behavior Machine Learning Engineer Intern - World Models | SF | Summer 2027 | 2026-09-10 | 95 | simplify-2026 |
 | [Inferact](https://jobs.ashbyhq.com/inferact/2b6032f9-12a5-4083-b5e6-4bec5376cbaa/application?embed=true) | Inference Engineer Co-op | SF | Winter 2026 | 2026-09-10 | 95 | simplify-2026 |
 | [SCOR](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5393) | Data Science Intern | Charlotte, NC | Winter 2026 | 2026-09-10 | 95 | simplify-2026 |
@@ -1435,10 +1451,8 @@
 | [Garmin](https://careers.garmin.com/jobs/20119?icims=1) | Cartography Technician Intern | Olathe, KS | Winter 2026 | 2026-09-10 | 95 | simplify-2026 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---AI-ML---Design-Automation_2604412) | Ph.D. Intern - AI/ML & Design Automation | Morrisville, NC, Austin, TX, Irvine, CA, Santa Clara, CA, Westlake Village, CA, Boise, ID, Burlington, VT, Chandler, AZ, Westborough, MA | Winter 2026 | 2026-09-10 | 95 | simplify-2026 |
 | [Walmart](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Data-Science-III_R-2630030) | Data Science Intern 3 | Bentonville, AR | Summer 2027 | 2026-09-10 | 95 | simplify-2026 |
-| [Danaher](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Logan-Utah-United-States/Data-Analytics-Intern-Summer-2027_R1317525) | Data Analytics Intern | Logan, UT | Summer 2027 | 2026-09-10 | 95 | simplify-2026 |
 | [Walmart](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern--Intern--Sr-Data-Science_R-2630032) | Senior Data Scientist Intern | Bentonville, AR | Summer 2027 | 2026-09-10 | 95 | simplify-2026 |
 | [Barnes & Thornburg](https://jobs.ashbyhq.com/barnes/1881dbc0-846e-4805-968f-4e27d663f7b0/application?embed=true) | Information Technology Data Intern | Indianapolis, IN | Summer 2027 | 2026-09-09 | 96 | simplify-2026 |
-| [Tesla](https://www.tesla.com/careers/search/job/282916) | Machine Learning Engineer Intern - Factory Software | Fremont, CA | Spring 2027 | 2026-09-09 | 96 | simplify-2026 |
 | [Navy Federal](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32079) | Data Scientist Intern | Vienna, VA | Summer 2027 | 2026-09-09 | 96 | simplify-2026 |
 | [Navy Federal](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32262) | Business Intelligence Analyst Intern | Pensacola, FL, Vienna, VA | Summer 2017 | 2026-09-09 | 96 | simplify-2026 |
 | [Navy Federal](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32292) | Associate Data Engineer Intern | Vienna, VA | Summer 2027 | 2026-09-09 | 96 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -1452,8 +1466,6 @@
 | [Coinbase](https://boards.greenhouse.io/embed/job_app?token=8175441) | Machine Learning Engineer Intern | SF | Summer 2027 | 2026-09-09 | 96 | simplify-2026 |
 | [Coinbase](https://boards.greenhouse.io/embed/job_app?token=8175471) | Analytics Engineer Intern | SF | Summer 2027 | 2026-09-09 | 96 | simplify-2026 |
 | [The Aerospace Corporation](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Machine-Learning-Engineering-Graduate-Intern_R016432) | Machine Learning Engineering Intern | Colorado Springs, CO, El Segundo, CA | Summer 2027 | 2026-09-09 | 96 | simplify-2026 |
-| [Kensho](https://spgi.wd5.myworkdayjobs.com/Kensho_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714) | Machine Learning Engineer Intern | Cambridge, MA, NYC | Summer 2027 | 2026-09-09 | 96 | simplify-2026 |
-| [S&P Global](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Cambridge-MA/Machine-Learning-Engineer---Summer-Intern-2027_331714-1) | Machine Learning Engineer Intern | Cambridge, MA, NYC | Summer 2027 | 2026-09-09 | 96 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Allen Control Systems](https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037/application?embed=true) | Computer Vision Intern - Machine Learning | Austin, TX | Summer 2027 | 2026-09-08 | 97 | simplify-2026 |
 | [Flagship Pioneering](https://job-boards.greenhouse.io/fspco-op012325/jobs/8783960002) | Data Science Co-op - Embedded Science Team | Cambridge, MA | Winter 2026 | 2026-09-08 | 97 | simplify-2026 |
 | [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280588) | Data and Analytics Intern - Summer 2027 | Westerville, OH | Summer 2027 | 2026-09-08 | 97 | simplify-2026 |
@@ -1522,11 +1534,13 @@
 | [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Data-Science-Intern_1213632) | Data Science Intern | Andover, MA, Bloomington, MN, San Jose, CA, Spring, TX, Durham, NC, Westford, MA, Chippewa Falls, WI, Fort Collins, CO, Sunnyvale, CA, Roseville, CA | N/A | 2026-08-30 | 106 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20270351) | Service Technology Research Intern - Summer 2027 | Westerville, OH | Summer 2027 | 2026-08-28 | 108 | simplify-2026 |
 | [Skyworks](https://careers.skyworksinc.com/job/Irvine-Data-Engineering-SummerFall-Co-Op-(June-Dec-'27)-CA-92617/1424302600/?ats=successfactors) | Data Engineering Co-op | United States | Summer 2027, Fall 2027 | 2026-08-28 | 108 | simplify-2026 |
+| [Booz Allen](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Atlanta-GA/University--2027-Summer-Games-Data-Scientist-Intern_R0248140) | Data Scientist Intern - University | Atlanta, GA | Summer 2027 | 2026-08-28 | 108 | simplify-2026 |
 | [Clyde Companies](https://careers.clydeinc.com/jobs/23980?icims=1) | Accounting Intern | Orem, UT | Fall 2026 | 2026-08-27 | 109 | simplify-2026 |
 | [Clyde Companies](https://careers.clydeinc.com/jobs/35829?icims=1) | Platform Services Intern | Orem, UT | Fall 2026 | 2026-08-27 | 109 | simplify-2026 |
 | [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20280113) | Innovation Lab Engineering Intern 2 | Delaware, OH | Fall 2026 | 2026-08-27 | 109 | simplify-2026 |
 | [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278794) | Business Analytics Intern - Summer 2027 | Westerville, OH | Summer 2027 | 2026-08-27 | 109 | simplify-2026 |
 | [Huawei](https://huaweicanada.recruitee.com/o/co-op-researcher-agentic-ai) | Researcher Co-op - Agentic AI | Markham, ON, Canada | N/A | 2026-08-27 | 109 | simplify-2026 |
+| [Booz Allen](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern_R0248029) | Software Developer Intern - University | McLean, VA | Summer 2027 | 2026-08-27 | 109 | simplify-2026 |
 | [Netflix](https://explore.jobs.netflix.net/careers/job/790317916733) | Machine Learning Scientist Intern - AI | Los Gatos, CA | Winter 2027 | 2026-08-26 | 110 | simplify-2026 |
 | [Auto-Owners Insurance](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Data-Engineering-Internship---Summer-2026_R_12318) | Data Engineering Intern - Summer 2027 | Lansing, MI | Summer 2027 | 2026-08-26 | 110 | simplify-2026 |
 | [GrayMatter Robotics](https://jobs.ashbyhq.com/graymatter-robotics/dea0f08d-ebf5-4e55-b9cb-e6302014f429/application?embed=true) | AI Research Intern - Foundation Models | LA, Carson, CA | Fall 2026 | 2026-08-26 | 110 | simplify-2026 |
@@ -1715,7 +1729,6 @@
 | [Pika](https://jobs.ashbyhq.com/pika/e135acb1-2a0b-47b4-81b2-3cb0f787657a/application) | Research Intern - BS/MS/PhD | Palo Alto, CA | Fall 2026 | 2026-07-10 | 157 | simplify-2026 |
 | [Cotiviti](https://careers-cotiviti.icims.com/jobs/19531/job?mobile=true&needsRedirect=false) | AI Engineer Intern | Remote in USA | Summer 2026 | 2026-07-09 | 158 | simplify-2026 |
 | [Jump Trading](https://boards.greenhouse.io/embed/job_app?token=8002998) | Campus Data Engineer Intern | Chicago, IL | Summer 2026 | 2026-07-08 | 159 | simplify-2026 |
-| [Orennia](https://boards.greenhouse.io/orennia/jobs/5277706008) | Analytics Intern | Calgary, AB, Canada | Fall 2026 | 2026-07-07 | 160 | simplify-2026 |
 | [Parkdepot](https://jobs.lever.co/salesdemo-jr/a5070161-0ed6-4872-b34a-28f90f7fc8c3/apply) | Marketing Analyst Intern | SF | Fall 2026 | 2026-07-07 | 160 | simplify-2026 |
 | [Figure](https://job-boards.greenhouse.io/figureai/jobs/4694889006) | Special Projects Intern | San Jose, CA | Fall 2026 | 2026-07-07 | 160 | simplify-2026 |
 | [Jane Street](https://job-boards.greenhouse.io/janestreet/jobs/8384490002) | Machine Learning Researcher | NYC | N/A | 2026-07-06 | 161 | simplify-2026 |
