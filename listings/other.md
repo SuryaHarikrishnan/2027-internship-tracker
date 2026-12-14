@@ -1,10 +1,13 @@
-# Other (2004)
+# Other (2006)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
 | [Medical Associates](https://go.vansh.nyc/1Zu) | IT AI Development Intern | Dubuque, IA |  | 2026-12-14 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Rockwell Automation](https://go.vansh.nyc/1Zx) | Robotics Research Co-op, Physical AI | Waterloo, Canada |  | 2026-12-14 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Invenergy](https://go.vansh.nyc/1Zy) | Data Engineer Intern, Operations Engineering | Chicago, IL |  | 2026-12-14 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Bloomberg Industry Group](https://go.vansh.nyc/1Zw) | Engineering Intern, News Automation | Arlington, VA |  | 2026-12-14 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Siemens Digital Industries Software](https://go.vansh.nyc/1Zh) | Strategic Student Program Software Development Intern, Eda Hav | Burlington, MA |  | 2026-12-13 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Siemens Digital Industries Software](https://go.vansh.nyc/1Zi) | Strategic Student Program Software Development Intern, Lcs | Troy, MI |  | 2026-12-13 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Siemens Digital Industries Software](https://go.vansh.nyc/1Zj) | Strategic Student Program Software Development Intern, Lcs | Livonia, MI |  | 2026-12-13 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -382,7 +385,6 @@
 | [Trimble](https://go.vansh.nyc/1Mb) | Software Engineering Intern | Lake Oswego, OR |  | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Schneider Electric](https://go.vansh.nyc/1OI) | Digital Security Intern | Boston, MA |  | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Zebra Technologies](https://go.vansh.nyc/1Ni) | Product Management Intern, Gen AI | Holtsville, NY |  | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027 |
-| [Idaho National Laboratory](https://go.vansh.nyc/1Nf) | Digital Twin Development Intern | Idaho Falls, ID |  | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Bank of Montreal](https://go.vansh.nyc/1N1) | Global Markets Technical Analyst Intern | New York, NY |  | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Bank of Montreal](https://go.vansh.nyc/1N4) | Data Science Analyst Co-op, Audit AI & Analytics | Toronto, Canada |  | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Member Solutions](https://go.vansh.nyc/1MV) | Software Engineer Intern | Remote, United States |  | 2026-11-30 | 14 | vanshb03-2026, vanshb03-2027 |

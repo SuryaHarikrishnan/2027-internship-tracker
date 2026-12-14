@@ -1,5 +1,405 @@
 [
   {
+    "date_updated": 1797239236,
+    "url": "https://go.vansh.nyc/1Zx",
+    "locations": [
+      "Waterloo, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Rockwell Automation",
+    "title": "Robotics Research Co-op, Physical AI",
+    "source": "vanshb03",
+    "id": "fc35a1ac-f4c0-4cde-b2ef-8eea5fe63e51",
+    "date_posted": 1797206400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797239236,
+    "url": "https://go.vansh.nyc/1Zy",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Invenergy",
+    "title": "Data Engineer Intern, Operations Engineering",
+    "source": "vanshb03",
+    "id": "6ac42e08-5e4c-4494-84f6-37110ae90a3e",
+    "date_posted": 1797206400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797239172,
+    "url": "https://go.vansh.nyc/1Zw",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Bloomberg Industry Group",
+    "title": "Engineering Intern, News Automation",
+    "source": "vanshb03",
+    "id": "09c70d93-a733-4486-8146-42584717f5a1",
+    "date_posted": 1797206400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797235907,
+    "url": "https://go.vansh.nyc/1Nf",
+    "locations": [
+      "Idaho Falls, ID"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Idaho National Laboratory",
+    "title": "Digital Twin Development Intern",
+    "source": "vanshb03",
+    "id": "bc9aa39d-365e-498d-89a7-ed2cc205b774",
+    "date_posted": 1795996800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Royal Bank of Canada",
+    "id": "06c97586-77a3-40fd-b95f-215037179d61",
+    "title": "Technology & Operations Developer Co-op - Software Developer",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797234701,
+    "date_posted": 1797206400,
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627-1",
+    "locations": [
+      "Montreal, QC, Canada",
+      "Toronto, ON, Canada",
+      "Calgary, AB, Canada",
+      "Vancouver, BC, Canada",
+      "Halifax Regional Municipality, NS, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Royal Bank of Canada",
+    "id": "acf80d35-006f-44b1-b1c7-f57dcdf1c154",
+    "title": "Capital Markets Co-op - QTS - Software Developer",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797234690,
+    "date_posted": 1797206400,
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Royal Bank of Canada",
+    "id": "3dc2d754-9edb-425c-b6c3-08a38713e5ad",
+    "title": "Technology Intern - Developer",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797234687,
+    "date_posted": 1797206400,
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Royal Bank of Canada",
+    "id": "f5bdf702-20cc-40d9-b711-978e3dc12884",
+    "title": "Developer Co-op - Software Developer",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797234684,
+    "date_posted": 1797206400,
+    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Invenergy",
+    "id": "6ebfbc0e-b927-485a-a78e-033f9f5e92bf",
+    "title": "Applied AI Intern - Enterprise Analytics & AI",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797234503,
+    "date_posted": 1797206400,
+    "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "company_url": "https://simplify.jobs/c/Invenergy",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Invenergy",
+    "id": "8912f875-586b-4416-9d66-bf20d4607d35",
+    "title": "Data Engineer Intern - Operations Engineering",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797234501,
+    "date_posted": 1797206400,
+    "url": "https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "company_url": "https://simplify.jobs/c/Invenergy",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Rockwell Automation",
+    "id": "f561e207-adf4-4bdd-9e17-d79ae42e8b7d",
+    "title": "Robotics Research Co-op - Physical AI",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797234494,
+    "date_posted": 1797206400,
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110",
+    "locations": [
+      "Waterloo, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Rockwell-Automation",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "HoYoverse",
+    "id": "3fb26f07-010e-4bee-a7c3-f7ffe02b8fe3",
+    "title": "Pretraining Infrastructure Researcher Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797234368,
+    "date_posted": 1797206400,
+    "url": "https://jobs.ashbyhq.com/hoyoverse/1d684f49-4b83-4b89-8c4e-64ae3e972694/application?embed=true",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Ho-Yoverse",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Royal Bank of Canada",
+    "id": "560d8971-f825-4045-b741-db3b0df5f1c8",
+    "title": "Wealth Management Intern - Technology/Developer",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797233612,
+    "date_posted": 1797206400,
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2",
+    "locations": [
+      "Toronto, ON, Canada",
+      "Vancouver, BC, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Royal Bank of Canada",
+    "id": "0661bc07-65c0-4e1a-9e19-e01b702d9d10",
+    "title": "Technical Operations Co-op - PCO National Office",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797233608,
+    "date_posted": 1797206400,
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--PCO-National-Office---Technical-Operations_R-0000190455-2",
+    "locations": [
+      "Montreal, QC, Canada",
+      "Toronto, ON, Canada",
+      "Mississauga, ON, Canada",
+      "Vancouver, BC, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Royal Bank of Canada",
+    "id": "43ddcf19-678d-4b24-8f92-45e309c409d3",
+    "title": "Quantitative Technology Services Co-op - Capital Markets",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797233606,
+    "date_posted": 1797206400,
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Tiffany & Co.",
+    "id": "2074752d-1b8d-48fd-ad70-5c0f295423ea",
+    "title": "Global Retail Client Experience Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797232336,
+    "date_posted": 1797232162,
+    "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/Tiffany-And-Co",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1797228589,
     "url": "https://go.vansh.nyc/6t",
     "locations": [
@@ -4193,7 +4593,7 @@
     "company_name": "Allianz",
     "id": "eea8be04-2efd-449f-a4cf-c568e500fdf4",
     "title": "Performance Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -5566,7 +5966,7 @@
     "company_name": "Royal Bank of Canada",
     "id": "d405686e-d380-47fb-b1a5-fead96c1b952",
     "title": "Software Developer Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -9473,7 +9873,7 @@
     "company_name": "Royal Bank of Canada",
     "id": "9db9f8ee-1408-4b36-84e2-404d47fff863",
     "title": "Data Analyst Intern - Personal Banking",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -11667,7 +12067,7 @@
     "company_name": "Persona AI",
     "id": "c4a06386-3bb3-43fb-9952-3b64ef117cc6",
     "title": "Perception Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027",
       "Summer 2027",
@@ -11724,7 +12124,7 @@
     "company_name": "Persona AI",
     "id": "d7921e2b-0c8a-4d12-8423-ca53451054b6",
     "title": "Reinforcement Learning Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027",
       "Summer 2027",
@@ -12764,7 +13164,7 @@
     "company_name": "NVIDIA",
     "id": "baff9cfe-e20f-4d09-a6fd-3ae6f3e514e3",
     "title": "Research Intern - Monai-Physio",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -17202,7 +17602,7 @@
     "company_name": "Micron Technology",
     "id": "efcd7c07-31fe-4b05-907c-031d4fbaf17d",
     "title": "Advanced Packaging TD Intern - Package Health",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -19645,7 +20045,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -27390,7 +27792,7 @@
     "company_name": "Moog",
     "id": "88f48764-6c86-4fc7-b473-00ac8a7bec00",
     "title": "Electrical Engineer Intern - FPGA Design",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -37196,7 +37598,7 @@
     "company_name": "Synopsys",
     "id": "e501a2aa-2c41-4e32-96d8-08df2a35aeb0",
     "title": "Technical-Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -40670,27 +41072,6 @@
     ],
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1796091215,
-    "url": "https://go.vansh.nyc/1Nf",
-    "locations": [
-      "Idaho Falls, ID"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Idaho National Laboratory",
-    "title": "Digital Twin Development Intern",
-    "source": "vanshb03",
-    "id": "bc9aa39d-365e-498d-89a7-ed2cc205b774",
-    "date_posted": 1795996800,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -180820,6 +181201,32 @@
   },
   {
     "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "ByteDance",
+    "id": "f5a9931b-496d-472a-b3d6-3701df506088",
+    "title": "Applied Scientist Intern - LLM Training System as a Service",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1792749763,
+    "date_posted": 1780438061,
+    "url": "https://jobs.bytedance.com/en/position/7629488401364060469/detail",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/ByteDance",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
     "category": "Software",
     "company_name": "TikTok",
     "id": "fd5ce344-8090-4978-9130-22580b2ba64d",
@@ -252504,7 +252911,7 @@
     "company_name": "Booz Allen",
     "id": "c0f5bb29-73b3-4d6d-ae4a-8630ce8569e6",
     "title": "Quantum Research Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -257062,7 +257469,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -325937,7 +326344,7 @@
     "company_name": "Booz Allen",
     "id": "6aedf2d9-49ab-471f-8cb3-45c3813875b0",
     "title": "Systems Engineer Intern - University - 2027 Summer Games",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -376842,7 +377249,7 @@
     "company_name": "ResponsiveAds",
     "id": "95179997-e004-4aab-84b7-07ebc63d814a",
     "title": "Full-Stack Developer Intern - ResponsiveAds - Studio 4",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026",
       "Fall 2026"

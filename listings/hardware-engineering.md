@@ -1,4 +1,4 @@
-# Hardware Engineering (862)
+# Hardware Engineering (860)
 
 [← back to index](../README.md)
 
@@ -93,7 +93,6 @@
 | [Austin Sensing Company](https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6/application?embed=true) | R&D Special Projects Engineer Intern | Austin, TX | Summer 2027 | 2026-12-07 | 7 | simplify-2026 |
 | [Austin Sensing Company](https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f/application?embed=true) | Electrical Engineer Intern | Austin, TX | Summer 2027 | 2026-12-07 | 7 | simplify-2026 |
 | [Austin Sensing Company](https://jobs.ashbyhq.com/austinsensing/67d7327b-8808-4030-bfeb-e7760e397c1e/application?embed=true) | Printed Circuit Board Engineering Intern | Austin, TX | N/A | 2026-12-07 | 7 | simplify-2026 |
-| [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Advanced-Packaging-TD--Package-Health_JR119553) | Advanced Packaging TD Intern - Package Health | Boise, ID | N/A | 2026-12-07 | 7 | simplify-2026 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006-1) | RTL Design Intern | Santa Clara, CA | Summer 2027 | 2026-12-07 | 7 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005) | Synthesis and STA Intern | Santa Clara, CA | Summer 2027 | 2026-12-07 | 7 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Electrical-Engineering-Intern_2643759-1) | Electrical Engineer Intern | Milpitas, CA | Summer 2027 | 2026-12-07 | 7 | simplify-2026 |
@@ -118,7 +117,6 @@
 | [SK hynix](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009) | ECC Design Engineering Intern | San Jose, CA | Winter 2027, Spring 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [Analog Devices](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555) | Design Evaluation Engineer Intern - Summer 2027 | Wilmington, MA | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1) | Hardware & Design Verification Intern | Santa Clara, CA | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
-| [Moog](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering---FPGA-Design_R-26-21620) | Electrical Engineer Intern - FPGA Design | East Aurora, NY | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [Starfish Space](https://jobs.ashbyhq.com/starfish-space-inc/b7507c26-5153-4cb7-a754-683218178a4c/application?embed=true) | Electrical Engineering Intern | Tukwila, WA | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [Draper](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1) | Systems Engineer Intern | Cambridge, MA | Summer 2027 | 2026-12-03 | 11 | simplify-2026 |
 | [Advanced Energy](https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors) | Firmware Engineer Intern | Eden Prairie, MN | Spring 2027 | 2026-12-02 | 12 | simplify-2026 |
