@@ -1,9 +1,10 @@
-# Other (2000)
+# Other (2004)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Medical Associates](https://go.vansh.nyc/1Zu) | IT AI Development Intern | Dubuque, IA |  | 2026-12-14 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Siemens Digital Industries Software](https://go.vansh.nyc/1Zh) | Strategic Student Program Software Development Intern, Eda Hav | Burlington, MA |  | 2026-12-13 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Siemens Digital Industries Software](https://go.vansh.nyc/1Zi) | Strategic Student Program Software Development Intern, Lcs | Troy, MI |  | 2026-12-13 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Siemens Digital Industries Software](https://go.vansh.nyc/1Zj) | Strategic Student Program Software Development Intern, Lcs | Livonia, MI |  | 2026-12-13 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -11,7 +12,11 @@
 | [United Imaging](https://go.vansh.nyc/1Zg) | AI Engineer Intern | Bellevue, WA |  | 2026-12-13 | 1 | vanshb03-2026, vanshb03-2027 |
 | [CarMax](https://go.vansh.nyc/1Zc) | Technology Intern, Auto Finance | Atlanta, GA |  | 2026-12-13 | 1 | vanshb03-2026, vanshb03-2027 |
 | [CarMax](https://go.vansh.nyc/1Z1) | Technology Intern, Auto Finance Credit | Richmond, VA |  | 2026-12-13 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Vizo Financial Corporate Credit Union](https://go.vansh.nyc/1Zt) | Software Development Intern | Middletown, PA, Remote, United States |  | 2026-12-12 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Passive Logic](https://go.vansh.nyc/1Zs) | Embedded System Engineer Intern, Wireless Product | Holladay, UT |  | 2026-12-12 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Medical Associates](https://go.vansh.nyc/1Zr) | IT Cybersecurity Intern | Dubuque, IA |  | 2026-12-12 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Schneider Electric](https://go.vansh.nyc/1YU) | Security Analyst Intern | Victoria, Canada |  | 2026-12-12 | 2 | vanshb03-2026, vanshb03-2027 |
+| [WITF](https://go.vansh.nyc/1Zq) | Data Analytics Intern | Harrisburg, PA |  | 2026-12-12 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Tarrant Regional Water District](https://go.vansh.nyc/1Z0) | Cyber Security Student Assistant Intern | Fort Worth, TX |  | 2026-12-12 | 2 | vanshb03-2026, vanshb03-2027 |
 | [DocuSign](https://go.vansh.nyc/1YX) | Product Manager Intern, Abuse Protection | San Francisco, CA |  | 2026-12-12 | 2 | vanshb03-2026, vanshb03-2027 |
 | [DocuSign](https://go.vansh.nyc/1YY) | Product Manager Intern, Innovation | San Francisco, CA |  | 2026-12-12 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -1899,7 +1904,6 @@
 | [ByteDance](https://go.vansh.nyc/6C) | Applied Machine Learning Production Engineer Intern | San Jose, CA |  | 2026-08-06 | 130 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/6B) | GPU/AI Application System Software Engineer Intern | San Jose, CA |  | 2026-08-06 | 130 | vanshb03-2026, vanshb03-2027 |
 | [Boeing](https://go.vansh.nyc/6y) | Data Analytics Intern | Everett, WA, Saint Charles, MO, Huntsville, AL, Charleston, SC, Oklahoma City, OK, Berkeley, MO, Huntington Beach, CA, Hazelwood, MO, El Segundo, CA, Herndon, VA, Plano, TX, Arlington, VA, Ridley Park, PA, Tukwila, WA, North Charleston, SC, Fairfax, VA, Colorado Springs, CO, Chicago, IL, Seal Beach, CA, Mukilteo, WA, Long Beach, CA, Atlanta, GA, Renton, WA, Dallas, TX, Seattle, WA, Auburn, WA, Bellevue, WA, San Antonio, TX, Kent, WA, Mesa, AZ, Tukwila, WA |  | 2026-08-05 | 131 | vanshb03-2026, vanshb03-2027 |
-| [TikTok](https://go.vansh.nyc/6t) | Frontend Software Engineer Intern, Ads Measurement Signal and Privacy | San Jose, CA |  | 2026-08-04 | 132 | vanshb03-2026, vanshb03-2027 |
 | [TikTok](https://go.vansh.nyc/6r) | Software Engineer Intern, Ads Measurement Signal and Privacy | San Jose, CA |  | 2026-08-04 | 132 | vanshb03-2026, vanshb03-2027 |
 | [TikTok](https://go.vansh.nyc/6q) | Software Engineer Intern, Creative Intelligence and Brand Innovation | San Jose, CA |  | 2026-08-04 | 132 | vanshb03-2026, vanshb03-2027 |
 | [TikTok](https://go.vansh.nyc/6p) | Software Engineer Intern, Business Integrity | San Jose, CA |  | 2026-08-04 | 132 | vanshb03-2026, vanshb03-2027 |

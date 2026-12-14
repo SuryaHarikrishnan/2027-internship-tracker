@@ -1,5 +1,133 @@
 [
   {
+    "date_updated": 1797228589,
+    "url": "https://go.vansh.nyc/6t",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "TikTok",
+    "title": "Frontend Software Engineer Intern, Ads Measurement Signal and Privacy",
+    "source": "vanshb03",
+    "id": "c3f6a75f-618e-40a1-b8ba-c4f82c61c8c3",
+    "date_posted": 1785853360,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797228526,
+    "url": "https://go.vansh.nyc/1Zu",
+    "locations": [
+      "Dubuque, IA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Medical Associates",
+    "title": "IT AI Development Intern",
+    "source": "vanshb03",
+    "id": "b1828e7c-9213-4cec-815f-52248f52c1b1",
+    "date_posted": 1797228401,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797224906,
+    "url": "https://go.vansh.nyc/1Zq",
+    "locations": [
+      "Harrisburg, PA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "WITF",
+    "title": "Data Analytics Intern",
+    "source": "vanshb03",
+    "id": "bfba7861-b448-4fed-9ee8-8a06688f3eca",
+    "date_posted": 1797047685,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797224906,
+    "url": "https://go.vansh.nyc/1Zr",
+    "locations": [
+      "Dubuque, IA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Medical Associates",
+    "title": "IT Cybersecurity Intern",
+    "source": "vanshb03",
+    "id": "777b4308-2793-47c9-951a-aa5e04176933",
+    "date_posted": 1797094602,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797224906,
+    "url": "https://go.vansh.nyc/1Zs",
+    "locations": [
+      "Holladay, UT"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Passive Logic",
+    "title": "Embedded System Engineer Intern, Wireless Product",
+    "source": "vanshb03",
+    "id": "d02aca13-c3f7-4714-884d-088f177e16c2",
+    "date_posted": 1797095568,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797224906,
+    "url": "https://go.vansh.nyc/1Zt",
+    "locations": [
+      "Middletown, PA",
+      "Remote",
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Vizo Financial Corporate Credit Union",
+    "title": "Software Development Intern",
+    "source": "vanshb03",
+    "id": "b6fdaadf-c80a-40aa-87f8-d0125873b192",
+    "date_posted": 1797101518,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "Pfizer",
@@ -5361,7 +5489,7 @@
     "company_name": "Royal Bank of Canada",
     "id": "1a34ae58-23ac-4106-80e0-584a2f02f5e2",
     "title": "Technology & Operations Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -5386,7 +5514,7 @@
     "company_name": "Royal Bank of Canada",
     "id": "4d7bf680-4d9c-42a0-b068-0036f3403b5d",
     "title": "Software Developer Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -5414,7 +5542,7 @@
     "company_name": "Royal Bank of Canada",
     "id": "5a9d9971-15e8-4379-87aa-e4a0ba776d05",
     "title": "Technology & Operations Co-op - Technical Systems Analyst",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -27104,7 +27232,7 @@
     "company_name": "Elevance Health",
     "id": "885cd65a-3156-469d-9e61-e2622f872483",
     "title": "Behavioral Health Product Management Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -41651,7 +41779,7 @@
     "company_name": "Trimble",
     "id": "1accb3be-2917-4ba9-bbad-e22e30bc9b73",
     "title": "Software Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -109612,7 +109740,7 @@
     "company_name": "Persona AI",
     "id": "85e39c78-3214-458c-8c40-cb7cf34d83a1",
     "title": "Humanoid Robotics Software Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027",
       "Summer 2027",
@@ -213392,7 +213520,7 @@
     "company_name": "Applied Materials",
     "id": "5bf92a94-5d4b-4a85-a6c6-ede434a4e74b",
     "title": "Electrical Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -321856,7 +321984,7 @@
     "company_name": "Northrop Grumman",
     "id": "68f77e24-7325-4a04-9e6f-048e16a551a1",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -343025,7 +343153,7 @@
     "company_name": "Persona AI",
     "id": "63e35d52-59ef-41f5-9562-df62a222e103",
     "title": "Electrical Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026",
       "Spring 2027",
@@ -343418,7 +343546,7 @@
     "company_name": "Persona AI",
     "id": "88ee222e-f092-4c2a-ad37-b63eb0445010",
     "title": "Robotics Software Intern - Manipulation",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026",
       "Spring 2027",
@@ -343922,7 +344050,7 @@
     "company_name": "Booz Allen",
     "id": "0b789ff7-5e0b-41ba-98b2-35370afdd223",
     "title": "Software Developer Intern - University",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -384310,27 +384438,6 @@
     ]
   },
   {
-    "date_updated": 1785853360,
-    "url": "https://go.vansh.nyc/6t",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "TikTok",
-    "title": "Frontend Software Engineer Intern, Ads Measurement Signal and Privacy",
-    "source": "vanshb03",
-    "id": "c3f6a75f-618e-40a1-b8ba-c4f82c61c8c3",
-    "date_posted": 1785853360,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "date_updated": 1785853342,
     "url": "https://go.vansh.nyc/6r",
     "locations": [
@@ -392656,7 +392763,7 @@
     "company_name": "Persona AI",
     "id": "24255193-3808-4715-852f-52963f5a98c1",
     "title": "Machine Learning Intern - Manipulation",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026",
       "Spring 2027"
@@ -494995,59 +495102,6 @@
     "degrees": [
       "Bachelor's",
       "Associate's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "ByteDance",
-    "id": "f5a9931b-496d-472a-b3d6-3701df506088",
-    "title": "Applied Scientist Intern",
-    "active": true,
-    "terms": [
-      "N/A"
-    ],
-    "date_updated": 1776492823,
-    "date_posted": 1776492550,
-    "url": "https://jobs.bytedance.com/en/position/7629488401364060469/detail",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "company_url": "https://simplify.jobs/c/ByteDance",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Faire",
-    "id": "54f95b95-08c1-4b98-9e1c-d30c0f6362a3",
-    "title": "Data Science Intern - Personalization & Recommender Systems",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776492721,
-    "date_posted": 1776492681,
-    "url": "https://boards.greenhouse.io/faire/jobs/8512996002",
-    "locations": [
-      "SF"
-    ],
-    "company_url": "https://simplify.jobs/c/Faire",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Master's",
-      "PhD"
     ],
     "_sources": [
       "simplify-2026"
