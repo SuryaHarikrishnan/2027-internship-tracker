@@ -1,4 +1,4 @@
-# Other (2001)
+# Other (2000)
 
 [← back to index](../README.md)
 
@@ -109,7 +109,6 @@
 | [Zotec Partners](https://go.vansh.nyc/1W2) | Information Security Intern | Carmel, IN |  | 2026-12-09 | 5 | vanshb03-2026, vanshb03-2027 |
 | [Miru Smart Technologies](https://go.vansh.nyc/1XQ) | Software Developer Co-op | Vancouver, Canada |  | 2026-12-09 | 5 | vanshb03-2026, vanshb03-2027 |
 | [Forward Networks](https://go.vansh.nyc/1W1) | Software Engineer Intern, Java Apps Team | Santa Clara, CA |  | 2026-12-09 | 5 | vanshb03-2026, vanshb03-2027 |
-| [Persona AI](https://go.vansh.nyc/1VU) | Perception Engineer Intern | Pensacola, FL, Houston, TX |  | 2026-12-09 | 5 | vanshb03-2026, vanshb03-2027 |
 | [iCapital Network](https://go.vansh.nyc/1VQ) | Post-Investments Technology Intern | New York, NY |  | 2026-12-09 | 5 | vanshb03-2026, vanshb03-2027 |
 | [Octaura](https://go.vansh.nyc/1VZ) | Security Engineering Intern | New York, NY |  | 2026-12-09 | 5 | vanshb03-2026, vanshb03-2027 |
 | [Tools for Humanity](https://go.vansh.nyc/1VJ) | Software Engineering Fellow | San Francisco, CA |  | 2026-12-09 | 5 | vanshb03-2026, vanshb03-2027 |
@@ -679,6 +678,7 @@
 | [Carnival Corporation](https://go.vansh.nyc/1Ag) | Data & AI Solutions Intern | Miami, FL |  | 2026-11-16 | 28 | vanshb03-2026, vanshb03-2027 |
 | [Carnival Corporation](https://go.vansh.nyc/1Ah) | Revenue Data Science Intern | Miami, FL |  | 2026-11-16 | 28 | vanshb03-2026, vanshb03-2027 |
 | [Addepar](https://go.vansh.nyc/1A9) | Technical Product Management Intern, ADX | New York, NY |  | 2026-11-16 | 28 | vanshb03-2026, vanshb03-2027 |
+| [Fanatics](https://go.vansh.nyc/1Zp) | People Intelligence Intern | New York, NY |  | 2026-11-15 | 29 | vanshb03-2026, vanshb03-2027 |
 | [Optimum (Altice USA)](https://go.vansh.nyc/1zM) | Cybersecurity Operations Intern | Bethpage, NY |  | 2026-11-15 | 29 | vanshb03-2026, vanshb03-2027 |
 | [CrowdStrike](https://go.vansh.nyc/1RL) | Intelligence Launch Intern | Arlington, VA |  | 2026-11-14 | 30 | vanshb03-2026, vanshb03-2027 |
 | [Ericsson](https://go.vansh.nyc/1zB) | AI Software Engineer Intern | Plano, TX |  | 2026-11-14 | 30 | vanshb03-2026, vanshb03-2027 |
@@ -869,7 +869,6 @@
 | [Illumio](https://go.vansh.nyc/1pl) | Engineering Intern, SRE | Sunnyvale, CA |  | 2026-11-09 | 35 | vanshb03-2026, vanshb03-2027 |
 | [CAI](https://go.vansh.nyc/1pg) | Programmer Intern | United States |  | 2026-11-09 | 35 | vanshb03-2026, vanshb03-2027 |
 | [i3](https://go.vansh.nyc/1pd) | Cybersecurity Intern | Huntsville, AL |  | 2026-11-09 | 35 | vanshb03-2026, vanshb03-2027 |
-| [Persona AI](https://go.vansh.nyc/1p9) | Humanoid Robotics Software Intern | Pensacola, FL, Houston, TX |  | 2026-11-09 | 35 | vanshb03-2026, vanshb03-2027 |
 | [Varian](https://go.vansh.nyc/1p8) | Application Software Developer Co-op | Canada |  | 2026-11-09 | 35 | vanshb03-2026, vanshb03-2027 |
 | [Boston Scientific](https://go.vansh.nyc/1pa) | Urology R&D Software Engineering Co-op | Maple Grove, MN |  | 2026-11-09 | 35 | vanshb03-2026, vanshb03-2027 |
 | [Altera](https://go.vansh.nyc/1p3) | FPGA Design Verification Intern | Toronto, Canada |  | 2026-11-09 | 35 | vanshb03-2026, vanshb03-2027 |

@@ -1,10 +1,11 @@
-# Data Science, AI & Machine Learning (1796)
+# Data Science, AI & Machine Learning (1797)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
-| [Connelly Partners](https://connellypartners.bamboohr.com/careers/223/) | Data & Analytics Intern | Boston, MA | N/A | 2026-12-13 | 1 | simplify-2026 |
+| [Pfizer](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Optimization--Analytics---Recruitment-Solutions-Undergraduate---Data-Analytics_4969192) | Optimization Undergraduate Intern - Analytics & Recruitment Solutions - Data Analytics | United Kingdom | Fall 2027 | 2026-12-14 | 0 | simplify-2026 |
+| [Connelly Partners](https://connellypartners.bamboohr.com/careers/223/) | Data & Analytics Intern | Boston, MA | N/A | 2026-12-13 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Tiffany & Co.](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207) | Digital Product Analytics Intern | NYC | N/A | 2026-12-12 | 2 | simplify-2026 |
 | [Tiffany & Co.](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64210) | MBA Internship - Global Pricing & Product Reporting Analytics | NYC | N/A | 2026-12-12 | 2 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/1129574636745960) | Research Scientist Intern - Machine Perception for Input and Interaction | Burlingame, CA, Redmond, WA, Menlo Park, CA | N/A | 2026-12-11 | 3 | simplify-2026 |

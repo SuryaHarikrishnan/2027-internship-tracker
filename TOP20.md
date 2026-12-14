@@ -11,18 +11,18 @@ Ranked by freshness + company tier + role category.
 | 1 | **Meta** | Research Scientist Intern - Machine Perception for Input and Interaction | Burlingame, CA, Redmond, WA, Menlo Park, CA | N/A | 2026-12-11 (3d ago) | [Apply](https://www.metacareers.com/jobs/1129574636745960) |
 | 2 | **Microsoft** | Research Intern - OneDrive - SharePoint | Redmond, WA | Summer 2027 | 2026-12-11 (3d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557136624) |
 | 3 | **Amazon** | Software Development Engineer Intern | Edinburgh, UK | Winter 2027, Spring 2027, Summer 2027, Fall 2027 | 2026-12-11 (3d ago) | [Apply](https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) |
-| 4 | **Goldman Sachs** | Summer Analyst Intern - Multiple Teams | NYC | Summer 2028 | 2026-12-13 (1d ago) | [Apply](https://higher.gs.com/roles/189893?type=students) |
-| 5 | **Asana** | Software Engineer Intern | Vancouver, BC, Canada | Summer 2027 | 2026-12-10 (4d ago) | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
-| 6 | **Adobe** | Design Engineer Intern | San Francisco, CA, San Jose, CA |  | 2026-12-10 (4d ago) | [Apply](https://go.vansh.nyc/1XW) |
-| 7 | **NVIDIA** | Research Intern - AI Agent Evaluation and Generation | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-10 (4d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956) |
-| 8 | **Waymo** | Vehicle Dynamics Modeling and Simulation Intern - MS/PhD | Mountain View, CA | Summer 2027 | 2026-12-10 (4d ago) | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8471060) |
-| 9 | **Salesforce** | DevOps Engineer Intern, Security & Government | San Francisco, CA, Bellevue, WA |  | 2026-12-10 (4d ago) | [Apply](https://go.vansh.nyc/1X0) |
-| 10 | **Tesla** | Audio Electronic Design Engineer Intern | Palo Alto, CA, Fremont, CA | Summer 2027 | 2026-12-08 (6d ago) | [Apply](https://www.tesla.com/careers/search/job/291563) |
-| 11 | **Boston Dynamics** | Compute Electrical Engineer Co-op | Waltham, MA | Summer 2027, Fall 2027 | 2026-12-08 (6d ago) | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488) |
-| 12 | **Apple** | Character Animation with Neural Networks Intern | London, UK | N/A | 2026-12-07 (7d ago) | [Apply](https://jobs.apple.com/en-us/details/200697249) |
-| 13 | **Siemens** | Software & Quality Assurance Intern, EBS | Huntsville, AL |  | 2026-12-11 (3d ago) | [Apply](https://go.vansh.nyc/1Z7) |
-| 14 | **Pinterest** | Product Manager Intern | SF | Summer 2027 | 2026-12-12 (2d ago) | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) |
-| 15 | **Bristol Myers Squibb** | Data Science Intern - MS/PhD | Boston, MA, Remote in USA, Madison, NJ, Princeton, NJ | Summer 2027 | 2026-12-11 (3d ago) | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664) |
+| 4 | **Pfizer** | Optimization Undergraduate Intern - Analytics & Recruitment Solutions - Data Analytics | United Kingdom | Fall 2027 | 2026-12-14 (0d ago) | [Apply](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Optimization--Analytics---Recruitment-Solutions-Undergraduate---Data-Analytics_4969192) |
+| 5 | **Goldman Sachs** | Summer Analyst Intern - Multiple Teams | NYC | Summer 2028 | 2026-12-13 (1d ago) | [Apply](https://higher.gs.com/roles/189893?type=students) |
+| 6 | **Asana** | Software Engineer Intern | Vancouver, BC, Canada | Summer 2027 | 2026-12-10 (4d ago) | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
+| 7 | **Adobe** | Design Engineer Intern | San Francisco, CA, San Jose, CA |  | 2026-12-10 (4d ago) | [Apply](https://go.vansh.nyc/1XW) |
+| 8 | **NVIDIA** | Research Intern - AI Agent Evaluation and Generation | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-10 (4d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956) |
+| 9 | **Waymo** | Vehicle Dynamics Modeling and Simulation Intern - MS/PhD | Mountain View, CA | Summer 2027 | 2026-12-10 (4d ago) | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8471060) |
+| 10 | **Salesforce** | DevOps Engineer Intern, Security & Government | San Francisco, CA, Bellevue, WA |  | 2026-12-10 (4d ago) | [Apply](https://go.vansh.nyc/1X0) |
+| 11 | **Tesla** | Audio Electronic Design Engineer Intern | Palo Alto, CA, Fremont, CA | Summer 2027 | 2026-12-08 (6d ago) | [Apply](https://www.tesla.com/careers/search/job/291563) |
+| 12 | **Boston Dynamics** | Compute Electrical Engineer Co-op | Waltham, MA | Summer 2027, Fall 2027 | 2026-12-08 (6d ago) | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488) |
+| 13 | **Apple** | Character Animation with Neural Networks Intern | London, UK | N/A | 2026-12-07 (7d ago) | [Apply](https://jobs.apple.com/en-us/details/200697249) |
+| 14 | **Siemens** | Software & Quality Assurance Intern, EBS | Huntsville, AL |  | 2026-12-11 (3d ago) | [Apply](https://go.vansh.nyc/1Z7) |
+| 15 | **Pinterest** | Product Manager Intern | SF | Summer 2027 | 2026-12-12 (2d ago) | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) |
 
 ## 🚀 Top 5 Startups — YC-backed, actively hiring
 
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (44d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-14 00:13 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-14 04:03 UTC — rankings update with each refresh. See [README](README.md) for all listings.*

@@ -2,6 +2,97 @@
   {
     "source": "Simplify",
     "category": "AI/ML/Data",
+    "company_name": "Pfizer",
+    "id": "0c1499ce-35e8-4b8b-9747-24141a8d8047",
+    "title": "Optimization Undergraduate Intern - Analytics & Recruitment Solutions - Data Analytics",
+    "active": true,
+    "terms": [
+      "Fall 2027"
+    ],
+    "date_updated": 1797214338,
+    "date_posted": 1797206400,
+    "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Optimization--Analytics---Recruitment-Solutions-Undergraduate---Data-Analytics_4969192",
+    "locations": [
+      "United Kingdom"
+    ],
+    "company_url": "https://simplify.jobs/c/Pfizer",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1797210678,
+    "url": "https://go.vansh.nyc/1p9",
+    "locations": [
+      "Pensacola, FL",
+      "Houston, TX"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Persona AI",
+    "title": "Humanoid Robotics Software Intern",
+    "source": "vanshb03",
+    "id": "0ed52c8b-350e-460e-8c9e-be5cfdea0cb3",
+    "date_posted": 1794257234,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797210678,
+    "url": "https://go.vansh.nyc/1VU",
+    "locations": [
+      "Pensacola, FL",
+      "Houston, TX"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Persona AI",
+    "title": "Perception Engineer Intern",
+    "source": "vanshb03",
+    "id": "5527ae30-bbac-4649-a225-98a20764d865",
+    "date_posted": 1796831390,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797210363,
+    "url": "https://go.vansh.nyc/1Zp",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Fanatics",
+    "title": "People Intelligence Intern",
+    "source": "vanshb03",
+    "id": "c5a33b2f-1443-4a46-91f7-79915fc2961b",
+    "date_posted": 1794747883,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
     "company_name": "Connelly Partners",
     "id": "a693592d-f4d2-458c-8493-e0f948817450",
     "title": "Data & Analytics Intern",
@@ -20,7 +111,9 @@
     "sponsorship": "Other",
     "degrees": [],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -11376,28 +11469,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1796832530,
-    "url": "https://go.vansh.nyc/1VU",
-    "locations": [
-      "Pensacola, FL",
-      "Houston, TX"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Persona AI",
-    "title": "Perception Engineer Intern",
-    "source": "vanshb03",
-    "id": "5527ae30-bbac-4649-a225-98a20764d865",
-    "date_posted": 1796831390,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Spring",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
@@ -109329,6 +109400,34 @@
   },
   {
     "source": "Simplify",
+    "category": "Software",
+    "company_name": "Uhaul",
+    "id": "e132b273-7dfe-4812-ba0e-d9c50fbfaaaa",
+    "title": "Software Development Intern",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1794265846,
+    "date_posted": 1794182400,
+    "url": "https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Spring-Internship_R259167",
+    "locations": [
+      "Phoenix, AZ"
+    ],
+    "company_url": "https://simplify.jobs/c/Uhaul",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "Micron Technology",
     "id": "e0e5d06c-0e78-494a-afaf-e7444283378c",
@@ -109770,28 +109869,6 @@
     "source": "vanshb03",
     "id": "3a1fcd12-db4b-43bc-899d-a7346f94c58b",
     "date_posted": 1794258479,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1794258434,
-    "url": "https://go.vansh.nyc/1p9",
-    "locations": [
-      "Pensacola, FL",
-      "Houston, TX"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Persona AI",
-    "title": "Humanoid Robotics Software Intern",
-    "source": "vanshb03",
-    "id": "0ed52c8b-350e-460e-8c9e-be5cfdea0cb3",
-    "date_posted": 1794257234,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -408855,6 +408932,30 @@
   },
   {
     "source": "Simplify",
+    "category": "Software",
+    "company_name": "Revvity",
+    "id": "f3aec7a7-c5eb-4dec-9f05-09219cea5333",
+    "title": "Full-Stack AI Developer Intern",
+    "active": false,
+    "terms": [
+      "Fall 2026"
+    ],
+    "date_updated": 1784153524,
+    "date_posted": 1784073600,
+    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/Full-Stack-AI-Developer-Intern_JR-044912",
+    "locations": [
+      "Remote in Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Revvity",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
     "category": "Product",
     "company_name": "Revvity",
     "id": "8557ee50-9c1f-49e9-98b8-692547114b0a",
@@ -446836,34 +446937,6 @@
     "sponsorship": "Other",
     "degrees": [
       "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Truveta",
-    "id": "055723e8-df72-4509-8ed4-3b96da97cd0c",
-    "title": "Research Analyst Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1779914299,
-    "date_posted": 1776474650,
-    "url": "https://job-boards.greenhouse.io/truveta/jobs/5973938004",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "company_url": "https://simplify.jobs/c/Truveta",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
     ],
     "_sources": [
       "simplify-2026"
@@ -494976,108 +495049,6 @@
       "Master's",
       "PhD"
     ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "ActBlue",
-    "id": "5257e64a-5716-49d4-a67d-3b9ae85a2ae9",
-    "title": "Full time Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776475541,
-    "date_posted": 1776475413,
-    "url": "https://www.actblue.com/careers/available-positions/?gh_jid=8430069002",
-    "locations": [
-      "Remote in USA"
-    ],
-    "company_url": "https://simplify.jobs/c/ActBlue",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "Uhaul",
-    "id": "87b65abc-d25d-4dca-b903-c4fe0183cc4f",
-    "title": "Software Development Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776474760,
-    "date_posted": 1776474582,
-    "url": "https://uhaul.wd1.myworkdayjobs.com/UhaulJobs/job/Phoenix-Arizona/Software-Development-Summer-Intern_R242785",
-    "locations": [
-      "Phoenix, AZ"
-    ],
-    "company_url": "https://simplify.jobs/c/Uhaul",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026",
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "Revvity",
-    "id": "21d14c6c-2787-4f56-86ff-46c310b69bf3",
-    "title": "Full-Stack AI Developer Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776474541,
-    "date_posted": 1776474481,
-    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/Full-Stack-AI-Developer-Intern_JR-044247",
-    "locations": [
-      "Remote in Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Revvity",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Aramark",
-    "id": "fc600555-5838-472c-94d5-bfe89af6e7d0",
-    "title": "ASU Sustainability Data Analysis Student Manager ASU Intern",
-    "active": false,
-    "terms": [
-      "N/A"
-    ],
-    "date_updated": 1776474469,
-    "date_posted": 1776474339,
-    "url": "https://aramarkcareers.com/UnitedStates/job/Tempe-ASU-Sustainability-Data-Analysis-Student-Mgr_-ASU-AZ-85281/1383573200/?ats=successfactors",
-    "locations": [
-      "Tempe, AZ"
-    ],
-    "company_url": "https://simplify.jobs/c/Aramark",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [],
     "_sources": [
       "simplify-2026"
     ]
