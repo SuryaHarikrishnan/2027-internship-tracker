@@ -1,9 +1,12 @@
-# Hardware Engineering (867)
+# Hardware Engineering (869)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Infleqtion](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply) | Test Automation Engineer Intern | Louisville, CO | Summer 2027 | 2026-12-15 | 0 | simplify-2026 |
+| [Infleqtion](https://apply.workable.com/coldquanta/j/084601DB2C/apply) | Quantum Physicist Intern | Madison, WI | Summer 2027 | 2026-12-15 | 0 | simplify-2026 |
+| [Infleqtion](https://apply.workable.com/coldquanta/j/7AB448C2A1/apply) | QGG Intern | Louisville, KY | Summer 2027 | 2026-12-15 | 0 | simplify-2026 |
 | [Infleqtion](https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply) | Embedded Systems Intern - Distributed Online Decoders | Madison, WI, Chicago, IL, Louisville, CO | Summer 2027 | 2026-12-15 | 0 | simplify-2026 |
 | [Infleqtion](https://apply.workable.com/coldquanta/j/588EF5FDD7/apply) | Embedded Systems Intern - Hardware Acceleration for QEC | Madison, WI, Chicago, IL, Louisville, CO | Summer 2027 | 2026-12-15 | 0 | simplify-2026 |
 | [Infleqtion](https://apply.workable.com/coldquanta/j/08C5925B21/apply) | Embedded Systems Intern - Time-Sensitive Networks | Madison, WI, Chicago, IL, Louisville, CO | Summer 2027 | 2026-12-15 | 0 | simplify-2026 |
@@ -89,7 +92,6 @@
 | [Banner Engineering](https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2) | Electrical Engineer Intern | Plymouth, MN | Summer 2027 | 2026-12-08 | 7 | simplify-2026 |
 | [Noblis](https://careers.noblis.org/jobs/29435?icims=1&lang=en-us) | Computer Hardware Integration Intern | Virginia Beach, VA, San Diego, CA | Spring 2027, Summer 2027 | 2026-12-08 | 7 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Echodyne](https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006) | Radar Verification & Flight Test Intern | Kirkland, WA | Summer 2027 | 2026-12-08 | 7 | simplify-2026 |
-| [Amentum](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Digital---Logic-Design-Engineer-Spring-Intern_R0177459) | Digital & Logic Design Engineer Intern | Huntsville, AL | Spring 2027 | 2026-12-08 | 7 | simplify-2026 |
 | [Scout AI](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true) | Embedded Software Engineer Intern | Sunnyvale, CA | Summer 2027 | 2026-12-08 | 7 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Argonne National Laboratory](https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Predoctoral-Appointee---Microelectronics_423810) | Predoctoral Appointee Intern - Microelectronics | Lemont, IL | N/A | 2026-12-08 | 7 | simplify-2026 |
 | [ZOLL Medical](https://zoll.wd5.myworkdayjobs.com/en-US/ZOLLMedicalCorp/job/Chelmsford-MA/Test-Development-Engineering-Co-Op_R20956) | Test Development Engineering Co-op | Chelmsford, MA | Winter 2027 | 2026-12-08 | 7 | simplify-2026 |
@@ -117,6 +119,7 @@
 | [Coherent](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423) | Electrical Engineer Intern | Fremont, CA | Spring 2027, Summer 2027 | 2026-12-04 | 11 | simplify-2026 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557115280) | Research Intern - AI System Architecture Modeling and Performance | Redmond, WA, Hillsboro, OR | N/A | 2026-12-04 | 11 | simplify-2026 |
 | [Tactile Medical](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) | Digital Firmware Engineer Intern | Minneapolis, MN | Summer 2027 | 2026-12-04 | 11 | simplify-2026, vanshb03-2026, vanshb03-2027 |
+| [Marmon Holdings](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Norfolk-VA/Fiber-Optics-Engineering-Intern_JR0000047399) | Fiber Optics Engineer Intern | Norfolk, VA | N/A | 2026-12-04 | 11 | simplify-2026 |
 | [Littelfuse](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129) | Engineering Intern - Industrial Fuses | Champaign, IL | N/A | 2026-12-04 | 11 | simplify-2026 |
 | [Applied Materials](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526) | Systems Engineering Intern - Optics | Santa Clara, CA | Summer 2027 | 2026-12-04 | 11 | simplify-2026 |
 | [Rivian and Volkswagen Group Technologies](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application?embed=true) | Mechanical Lab Engineering Intern | Palo Alto, CA | Summer 2027, Fall 2027 | 2026-12-04 | 11 | simplify-2026 |
@@ -696,7 +699,6 @@
 | [General Dynamics Mission Systems](https://careers-gdms.icims.com/jobs/73842/job?mobile=true&needsRedirect=false) | Engineer Intern Co-op - Multiple Teams | Fort Wayne, IN | Winter 2026 | 2026-09-14 | 92 | simplify-2026 |
 | [Bedrock Robotics](https://jobs.ashbyhq.com/bedrock-robotics/c9c08251-6a42-4f9c-be4d-2621995cc8f9/application?embed=true) | Hardware Engineer Intern - Machine Integration & Test | SF | Summer 2027 | 2026-09-14 | 92 | simplify-2026 |
 | [North Atlantic Industries](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501161) | Electrical Engineer Power Intern | Bohemia, NY | Summer 2027 | 2026-09-14 | 92 | simplify-2026 |
-| [North Atlantic Industries](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501330) | Electrical Design Engineer Intern | Bohemia, NY | Summer 2027 | 2026-09-14 | 92 | simplify-2026 |
 | [Emerson Electric](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010830) | Analog Hardware Design Intern | Austin, TX | Winter 2026 | 2026-09-14 | 92 | simplify-2026 |
 | [Dell Technologies](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297770) | Hardware Engineering Intern - Infrastructure Solutions Group | Round Rock, TX, Hopkinton, MA | Summer 2027 | 2026-09-14 | 92 | simplify-2026 |
 | [Formlabs](https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394) | Hardware R&D Engineering Intern | Somerville, MA | Summer 2027 | 2026-09-14 | 92 | simplify-2026, vanshb03-2026, vanshb03-2027 |

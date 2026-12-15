@@ -1,4 +1,4 @@
-# Product Management (268)
+# Product Management (267)
 
 [← back to index](../README.md)
 
@@ -18,7 +18,6 @@
 | [Western Governors University](https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378) | Software Product Intern | Salt Lake City, UT | N/A | 2026-12-11 | 4 | simplify-2026 |
 | [Elevance Health](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) | Commercial Product Development Intern | Atlanta, GA | Summer 2027 | 2026-12-11 | 4 | simplify-2026 |
 | [UMB](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) | Data Product Management Intern | Kansas City, MO | Summer 2027 | 2026-12-10 | 5 | simplify-2026 |
-| [Zebra Technologies](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648) | Product Management Intern - Advanced Data Capture | Holtsville, NY | Summer 2027 | 2026-12-10 | 5 | simplify-2026 |
 | [CrowdStrike](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046) | IT Launch Intern | Austin, TX, Redmond, WA, Sunnyvale, CA | Summer 2027 | 2026-12-10 | 5 | simplify-2026 |
 | [Cigna Group](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Managed-Care-Resident---Evernorth---Remote-Hybrid--Product-Strategy---Development-_26015016) | Managed Care Pharmacy Resident - Product Strategy & Development | Bloomington, MN, Remote in USA, Morris Plains, NJ, St. Louis, MO | N/A | 2026-12-10 | 5 | simplify-2026 |
 | [Smartsheet](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) | Product Management Intern - Vsactual Team | Bellevue, WA | Summer 2027 | 2026-12-09 | 6 | simplify-2026 |

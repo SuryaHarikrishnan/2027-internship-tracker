@@ -1,10 +1,11 @@
-# Other (2028)
+# Other (2030)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
 | [Infleqtion](https://go.vansh.nyc/214) | Embedded Systems Intern, Time-Sensitive Networks | Madison, WI, Chicago, IL, Louisville, CO |  | 2026-12-15 | 0 | vanshb03-2026, vanshb03-2027 |
+| [CarMax](https://go.vansh.nyc/21b) | Software Engineering Intern, HR Platform | Richmond, VA |  | 2026-12-15 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Commonwealth of Massachusetts](https://go.vansh.nyc/20O) | AI Engineering Co-op | Boston, MA |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [STARKEY DE MÉXICO S.A. DE C.V.](https://go.vansh.nyc/20u) | Software Engineer Intern | Eden Prairie, MN |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [The State Bar of California](https://go.vansh.nyc/20r) | Office of Research & Statistics Intern | San Francisco, CA |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -54,6 +55,7 @@
 | [Vizo Financial Corporate Credit Union](https://go.vansh.nyc/1Zt) | Software Development Intern | Middletown, PA, Remote, United States |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Passive Logic](https://go.vansh.nyc/1Zs) | Embedded System Engineer Intern, Wireless Product | Holladay, UT |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Medical Associates](https://go.vansh.nyc/1Zr) | IT Cybersecurity Intern | Dubuque, IA |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
+| [Johns Hopkins Applied Physics Laboratory](https://go.vansh.nyc/21d) | Software Development Intern, Multi-Mission Planning Development | United States |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Schneider Electric](https://go.vansh.nyc/1YU) | Security Analyst Intern | Victoria, Canada |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
 | [WITF](https://go.vansh.nyc/1Zq) | Data Analytics Intern | Harrisburg, PA |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Tarrant Regional Water District](https://go.vansh.nyc/1Z0) | Cyber Security Student Assistant Intern | Fort Worth, TX |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
