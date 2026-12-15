@@ -1,4 +1,4 @@
-# Other (2030)
+# Other (2031)
 
 [← back to index](../README.md)
 
@@ -31,6 +31,7 @@
 | [BioMarin](https://go.vansh.nyc/1ZL) | AI Data Scientist Intern | Remote, United States |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Scotiabank](https://go.vansh.nyc/1ZC) | Data Analytics Co-op, Wealth Management | Toronto, Canada |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Medical Associates](https://go.vansh.nyc/1Zu) | IT AI Development Intern | Dubuque, IA |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Innovative Defense Technologies](https://go.vansh.nyc/21i) | IT Security Engineer Intern | San Diego, CA |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Ralliant](https://go.vansh.nyc/200) | Firmware Engineering Co-op | Solon, OH |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [University of South Florida](https://go.vansh.nyc/216) | Cybersecurity Analyst Student Assistant Intern | Tampa, FL |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [KLA](https://go.vansh.nyc/20Q) | Software Engineer Intern, Tooling Analytics & Automation | Ann Arbor, MI, Phoenix, AZ |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |

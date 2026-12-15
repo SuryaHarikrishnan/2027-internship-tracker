@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (1827)
+# Data Science, AI & Machine Learning (1825)
 
 [← back to index](../README.md)
 
@@ -470,7 +470,6 @@
 | [Mistral AI](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b/application?embed=true) | AI Scientist Intern - Agentic Engineering - AI4Engineering | London, UK, Île-de-France, France, Amsterdam, Netherlands, Linz, Austria, Munich, Germany | N/A | 2026-11-24 | 21 | simplify-2026 |
 | [Mistral AI](https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2/application?embed=true) | AI Scientist Intern - Physics Models | London, UK, Île-de-France, France, Amsterdam, Netherlands, Linz, Austria, Munich, Germany | N/A | 2026-11-24 | 21 | simplify-2026 |
 | [Camping World](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088) | AI Intern | Chicago, IL, Lincolnshire, IL | Summer 2027 | 2026-11-24 | 21 | simplify-2026 |
-| [Carpenter Technology](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047) | Business Continuity Data Analyst & Reporting Intern | Reading, PA | Summer 2027 | 2026-11-24 | 21 | simplify-2026 |
 | [ASML](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833) | Data Analyst Intern | San Jose, CA | Summer 2027 | 2026-11-24 | 21 | simplify-2026 |
 | [First PREMIER Bank](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Marketing-Analytics-Internship_R-568-1) | Marketing Analytics Intern | Sioux Falls, SD | N/A | 2026-11-24 | 21 | simplify-2026 |
 | [United Parcel Service](https://hcmportal.wd5.myworkdayjobs.com/en-US/Search/job/US---UPS-CORPORATE-OFFICES-GACOR/XMLNAME-2027-Americas-Region-Industrial-Engineering-Spring-Intern_R26043805) | Industrial Engineering Intern | United States | Spring 2027 | 2026-11-24 | 21 | simplify-2026 |
@@ -1282,7 +1281,6 @@
 | [L3Harris Technologies](https://jobs.l3harris.com/job/Tulsa-Image-Processing-Engineer-Intern-OK-74115/1412926700/?ats=successfactors) | Image Processing Engineer Intern | Tulsa, OK | Winter 2026 | 2026-10-01 | 75 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Cambridge Consultants](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995823101) | PhD Robotics Engineering Intern | United Kingdom | Winter 2027 | 2026-10-01 | 75 | simplify-2026 |
 | [FM Global](https://careers.fm.com/jobs/2143?icims=1&lang=en-us) | Underwriting Systems & Analytics Intern | Johnston, RI | Spring 2027 | 2026-10-01 | 75 | simplify-2026 |
-| [New York ISO](https://job-boards.greenhouse.io/nyisointernships/jobs/5236684007) | Market Mitigation & Analysis Intern | Rensselaer, NY | Summer 2026 | 2026-10-01 | 75 | simplify-2026 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557021663) | Research Intern - Quantum Algorithms | Redmond, WA | Summer 2026 | 2026-10-01 | 75 | simplify-2026 |
 | [General Motors](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicle--Simulation_JR-202621508) | AI/ML Engineer Intern - Autonomous Vehicle: Simulation | Sunnyvale, CA | Summer 2027 | 2026-10-01 | 75 | simplify-2026 |
 | [General Motors](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicles--Simulation--PhD-_JR-202621511) | AI/ML Engineer Intern - Autonomous Vehicles: Simulation | Sunnyvale, CA | Summer 2027 | 2026-10-01 | 75 | simplify-2026 |

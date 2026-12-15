@@ -1,5 +1,26 @@
 [
   {
+    "date_updated": 1797345496,
+    "url": "https://go.vansh.nyc/21i",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Innovative Defense Technologies",
+    "title": "IT Security Engineer Intern",
+    "source": "vanshb03",
+    "id": "79725656-0403-46ee-80fb-5aa63a776e79",
+    "date_posted": 1797216005,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1797332883,
     "url": "https://go.vansh.nyc/21e",
     "locations": [
@@ -15015,7 +15036,7 @@
     "company_name": "Johnson Controls",
     "id": "aafa0877-37da-4e61-aae8-7c27a11f8f83",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -42666,7 +42687,7 @@
     "company_name": "Engelhart",
     "id": "2934ddc8-7aba-45e4-a893-11655358fe29",
     "title": "AI & Agentic Platform Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -52899,7 +52920,7 @@
     "company_name": "Carpenter Technology",
     "id": "74c2343c-e85c-4478-a5ff-027869c23b0d",
     "title": "Business Continuity Data Analyst & Reporting Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -115653,7 +115674,7 @@
     "company_name": "Zoetis Services",
     "id": "8d56b883-ad20-4375-bb8e-bc6f1460e609",
     "title": "AI Assistant Development Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -153434,7 +153455,7 @@
     "company_name": "New York ISO",
     "id": "a44afb95-ee20-423c-be43-f22e3bffb5de",
     "title": "Market Mitigation & Analysis Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],
@@ -203632,7 +203653,7 @@
     "company_name": "Leonardo",
     "id": "3b980755-8a95-43af-a208-b5bb7cdd90bc",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -238015,7 +238036,7 @@
     "company_name": "Navy Federal",
     "id": "5773dae6-6dd2-413f-bc6c-434b5835a11f",
     "title": "Summer Associate Internship - Technical Product Analyst",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
