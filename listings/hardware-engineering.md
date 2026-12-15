@@ -1,4 +1,4 @@
-# Hardware Engineering (869)
+# Hardware Engineering (870)
 
 [← back to index](../README.md)
 
@@ -197,6 +197,7 @@
 | [Fermilab](https://fermilab.wd5.myworkdayjobs.com/FermilabCareers/job/Batavia/ASIC-Design-Associate_R_009924) | ASIC Design Associate Intern | Batavia, IL | N/A | 2026-11-24 | 21 | simplify-2026 |
 | [Legrand](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) | Electrical Engineer Intern | Canonsburg, PA | Summer 2027 | 2026-11-23 | 22 | simplify-2026 |
 | [Seasats](https://seasats.breezy.hr/p/58eb0549bc6d/apply) | Electronics Engineering Intern | San Diego, CA | Winter 2027 | 2026-11-23 | 22 | simplify-2026 |
+| [Workstream](https://job-boards.greenhouse.io/workstream/jobs/6268345004) | Wearable Devices Engineer Intern | SF | N/A | 2026-11-23 | 22 | simplify-2026 |
 | [L3Harris Technologies](https://jobs.l3harris.com/job/Greenville-(DoD-SkillBridge),-Specialist,-IntegrationTest-Engineering-TX-75402/1452921700/?ats=successfactors) | Specialist, Integration/Test Engineering Intern | Greenville, TX | N/A | 2026-11-23 | 22 | simplify-2026 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Analog-Design-Intern_2604621) | Analog Design Intern | Ottawa, ON, Canada | Fall 2027, Summer 2028 | 2026-11-23 | 22 | simplify-2026 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Irvine-CA/AMS-CAD-Engineer-Intern_2604571) | AMS CAD Engineer Intern | Irvine, CA | N/A | 2026-11-23 | 22 | simplify-2026 |
@@ -257,6 +258,7 @@
 | [Texas Instruments](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319) | Analog IC Design Engineer Intern - AI/ML | Dallas, TX | N/A | 2026-11-17 | 28 | simplify-2026 |
 | [Deeplocal](https://job-boards.greenhouse.io/deeplocal/jobs/8395842) | Engineering Intern | Pittsburgh, PA | Summer 2027 | 2026-11-17 | 28 | simplify-2026 |
 | [Rivian](https://careers.rivian.com/jobs/36514?icims=1&lang=en-us) | ADAS HW Systems Validation Intern - ADAS HW Systems Validation | Champaign, IL | Spring 2027 | 2026-11-17 | 28 | simplify-2026 |
+| [Canyon AeroConnect](https://canyonaeroconnect.bamboohr.com/careers/175/) | Electronics Service Technician Intern - Electronics | Prescott, AZ | N/A | 2026-11-17 | 28 | simplify-2026 |
 | [Canyon AeroConnect](https://canyonaeroconnect.bamboohr.com/careers/165/) | Electrical Engineer Intern | Prescott, AZ | N/A | 2026-11-17 | 28 | simplify-2026 |
 | [Canyon AeroConnect](https://canyonaeroconnect.bamboohr.com/careers/166/) | Test Engineer Intern | Prescott, AZ | N/A | 2026-11-17 | 28 | simplify-2026 |
 | [ASML](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Optical-Engineering--Non-Product-Metrology_J-00355369) | Optical Engineering Intern - Non Product Metrology | San Diego, CA | Summer 2027 | 2026-11-17 | 28 | simplify-2026 |
@@ -713,7 +715,6 @@
 | [Western Digital](https://jobs.smartrecruiters.com/WesternDigital/744000149106240) | Channel Integration Engineer Co-op | Rochester, MN | Summer 2027, Fall 2027 | 2026-09-11 | 95 | simplify-2026 |
 | [Garmin](https://careers.garmin.com/jobs/20135?icims=1) | Software Engineer Intern | Tulsa, OK | Summer 2027 | 2026-09-11 | 95 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Bedrock Robotics](https://jobs.ashbyhq.com/bedrock-robotics/949feb1b-c60f-43c5-94de-7dd9cd70ba4a/application?embed=true) | Hardware Engineer Intern | SF | Summer 2027 | 2026-09-11 | 95 | simplify-2026 |
-| [Draper](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Co-Op--Spring-2027-_JR002882) | Systems Engineering Co-op - Spring 2027 | Cambridge, MA | Spring 2027 | 2026-09-11 | 95 | simplify-2026 |
 | [Bedrock Robotics](https://jobs.ashbyhq.com/bedrock-robotics/d7da851b-55c2-45d4-bf8b-aa879282f25c/application?embed=true) | Sensor Systems Engineer Intern | SF | Summer 2027 | 2026-09-10 | 96 | simplify-2026 |
 | [Garmin](https://careers.garmin.com/jobs/20131?icims=1) | Software Engineer Intern | Cary, NC | Summer 2027 | 2026-09-10 | 96 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Skyworks](https://careers.skyworksinc.com/job/San-Jose-RF-Module-Design-SummerFall-Co-Op-(June-Dec-'27)-CA-95134/1428432300/?ats=successfactors) | RF Module Design Co-op | United States | Summer 2027 | 2026-09-10 | 96 | simplify-2026 |

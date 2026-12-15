@@ -1,5 +1,50 @@
 [
   {
+    "date_updated": 1797332883,
+    "url": "https://go.vansh.nyc/21e",
+    "locations": [
+      "Austin, TX"
+    ],
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": true,
+    "company_name": "Ericsson",
+    "title": "Verification Intern",
+    "source": "vanshb03",
+    "id": "b8e0612a-276e-404a-bca2-bfa86bb2f657",
+    "date_posted": 1797285122,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Canyon AeroConnect",
+    "id": "75831707-c748-4e1f-97d3-7f91a9f9ec02",
+    "title": "Electronics Service Technician Intern - Electronics",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797329019,
+    "date_posted": 1794912345,
+    "url": "https://canyonaeroconnect.bamboohr.com/careers/175/",
+    "locations": [
+      "Prescott, AZ"
+    ],
+    "company_url": "https://simplify.jobs/c/Canyon-AeroConnect",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "source": "Simplify",
     "category": "Software",
     "company_name": "Judi Health",
@@ -24,27 +69,6 @@
     ],
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1797325725,
-    "url": "https://go.vansh.nyc/21d",
-    "locations": [
-      "United States"
-    ],
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": true,
-    "company_name": "Johns Hopkins Applied Physics Laboratory",
-    "title": "Software Development Intern, Multi-Mission Planning Development",
-    "source": "vanshb03",
-    "id": "d66346d3-799a-4e8a-80ac-06fdead147cb",
-    "date_posted": 1797067901,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -1944,7 +1968,7 @@
     "company_name": "Bank of Montreal",
     "id": "93fbf63b-568a-41e7-8be0-16ddb979c0a9",
     "title": "MFE Summer Associate Intern - Global Markets",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -20051,7 +20075,7 @@
     "company_name": "T-Mobile",
     "id": "918eeed3-726a-4b94-9ff7-6bf65eae0840",
     "title": "Product Owner Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -68173,7 +68197,7 @@
     "company_name": "Workstream",
     "id": "be2051f8-a2d6-43b6-b1fb-1c07cd506c24",
     "title": "Wearable Devices Engineer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -84493,7 +84517,7 @@
     "company_name": "Toyota Research Institute",
     "id": "d9d64ad1-bfcf-465d-90e1-bad73dcb61da",
     "title": "Robotics Intern - Prototyping and Robotics Operations",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -263518,7 +263542,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -274762,7 +274786,7 @@
     "company_name": "Smith+Nephew",
     "id": "e89448c1-21ee-450a-85e8-84ad429d6f3e",
     "title": "Robotics Software Engineer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -290649,7 +290673,7 @@
     "company_name": "Draper",
     "id": "54015f6b-c5f8-4381-97e0-d1d98f7f69e0",
     "title": "Systems Engineering Co-op - Spring 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -330960,7 +330984,7 @@
     "company_name": "Shure",
     "id": "feb14d7c-0983-4d3c-84e7-6384ed0ae783",
     "title": "Web Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -332395,7 +332419,7 @@
     "company_name": "Booz Allen",
     "id": "6aedf2d9-49ab-471f-8cb3-45c3813875b0",
     "title": "Systems Engineer Intern - University - 2027 Summer Games",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -394104,7 +394128,7 @@
     "company_name": "TikTok",
     "id": "04b480ff-ebb0-42e4-b8b2-91fc9a145fe2",
     "title": "Research Scientist Intern - Monetization Technology - Business Integrity",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],

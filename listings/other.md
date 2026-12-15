@@ -12,6 +12,7 @@
 | [Toll Brothers](https://go.vansh.nyc/20g) | Applied AI Engineering Intern | Fort Washington, PA |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Toll Brothers](https://go.vansh.nyc/20h) | Software Engineering Intern | Fort Washington, PA |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Salesforce](https://go.vansh.nyc/209) | AI Builder Intern | New York, NY |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Ericsson](https://go.vansh.nyc/21e) | Verification Intern | Austin, TX |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Panasonic North America](https://go.vansh.nyc/20D) | Data Analytics Internal Audit Intern | Newark, NJ |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Lockheed Martin](https://go.vansh.nyc/208) | Classified Cyber Security Intern | Grand Prairie, TX |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Capital One](https://go.vansh.nyc/201) | Backend Software Engineer Intern, Customer Acquisitions App Experience | Toronto, Canada |  | 2026-12-14 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -55,7 +56,6 @@
 | [Vizo Financial Corporate Credit Union](https://go.vansh.nyc/1Zt) | Software Development Intern | Middletown, PA, Remote, United States |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Passive Logic](https://go.vansh.nyc/1Zs) | Embedded System Engineer Intern, Wireless Product | Holladay, UT |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Medical Associates](https://go.vansh.nyc/1Zr) | IT Cybersecurity Intern | Dubuque, IA |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
-| [Johns Hopkins Applied Physics Laboratory](https://go.vansh.nyc/21d) | Software Development Intern, Multi-Mission Planning Development | United States |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Schneider Electric](https://go.vansh.nyc/1YU) | Security Analyst Intern | Victoria, Canada |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
 | [WITF](https://go.vansh.nyc/1Zq) | Data Analytics Intern | Harrisburg, PA |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Tarrant Regional Water District](https://go.vansh.nyc/1Z0) | Cyber Security Student Assistant Intern | Fort Worth, TX |  | 2026-12-12 | 3 | vanshb03-2026, vanshb03-2027 |
