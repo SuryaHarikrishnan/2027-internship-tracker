@@ -8,7 +8,7 @@ Ranked by freshness + company tier + role category.
 
 | # | Company | Role | Location | Terms | Date Posted | Apply |
 |---|---|---|---|---|---|---|
-| 1 | **NVIDIA** | Applied Physics ML Research Intern - Summer 2027 | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-15 (1d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239) |
+| 1 | **NVIDIA** | Industrial Automation and Simulation Intern, Omniverse Product Management | Canada, Santa Clara, CA, United States |  | 2026-12-15 (1d ago) | [Apply](https://go.vansh.nyc/22b) |
 | 2 | **Meta** | Optical Engineer Intern - Display Systems Engineering | Redmond, WA | N/A | 2026-12-15 (1d ago) | [Apply](https://www.metacareers.com/jobs/1468763265366666) |
 | 3 | **Microsoft** | Research Intern - AI GPU Optimization for Inference | Redmond, WA | N/A | 2026-12-15 (1d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138831) |
 | 4 | **Tesla** | Software Engineer Intern - SI Infrastructure | Palo Alto, CA | Summer 2027 | 2026-12-15 (1d ago) | [Apply](https://www.tesla.com/careers/search/job/293013) |
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (46d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-16 01:38 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-16 03:58 UTC — rankings update with each refresh. See [README](README.md) for all listings.*

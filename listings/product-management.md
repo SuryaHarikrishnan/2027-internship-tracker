@@ -1,4 +1,4 @@
-# Product Management (263)
+# Product Management (264)
 
 [← back to index](../README.md)
 
@@ -7,6 +7,7 @@
 | [Oscar Health](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | Technical Product Manager Intern | NYC | N/A | 2026-12-15 | 1 | simplify-2026 |
 | [Akamai Technologies](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | Product Management Intern | Remote in USA | Summer 2027 | 2026-12-15 | 1 | simplify-2026 |
 | [Carnival Corporation](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) | Ecommerce Product Intern | Fort Lauderdale, FL | Summer 2027 | 2026-12-15 | 1 | simplify-2026 |
+| [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | Industrial Automation and Simulation Intern - Omniverse Product Management | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-15 | 1 | simplify-2026 |
 | [QTS](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713) | Associate Product Owner Intern | Duluth, GA | Summer 2027 | 2026-12-15 | 1 | simplify-2026 |
 | [Samsung](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) | Product Management Intern | Plano, TX | N/A | 2026-12-15 | 1 | simplify-2026 |
 | [GE Vernova](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) | Product Management Leadership Program Intern | Schenectady, NY | Summer 2027 | 2026-12-15 | 1 | simplify-2026 |
@@ -123,11 +124,11 @@
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726452006) | Product Development Co-op | Needham, MA | Spring 2027 | 2026-11-04 | 42 | simplify-2026 |
 | [Tesla](https://www.tesla.com/careers/search/job/288805) | Product Management Intern - Product Management - Megapack Services 3 | Palo Alto, CA | Winter 2027, Spring 2027 | 2026-11-04 | 42 | simplify-2026 |
 | [USAFacts](https://job-boards.greenhouse.io/usafacts/jobs/4478239009) | AI Product Intern | Bellevue, WA | Summer 2026 | 2026-11-03 | 43 | simplify-2026 |
+| [ParetoHealth](https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725351006) | Product Manager Intern | Philadelphia, PA | Summer 2027 | 2026-11-02 | 44 | simplify-2026 |
 | [ODL](https://odl.wd5.myworkdayjobs.com/odl/job/Zeeland-MI/Corporate-Product-Management-Intern_R004251) | Corporate Product Management Intern | Zeeland, MI | N/A | 2026-11-02 | 44 | simplify-2026 |
 | [Signify](https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Aurora/Product-Management-Intern--Cooper-Lighting-Solutions---Spring-2027_366897) | Product Manager Intern | Aurora, CO | Spring 2027 | 2026-10-30 | 47 | simplify-2026 |
 | [Teamworks](https://jobs.ashbyhq.com/teamworks/13cc2066-5dfe-45ec-8064-3d7a20d9fc06/application?embed=true) | Product Management MBA Intern | Remote in USA | N/A | 2026-10-30 | 47 | simplify-2026 |
 | [Snowflake](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application?embed=true) | Product Management Intern | Menlo Park, CA | Summer 2027 | 2026-10-30 | 47 | simplify-2026 |
-| [HP Inc.](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Product-Management-Intern_UNI4358) | Product Management Intern | Spring, TX | Summer 2026 | 2026-10-30 | 47 | simplify-2026 |
 | [Dell Technologies](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297775) | Product Management MBA Intern | Santa Clara, CA, Round Rock, TX, Hopkinton, MA | N/A | 2026-10-29 | 48 | simplify-2026 |
 | [Cloudflare](https://boards.greenhouse.io/cloudflare/jobs/8328914) | Product Manager Intern | London, UK | Summer 2027 | 2026-10-29 | 48 | simplify-2026 |
 | [Cloudflare](https://boards.greenhouse.io/cloudflare/jobs/8274790) | Product Manager Intern | Austin, TX | Summer 2027 | 2026-10-29 | 48 | simplify-2026 |

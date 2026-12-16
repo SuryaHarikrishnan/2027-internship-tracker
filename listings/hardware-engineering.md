@@ -1,10 +1,12 @@
-# Hardware Engineering (875)
+# Hardware Engineering (876)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Ambiq](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) | Validation Intern | Austin, TX | N/A | 2026-12-16 | 0 | simplify-2026 |
 | [onsemi](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) | Semiconductor Device Engineering Intern | Scottsdale, AZ | Summer 2027 | 2026-12-16 | 0 | simplify-2026 |
+| [Collaborative Robotics](https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true) | Software Engineer Intern - Autonomy | Santa Clara, CA | Summer 2027 | 2026-12-16 | 0 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/1468763265366666) | Optical Engineer Intern - Display Systems Engineering | Redmond, WA | N/A | 2026-12-15 | 1 | simplify-2026 |
 | [nLIGHT](https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false) | Electrical Engineering Intern | Camas, WA | Summer 2027 | 2026-12-15 | 1 | simplify-2026 |
 | [Nokia](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616) | TRX Engineer Co-op | Dallas, TX | Winter 2027 | 2026-12-15 | 1 | simplify-2026 |
@@ -733,7 +735,6 @@
 | [L3Harris Technologies](https://jobs.l3harris.com/job/Rochester-Software-Engineer-Intern-NY-14623/1428440700/?ats=successfactors) | Software Engineer Intern | Rochester, NY | Winter 2026 | 2026-09-10 | 97 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [L3Harris Technologies](https://jobs.l3harris.com/job/Salt-Lake-City-Software-Engineering-Intern-UT-84116/1428457700/?ats=successfactors) | Software Engineer Intern | Salt Lake City, UT | Winter 2026 | 2026-09-10 | 97 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [L3Harris Technologies](https://jobs.l3harris.com/job/Carlsbad-IntegrationTest-Engineering-Intern-CA-92009/1428455100/?ats=successfactors) | Integration/Test Engineer Intern | Carlsbad, CA | N/A | 2026-09-10 | 97 | simplify-2026 |
-| [L3Harris Technologies](https://jobs.l3harris.com/job/Forest-Systems-Engineering-Intern-VA-24551/1428448300/?ats=successfactors) | Systems Engineering Intern | Forest, VA | N/A | 2026-09-10 | 97 | simplify-2026 |
 | [L3Harris Technologies](https://jobs.l3harris.com/job/Lynchburg-Software-Engineer-Intern-VA-24501-6952/1428447700/?ats=successfactors) | Software Engineer Intern - Software Engineering | Lynchburg, VA | Winter 2026 | 2026-09-10 | 97 | simplify-2026 |
 | [L3Harris Technologies](https://jobs.l3harris.com/job/San-Diego-Software-Engineering-Intern-CA-92123/1428452400/?ats=successfactors) | Software Engineer Intern | San Diego, CA | Winter 2026 | 2026-09-10 | 97 | simplify-2026 |
 | [L3Harris Technologies](https://jobs.l3harris.com/job/Bristol-Software-Engineering-Intern-PA-19007/1428452600/?ats=successfactors) | Software Engineer Intern | Bristol, PA | Winter 2026 | 2026-09-10 | 97 | simplify-2026 |
