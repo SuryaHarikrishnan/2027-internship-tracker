@@ -13,16 +13,16 @@ Ranked by freshness + company tier + role category.
 | 3 | **Microsoft** | Research Intern - AI GPU Optimization for Inference | Redmond, WA | N/A | 2026-12-15 (1d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138831) |
 | 4 | **Tesla** | Software Engineer Intern - SI Infrastructure | Palo Alto, CA | Summer 2027 | 2026-12-15 (1d ago) | [Apply](https://www.tesla.com/careers/search/job/293013) |
 | 5 | **Salesforce** | AI Builder Intern | NYC | Summer 2027 | 2026-12-14 (2d ago) | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) |
-| 6 | **Intel** | CPU Physical Design Engineer Intern | Austin, TX, Santa Clara, CA | N/A | 2026-12-16 (0d ago) | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Texas-Austin/CPU-Physical-Design-Engineering-Intern_JR0287135) |
-| 7 | **Lockheed Martin** | Data Engineer Intern | Two Buttes, CO |  | 2026-12-15 (1d ago) | [Apply](https://go.vansh.nyc/22C) |
-| 8 | **HUD** | Research Engineer Intern | San Francisco, CA |  | 2026-12-16 (0d ago) | [Apply](https://go.vansh.nyc/22y) |
-| 9 | **AbbVie** | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL | Summer 2027 | 2026-12-15 (1d ago) | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) |
-| 10 | **Samsung** | Product Management Intern | Plano, TX | N/A | 2026-12-15 (1d ago) | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) |
-| 11 | **CrowdStrike** | Rev Ops Launch Intern - Summer 2027 | Sunnyvale, CA | Summer 2027 | 2026-12-15 (1d ago) | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625) |
-| 12 | **Bloomberg** | Digital Technology Solutions Level 6 Apprentice - Software Engineering | London, UK | Fall 2027 | 2026-12-15 (1d ago) | [Apply](https://bloomberg.avature.net/careers/JobDetail/46587) |
-| 13 | **Siemens** | Graduate Research and Software Development Intern - Ops-Sw | Livonia, MI | Summer 2027 | 2026-12-15 (1d ago) | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/533027) |
-| 14 | **Asana** | Software Engineer Intern | Vancouver, BC, Canada | Summer 2027 | 2026-12-10 (6d ago) | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
-| 15 | **Amazon** | Software Development Engineer Intern | Edinburgh, UK | Winter 2027, Spring 2027, Summer 2027, Fall 2027 | 2026-12-11 (5d ago) | [Apply](https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) |
+| 6 | **TikTok** | Software Engineer Intern, Video-on-Demand Algorithm | San Jose, CA |  | 2026-12-16 (0d ago) | [Apply](https://go.vansh.nyc/22F) |
+| 7 | **Intel** | CPU Physical Design Engineer Intern | Austin, TX, Santa Clara, CA | N/A | 2026-12-16 (0d ago) | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Texas-Austin/CPU-Physical-Design-Engineering-Intern_JR0287135) |
+| 8 | **Lockheed Martin** | Data Engineer Intern | Remote, United States |  | 2026-12-15 (1d ago) | [Apply](https://go.vansh.nyc/22J) |
+| 9 | **HUD** | Research Engineer Intern | San Francisco, CA |  | 2026-12-16 (0d ago) | [Apply](https://go.vansh.nyc/22y) |
+| 10 | **AbbVie** | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL | Summer 2027 | 2026-12-15 (1d ago) | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) |
+| 11 | **Samsung** | Product Management Intern | Plano, TX | N/A | 2026-12-15 (1d ago) | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) |
+| 12 | **CrowdStrike** | Rev Ops Launch Intern - Summer 2027 | Sunnyvale, CA | Summer 2027 | 2026-12-15 (1d ago) | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625) |
+| 13 | **Bloomberg** | Digital Technology Solutions Level 6 Apprentice - Software Engineering | London, UK | Fall 2027 | 2026-12-15 (1d ago) | [Apply](https://bloomberg.avature.net/careers/JobDetail/46587) |
+| 14 | **Siemens** | Graduate Research and Software Development Intern - Ops-Sw | Livonia, MI | Summer 2027 | 2026-12-15 (1d ago) | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/533027) |
+| 15 | **Asana** | Software Engineer Intern | Vancouver, BC, Canada | Summer 2027 | 2026-12-10 (6d ago) | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
 
 ## 🚀 Top 5 Startups — YC-backed, actively hiring
 
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA |  | 2026-10-31 (46d ago) | [Apply](https://go.vansh.nyc/13m) |
 
 ---
-*Generated 2026-12-16 16:20 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-16 19:11 UTC — rankings update with each refresh. See [README](README.md) for all listings.*

@@ -1,4 +1,4 @@
-# Hardware Engineering (880)
+# Hardware Engineering (878)
 
 [← back to index](../README.md)
 
@@ -42,7 +42,6 @@
 | [DMC Engineering](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008) | Test Systems Engineer Intern | Seattle, WA | Summer 2027 | 2026-12-14 | 2 | simplify-2026 |
 | [Keysight Technologies](https://jobs.keysight.com/jobs/61623?icims=1&lang=en-us) | R&D Hardware Engineering Intern | Santa Clara, CA | N/A | 2026-12-14 | 2 | simplify-2026 |
 | [Figure](https://job-boards.greenhouse.io/figureai/jobs/4736285006) | Systems Integration Engineer Intern | San Jose, CA | Winter 2027 | 2026-12-14 | 2 | simplify-2026 |
-| [Xscape Photonics](https://www.xscapephotonics.com/join-us?gh_jid=4551491009) | Firmware Development Intern | Santa Clara, CA | N/A | 2026-12-14 | 2 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Analog Devices](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Digital-Design-Engineering-Intern_R267109) | Digital Design Intern | United Kingdom | N/A | 2026-12-14 | 2 | simplify-2026 |
 | [Analog Devices](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Design-Verification-Engineering-Intern_R267107) | Design Verification Engineer Intern | United Kingdom | N/A | 2026-12-14 | 2 | simplify-2026 |
 | [General Dynamics Mission Systems](https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false) | Digital Engineering Intern | Canonsburg, PA | Summer 2027 | 2026-12-14 | 2 | simplify-2026 |
@@ -377,7 +376,6 @@
 | [RTX](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Systems-Engineering-Spring-2027-Co-op--Richardson--TX--Onsite-_01886216) | Systems Engineering Co-op | Richardson, TX | Spring 2027 | 2026-11-05 | 41 | simplify-2026 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844) | Optical Systems Student Engineer Intern | Milpitas, CA | N/A | 2026-11-05 | 41 | simplify-2026 |
 | [Metalenz](https://jobs.ashbyhq.com/metalenz/ecc0e9f9-e83e-4d72-abff-0bf6651850d4/application?embed=true) | Optical Metrology Intern | Boston, MA | Summer 2027 | 2026-11-05 | 41 | simplify-2026 |
-| [Keysight Technologies](https://jobs.keysight.com/jobs/55153?icims=1) | R&D DSP/FPGA Design Automation Intern | Santa Rosa, CA | N/A | 2026-11-04 | 42 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Skyworks](https://careers.skyworksinc.com/job/Andover-RF-Design-Automation-&-Validation-SummerFall-Co-Op-(June-Dec-'27)-MA-01810/1447657600/?ats=successfactors) | RF Design Automation & Validation Co-op | Andover, MA | Summer 2027, Fall 2027 | 2026-11-04 | 42 | simplify-2026 |
 | [Bosch Home Comfort](https://jobs.smartrecruiters.com/BoschGroup/744000159649749) | Project Management / Test Engineer Intern | Plymouth, MI | N/A | 2026-11-04 | 42 | simplify-2026 |
 | [Draper](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Optics-Physics-Sensor-Engineering-Intern--Summer-2027-_JR003094) | Optics-Physics Sensor Engineer Intern | Cambridge, MA | Summer 2027 | 2026-11-04 | 42 | simplify-2026 |

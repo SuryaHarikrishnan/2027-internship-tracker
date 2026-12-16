@@ -1,5 +1,219 @@
 [
   {
+    "date_updated": 1797446435,
+    "url": "https://go.vansh.nyc/1Rp",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Podium Automation",
+    "title": "Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "9707d0c6-83e0-4281-9da1-7fd48ca5bc83",
+    "date_posted": 1796256000,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797446435,
+    "url": "https://go.vansh.nyc/1UL",
+    "locations": [
+      "Carlsbad, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "ViaSat",
+    "title": "Cybersecurity Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "8c230c25-a9e1-4f29-b5cb-c6ed0c53ef58",
+    "date_posted": 1796702451,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797446435,
+    "url": "https://go.vansh.nyc/1Vj",
+    "locations": [
+      "San Jose, CA",
+      "Carlsbad, CA",
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "ViaSat",
+    "title": "Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "1f5495d6-0c65-4563-9cc4-9b3fd5e4f1b4",
+    "date_posted": 1796765580,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797446351,
+    "url": "https://go.vansh.nyc/22J",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Lockheed Martin",
+    "title": "Data Engineer Intern",
+    "source": "vanshb03",
+    "id": "2078e299-42c6-4c14-857a-186be86d0a3f",
+    "date_posted": 1797345977,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797444328,
+    "url": "https://go.vansh.nyc/22I",
+    "locations": [
+      "Beavercreek, OH"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": true,
+    "company_name": "Riverside Research",
+    "title": "Cyber Scientist Intern",
+    "source": "vanshb03",
+    "id": "c1f4414a-bf6c-4f0d-a986-0d79dededdfa",
+    "date_posted": 1797379200,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797442838,
+    "url": "https://go.vansh.nyc/21p",
+    "locations": [
+      "Jacksonville, FL"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Nemours",
+    "title": "Information Security Intern",
+    "source": "vanshb03",
+    "id": "67956c06-cdd2-4833-8b7c-9e33877b5080",
+    "date_posted": 1797292800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797442620,
+    "url": "https://go.vansh.nyc/22H",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": true,
+    "company_name": "Nightwing",
+    "title": "Software Developer Co-op",
+    "source": "vanshb03",
+    "id": "cbe5a2a2-b210-4f33-b4dd-e0f73ae35b92",
+    "date_posted": 1797440640,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797439235,
+    "url": "https://go.vansh.nyc/GD",
+    "locations": [
+      "Waterloo, Canada",
+      "Ottawa, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Magnet Forensics",
+    "title": "Software Developer Co-op",
+    "source": "vanshb03",
+    "id": "0769ef6f-140e-41c3-a011-c5cceddfe635",
+    "date_posted": 1791594595,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797439169,
+    "url": "https://go.vansh.nyc/22E",
+    "locations": [
+      "Allentown, PA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "B. Braun Group",
+    "title": "Software Engineering Intern, Active Devices Pump",
+    "source": "vanshb03",
+    "id": "4a82ca79-3125-4628-91d8-78784a6aab29",
+    "date_posted": 1797402597,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797439169,
+    "url": "https://go.vansh.nyc/22F",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "TikTok",
+    "title": "Software Engineer Intern, Video-on-Demand Algorithm",
+    "source": "vanshb03",
+    "id": "37a41c01-321b-4ca9-9043-37fc21813e42",
+    "date_posted": 1797439049,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1797437497,
     "url": "https://go.vansh.nyc/1XE",
     "locations": [
@@ -24,7 +238,7 @@
     "date_updated": 1797437426,
     "url": "https://go.vansh.nyc/22C",
     "locations": [
-      "Two Buttes, CO"
+      "Colorado Springs, CO"
     ],
     "sponsorship": "Other",
     "active": true,
@@ -37,6 +251,34 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Arthrex",
+    "id": "452ac267-74ff-4744-b436-9697adac9e2b",
+    "title": "3D Application Developer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797437351,
+    "date_posted": 1797437253,
+    "url": "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors",
+    "locations": [
+      "Naples, FL"
+    ],
+    "company_url": "https://simplify.jobs/c/Arthrex",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
       "vanshb03-2026",
       "vanshb03-2027"
     ]
@@ -3847,27 +4089,6 @@
   },
   {
     "date_updated": 1797354496,
-    "url": "https://go.vansh.nyc/21p",
-    "locations": [
-      "Jacksonville, FL"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Nemours",
-    "title": "Information Security Intern",
-    "source": "vanshb03",
-    "id": "67956c06-cdd2-4833-8b7c-9e33877b5080",
-    "date_posted": 1797292800,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1797354496,
     "url": "https://go.vansh.nyc/21q",
     "locations": [
       "Aiken, SC"
@@ -6372,7 +6593,7 @@
     "company_name": "Crocs",
     "id": "3f8e24b6-587a-426e-b009-62779ddbf3be",
     "title": "Business Intelligence Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -7573,7 +7794,7 @@
     "company_name": "Xscape Photonics",
     "id": "27733f15-412c-424d-8939-b4d23438c6d4",
     "title": "Firmware Development Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -24636,29 +24857,6 @@
     ]
   },
   {
-    "date_updated": 1796772998,
-    "url": "https://go.vansh.nyc/1Vj",
-    "locations": [
-      "San Jose, CA",
-      "Carlsbad, CA",
-      "New York, NY"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "ViaSat",
-    "title": "Software Engineer Intern",
-    "source": "vanshb03",
-    "id": "1f5495d6-0c65-4563-9cc4-9b3fd5e4f1b4",
-    "date_posted": 1796765580,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "Hardware",
     "company_name": "Scout AI",
@@ -26988,27 +27186,6 @@
     "source": "vanshb03",
     "id": "de4d7d37-8517-4ec2-815b-dda53fef8f97",
     "date_posted": 1796601600,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1796702543,
-    "url": "https://go.vansh.nyc/1UL",
-    "locations": [
-      "Carlsbad, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "ViaSat",
-    "title": "Cybersecurity Software Engineer Intern",
-    "source": "vanshb03",
-    "id": "8c230c25-a9e1-4f29-b5cb-c6ed0c53ef58",
-    "date_posted": 1796702451,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -39368,27 +39545,6 @@
     ]
   },
   {
-    "date_updated": 1796314110,
-    "url": "https://go.vansh.nyc/1Rp",
-    "locations": [
-      "New York, NY"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Podium Automation",
-    "title": "Software Engineer Intern",
-    "source": "vanshb03",
-    "id": "9707d0c6-83e0-4281-9da1-7fd48ca5bc83",
-    "date_posted": 1796256000,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "Software",
     "company_name": "Northrop Grumman",
@@ -44280,7 +44436,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -135442,7 +135600,7 @@
     "company_name": "Keysight Technologies",
     "id": "e1ad677a-d83e-4d6d-95ba-90e99410ce44",
     "title": "R&D DSP/FPGA Design Automation Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -170899,7 +171057,7 @@
     "company_name": "JP Morgan Chase",
     "id": "28d0195c-1d74-4ea8-af4b-8d6f20cb117c",
     "title": "Machine Learning Center of Excellence Summer Associate Intern - Time Series and Reinforcement Learning - Tsrl",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -181366,28 +181524,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793015500,
-    "url": "https://go.vansh.nyc/GD",
-    "locations": [
-      "Waterloo, Canada",
-      "Ottawa, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Magnet Forensics",
-    "title": "Software Developer Co-op",
-    "source": "vanshb03",
-    "id": "0769ef6f-140e-41c3-a011-c5cceddfe635",
-    "date_posted": 1791594595,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Winter",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
@@ -218423,7 +218559,7 @@
     "company_name": "KLA",
     "id": "5641eed2-7dd2-4dc6-8834-2db9066a87f3",
     "title": "AI Engineer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -261377,7 +261513,7 @@
     "company_name": "Ramp",
     "id": "f0d9dc74-c470-46ea-ab22-7301f693cf34",
     "title": "iOS Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -261983,7 +262119,7 @@
     "company_name": "Franklin Electric",
     "id": "d71cc21f-dabe-4071-b07e-81c42007e03e",
     "title": "Global Business Strategy Development Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -305848,7 +305984,7 @@
     "company_name": "Saronic",
     "id": "36ded0a7-bb49-4395-ad3a-32a1fa86b8b2",
     "title": "Forward Deployed Engineer Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -362453,7 +362589,7 @@
     "company_name": "Meridian Partners",
     "id": "bc77c289-ab13-4062-adf6-da8e0aa72034",
     "title": "Machine Learning Engineer Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -423203,7 +423339,7 @@
     "company_name": "Arrowstreet Capital",
     "id": "cee814d5-6814-4bea-b567-0b0b7460e127",
     "title": "Quantitative Developer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
