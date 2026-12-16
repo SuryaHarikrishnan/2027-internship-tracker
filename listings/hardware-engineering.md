@@ -1,4 +1,4 @@
-# Hardware Engineering (874)
+# Hardware Engineering (873)
 
 [← back to index](../README.md)
 
@@ -99,7 +99,6 @@
 | [Microchip Technology](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Whiteley/Student-Engineering-Intern--12-Month-Placement----Summer-2027-Start_R5084-26) | Student Engineering Intern | Whiteley, UK | Summer 2027 | 2026-12-09 | 7 | simplify-2026 |
 | [Tesla](https://www.tesla.com/careers/search/job/291573) | Systems Architecture Engineer Intern - LV Architecture | Palo Alto, CA | Summer 2027 | 2026-12-08 | 8 | simplify-2026 |
 | [Tesla](https://www.tesla.com/careers/search/job/291563) | Audio Electronic Design Engineer Intern | Palo Alto, CA, Fremont, CA | Summer 2027 | 2026-12-08 | 8 | simplify-2026 |
-| [L3Harris Technologies](https://jobs.l3harris.com/job/Melbourne-Intern,-SoftwareCloud-Engineer-FL-32919/1456927300/?ats=successfactors) | Software/Cloud Engineer Intern | Melbourne, FL | N/A | 2026-12-08 | 8 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [HRL Laboratories](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4/apply) | GNC Embedded Software Engineer Intern Co-op | Malibu, CA | N/A | 2026-12-08 | 8 | simplify-2026 |
 | [Amazon](https://amazon.jobs/en/jobs/10532796/asic-engineer) | ASIC Engineer Intern | Cupertino, CA | N/A | 2026-12-08 | 8 | simplify-2026 |
 | [Western Digital](https://jobs.smartrecruiters.com/WesternDigital/744000166076864) | HDD Test Engineer Intern | San Jose, CA | N/A | 2026-12-08 | 8 | simplify-2026 |

@@ -16,7 +16,8 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -36,7 +37,8 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -56,7 +58,8 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -76,7 +79,8 @@
     "is_visible": true,
     "season": "Winter",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -99,7 +103,8 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -120,7 +125,8 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -140,7 +146,8 @@
     "is_visible": true,
     "season": "Summer",
     "_sources": [
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -10034,7 +10041,7 @@
     "company_name": "Invenergy",
     "id": "6ebfbc0e-b927-485a-a78e-033f9f5e92bf",
     "title": "Applied AI Intern - Enterprise Analytics & AI",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -10060,7 +10067,7 @@
     "company_name": "Invenergy",
     "id": "8912f875-586b-4416-9d66-bf20d4607d35",
     "title": "Data Engineer Intern - Operations Engineering",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -12354,7 +12361,7 @@
     "company_name": "Zebra Technologies",
     "id": "a470dd9d-2503-4210-b9bc-14130164d144",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -12809,7 +12816,7 @@
     "company_name": "ViaSat",
     "id": "e1c01f6a-e6c1-4029-a64a-aeb15c5bf506",
     "title": "Market Intelligence AI Research Fellow",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -12860,7 +12867,7 @@
     "company_name": "KLA",
     "id": "e230a3a3-8725-4cd1-ba3b-ec5cd80fddba",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -15808,6 +15815,34 @@
   },
   {
     "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Royal Bank of Canada",
+    "id": "bfdb1880-bb9b-4aa1-afba-6835a191b8e3",
+    "title": "Machine Learning Software Engineer Co-op",
+    "active": false,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796947406,
+    "date_posted": 1796860800,
+    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837",
+    "locations": [
+      "Toronto, ON, Canada",
+      "Vancouver, BC, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
     "category": "Software",
     "company_name": "FormFactor",
     "id": "f8bbae54-8df6-4630-8fc7-eb0207dcecb0",
@@ -16088,7 +16123,7 @@
     "company_name": "LabCorp",
     "id": "78ec8b36-0d01-44ea-b4ae-bcf63611b705",
     "title": "Tax, Treasury & Risk Management Data Science & Analytics Intern - Treasury & Risk Management - Data Science & Analytics",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -23366,7 +23401,7 @@
     "company_name": "L3Harris Technologies",
     "id": "a30f01c4-f28a-48d9-9623-a6924ab2376e",
     "title": "Software/Cloud Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -42200,7 +42235,7 @@
     "company_name": "State Street",
     "id": "81191f87-99a3-4e94-bd72-145a5adae971",
     "title": "Liquidity Product Intern - Liquidity Product Team",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -42356,7 +42391,7 @@
     "company_name": "Synopsys",
     "id": "6c08af0a-4be6-4fc2-ab32-1f96a4e8ac88",
     "title": "R&D Intern - Hav",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -112653,6 +112688,34 @@
     ],
     "_sources": [
       "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "General Dynamics Mission Systems",
+    "id": "c120e840-2885-40e3-8061-0b63ca8cd259",
+    "title": "Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1794352143,
+    "date_posted": 1794268800,
+    "url": "https://careers-gdms.icims.com/jobs/75637/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "Pittsburgh, PA"
+    ],
+    "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -194418,7 +194481,7 @@
     "company_name": "Aptiv",
     "id": "63c7d7a6-4964-432d-972e-f9f90380aed6",
     "title": "Linux Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -194498,7 +194561,7 @@
     "company_name": "Aptiv",
     "id": "8d4d5499-21b2-4dc5-a784-9148fa54bfd3",
     "title": "Linux Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -222703,7 +222766,7 @@
     "company_name": "Waymo",
     "id": "90fc898a-0084-4663-aec5-a815133f8492",
     "title": "Research Intern - AV Planning",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -236118,7 +236181,7 @@
     "company_name": "Astera Labs",
     "id": "73c27fd9-ebbf-4db8-a79a-2cc3cc9c43b2",
     "title": "Applied AI Intern - Non-Silicon",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -247104,7 +247167,8 @@
     ],
     "_sources": [
       "simplify-2026",
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -279029,7 +279093,7 @@
     "company_name": "Clockwork Systems",
     "id": "87678940-271f-408b-bde3-11378558b132",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -346373,7 +346437,7 @@
     "company_name": "JP Morgan Chase",
     "id": "7e598d20-5aab-49e6-8847-8d17c9948e41",
     "title": "Quantitative Research Markets Associate Intern - Quantitative Trading & Research Markets",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -449053,32 +449117,6 @@
     "degrees": [
       "Bachelor's"
     ],
-    "url": "https://www.chargepoint.com/about/opportunities/software-qa-engineering-intern?gh_jid=8505201002",
-    "company_name": "ChargePoint",
-    "title": "Software QA Engineering - Intern",
-    "locations": [
-      "Campbell, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "99ce35ce-28f1-40bf-acb9-d113d74b66f6",
-    "date_posted": 1776666777,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1780659649,
-    "sponsorship": "Other",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
     "url": "https://jobs.ashbyhq.com/vital-lyfe/43a79d8f-a8bb-4c57-a411-1bac946128af",
     "company_name": "Vital Lyfe",
     "title": "Software Engineering Internship",
@@ -479927,58 +479965,6 @@
     ]
   },
   {
-    "date_updated": 1778157806,
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://careers-gdms.icims.com/jobs/72071/intern-engineer---systems%2c-software%2c-electrical%2c-test/job",
-    "company_name": "General Dynamics Mission Systems",
-    "title": "Intern Engineer - Systems, Software, Electrical, Test",
-    "locations": [
-      "Scottsdale, AZ"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "062119b2-e397-4099-91d2-6c9f6e774d07",
-    "date_posted": 1776666856,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1778157806,
-    "sponsorship": "Other",
-    "active": false,
-    "degrees": [
-      "Master's"
-    ],
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/4b4e8d9d-bb9c-46e5-b617-1274806096f3",
-    "company_name": "Bosch Group",
-    "title": "Automated Driving Machine Learning Intern",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "source": "AlmondCroffle",
-    "id": "02c6d3cb-bcc7-4b0a-b2a9-066f9f7fedf3",
-    "date_posted": 1776667215,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "Software",
     "company_name": "Endpoint Clinical",
@@ -497102,111 +497088,6 @@
     ]
   },
   {
-    "date_updated": 1776943643,
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://jobs.ashbyhq.com/poshmark/062b84e6-1633-43ae-870b-83cb62893caa",
-    "company_name": "Poshmark",
-    "title": "Cloud Platform Engineer Intern",
-    "locations": [
-      "Redwood, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "6303fb7b-67f3-497f-8f84-7658ce0a557e",
-    "date_posted": 1776666965,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1776943643,
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://spacedynamicslaboratory.applytojob.com/apply/wdcyiwF6Sv/Software-Engineer-Intern",
-    "company_name": "Space Dynamics Laboratory",
-    "title": "Software Engineer Intern",
-    "locations": [
-      "Ogden, UT"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "41b2c75b-baec-4256-a428-3c40c7c466b9",
-    "date_posted": 1776667051,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1776943643,
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://apply.workable.com/kestra-medical-technologies-inc/j/A96D24A022/",
-    "company_name": "Kestra",
-    "title": "AI Enablement Intern",
-    "locations": [
-      "Kirkland, WA"
-    ],
-    "terms": [
-      "Spring 2026",
-      "Fall 2026"
-    ],
-    "category": "Software Engineering",
-    "source": "AlmondCroffle",
-    "id": "6a5c1180-21a1-4e90-b57d-51dfdc247e8d",
-    "date_posted": 1776667339,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1776943643,
-    "sponsorship": "Other",
-    "active": false,
-    "degrees": [
-      "Bachelor's"
-    ],
-    "url": "https://jobs.ashbyhq.com/poshmark/0eee9939-6306-47a2-9b24-8cb7bf1dec71",
-    "company_name": "Poshmark",
-    "title": "AI/ML Engineering Intern",
-    "locations": [
-      "Redwood, CA"
-    ],
-    "terms": [
-      "Summer 2026"
-    ],
-    "category": "Data Science, AI & Machine Learning",
-    "source": "AlmondCroffle",
-    "id": "dced3456-cbc5-4552-9731-48c08e3d0daf",
-    "date_posted": 1776667462,
-    "company_url": "",
-    "is_visible": true,
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "Software",
     "company_name": "General Dynamics Mission Systems",
@@ -503062,225 +502943,6 @@
       "San Jose, CA"
     ],
     "company_url": "https://simplify.jobs/c/TikTok",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Royal Bank of Canada",
-    "id": "9d2064ca-ca7f-424d-9b8f-fded29b5baea",
-    "title": "Wealth Management Data Analyst Co-op",
-    "active": false,
-    "terms": [
-      "Fall 2026"
-    ],
-    "date_updated": 1776665797,
-    "date_posted": 1776665250,
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Wealth-Management--Fall-Data-Analyst--4-16-months-_R-0000168559",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "Royal Bank of Canada",
-    "id": "6b2cd944-dcc8-4d69-a9bb-2a89296ffb62",
-    "title": "Machine Learning Software Engineer Co-op - 4 - 8 Months",
-    "active": false,
-    "terms": [
-      "N/A"
-    ],
-    "date_updated": 1776665757,
-    "date_posted": 1776665250,
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall-Student-Opportunities-RBC-Borealis--Machine-Learning-Software-Engineer--4-8-Months_R-0000168679-1",
-    "locations": [
-      "Toronto, ON, Canada",
-      "Calgary, AB, Canada",
-      "Vancouver, BC, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "Royal Bank of Canada",
-    "id": "7e0ef515-c339-40fa-87a2-be97139bc246",
-    "title": "Wealth Management Intern - Multiple Teams",
-    "active": false,
-    "terms": [
-      "N/A"
-    ],
-    "date_updated": 1776665693,
-    "date_posted": 1776665250,
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Wealth-Management--Fall-Technology-Developer--4-16-months-_R-0000168550",
-    "locations": [
-      "Toronto, ON, Canada",
-      "Vancouver, BC, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "General Dynamics Mission Systems",
-    "id": "bc86a327-426c-4eaa-bf04-23ee45e1e75d",
-    "title": "Software Engineer Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776665682,
-    "date_posted": 1776665348,
-    "url": "https://careers-gdms.icims.com/jobs/72142/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "Pittsburgh, PA"
-    ],
-    "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026",
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Royal Bank of Canada",
-    "id": "1ab09564-3e9c-487b-87e5-d1d09649053c",
-    "title": "Co-op Machine Learning Software Engineer",
-    "active": false,
-    "terms": [
-      "N/A"
-    ],
-    "date_updated": 1776665677,
-    "date_posted": 1776665452,
-    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/MONTRAL-Quebec-Canada/XMLNAME-2026-Fall-Student-Opportunities-RBC-Borealis--Machine-Learning-Software-Engineer--4-Months---Montreal_R-0000168690",
-    "locations": [
-      "Montreal, QC, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Royal Bank of Canada",
-    "id": "bee4f634-b066-4b67-85a0-3b61ae09c376",
-    "title": "Insurance Business and Data Analyst Intern",
-    "active": false,
-    "terms": [
-      "Fall 2026"
-    ],
-    "date_updated": 1776665658,
-    "date_posted": 1776665250,
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2026-Insurance--Fall-Business-and-Data-Analyst--4-16-months-_R-0000168616",
-    "locations": [
-      "Mississauga, ON, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Royal Bank of Canada",
-    "id": "97069be8-eae8-4b6d-913c-955e9bffd9c0",
-    "title": "Machine Learning Software Engineer Co-op",
-    "active": false,
-    "terms": [
-      "N/A"
-    ],
-    "date_updated": 1776665587,
-    "date_posted": 1776665453,
-    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall-Student-Opportunities-RBC-Borealis--Machine-Learning-Software-Engineer--4-8-Months_R-0000168679",
-    "locations": [
-      "Toronto, ON, Canada",
-      "Calgary, AB, Canada",
-      "Vancouver, BC, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Royal Bank of Canada",
-    "id": "341dd474-0a73-41eb-979d-d43aee51e156",
-    "title": "Machine Learning Software Engineer Co-op",
-    "active": false,
-    "terms": [
-      "N/A"
-    ],
-    "date_updated": 1776665515,
-    "date_posted": 1776665249,
-    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/MONTRAL-Quebec-Canada/XMLNAME-2026-Fall-Student-Opportunities-RBC-Borealis--Machine-Learning-Software-Engineer--4-Months---Montreal_R-0000168690-1",
-    "locations": [
-      "Montreal, QC, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [
