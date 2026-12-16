@@ -1,9 +1,12 @@
-# Other (2055)
+# Other (2057)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [General Dynamics Mission Systems, Inc.](https://go.vansh.nyc/233) | Cybersecurity Intern Engineer | Huntsville, AL |  | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Anduril](https://go.vansh.nyc/22Z) | Software Engineer Intern, Connected Warfare | Washington, DC |  | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Microsoft](https://go.vansh.nyc/232) | Security Research Intern, SPEAR Team | Redmond, WA |  | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
 | [TerraPower](https://go.vansh.nyc/22Y) | AI Developer Intern | Bellevue, WA |  | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Port Authority NY NJ](https://go.vansh.nyc/22U) | Data Analytics and Digital Products Intern | New York, NY |  | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
 | [The Wonderful Company](https://go.vansh.nyc/22O) | CSR Intern, Health and Wellness Data and Analytics | Los Angeles, CA |  | 2026-12-16 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -83,6 +86,7 @@
 | [Sephora](https://go.vansh.nyc/21k) | eCommerce Engineering Intern | San Francisco, CA |  | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |
 | [BioMarin](https://go.vansh.nyc/1ZL) | AI Data Scientist Intern | Remote, United States |  | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Scotiabank](https://go.vansh.nyc/1ZC) | Data Analytics Co-op, Wealth Management | Toronto, Canada |  | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Institute for Building Technology and Safety](https://go.vansh.nyc/231) | AI Customer Contact Testing Intern | Ashburn, VA |  | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Medical Associates](https://go.vansh.nyc/1Zu) | IT AI Development Intern | Dubuque, IA |  | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Innovative Defense Technologies](https://go.vansh.nyc/21i) | IT Security Engineer Intern | San Diego, CA |  | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Ralliant](https://go.vansh.nyc/200) | Firmware Engineering Co-op | Solon, OH |  | 2026-12-14 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -173,7 +177,6 @@
 | [Capital One](https://go.vansh.nyc/1WR) | Data Scientist Intern | Toronto, Canada |  | 2026-12-10 | 6 | vanshb03-2026, vanshb03-2027 |
 | [Capital One](https://go.vansh.nyc/1WS) | Data Analytics Engineering Intern | Toronto, Canada |  | 2026-12-10 | 6 | vanshb03-2026, vanshb03-2027 |
 | [Lockheed Martin](https://go.vansh.nyc/1WM) | AI Intern, IT Health Digital Solutions | Fort Worth, TX, Orlando, FL, Owego, NY, Littleton, CO, Middlebury, CT, Arlington, VA |  | 2026-12-10 | 6 | vanshb03-2026, vanshb03-2027 |
-| [VITALL](https://go.vansh.nyc/1Y0) | Software QA Intern | Remote, Canada, Toronto, Canada |  | 2026-12-10 | 6 | vanshb03-2026, vanshb03-2027 |
 | [DFX5](https://go.vansh.nyc/1Wx) | AI Engineer Intern | Toronto, Canada |  | 2026-12-10 | 6 | vanshb03-2026, vanshb03-2027 |
 | [DFX5](https://go.vansh.nyc/1Wu) | AWS Developer Intern | Toronto, Canada |  | 2026-12-10 | 6 | vanshb03-2026, vanshb03-2027 |
 | [Paccar](https://go.vansh.nyc/1Z3) | Vehicle Software and Diagnostics Engineer Intern | Mount Vernon, WA |  | 2026-12-10 | 6 | vanshb03-2026, vanshb03-2027 |
@@ -1679,7 +1682,6 @@
 | [Aptiv](https://go.vansh.nyc/8r) | Cloud Engineer Intern | CAN Kanata, ON |  | 2026-10-13 | 64 | vanshb03-2026, vanshb03-2027 |
 | [Aptiv](https://go.vansh.nyc/8t) | Cloud Software Engineer Intern | CAN Kanata, ON |  | 2026-10-13 | 64 | vanshb03-2026, vanshb03-2027 |
 | [Armadin](https://go.vansh.nyc/8v) | Member of Technical Staff Intern, Frontend | Palo Alto, CA |  | 2026-10-13 | 64 | vanshb03-2026, vanshb03-2027 |
-| [Bosch](https://go.vansh.nyc/8w) | Information Security and Privacy Intern | Farmington Hills, MI |  | 2026-10-13 | 64 | vanshb03-2026, vanshb03-2027 |
 | [Marsh](https://go.vansh.nyc/8H) | Intern | Dallas, TX |  | 2026-10-13 | 64 | vanshb03-2026, vanshb03-2027 |
 | [Mary Free Bed Rehabilitation Hospital](https://go.vansh.nyc/8I) | IT Intern | Grand Rapids, MI |  | 2026-10-13 | 64 | vanshb03-2026, vanshb03-2027 |
 | [SOTI](https://go.vansh.nyc/8O) | Software Developer Intern, SOTI MobiControl Apple HQ | Mississauga, ON |  | 2026-10-13 | 64 | vanshb03-2026, vanshb03-2027 |
