@@ -1,17 +1,17 @@
 [
   {
-    "date_updated": 1797401368,
-    "url": "https://go.vansh.nyc/22k",
+    "date_updated": 1797412142,
+    "url": "https://go.vansh.nyc/22w",
     "locations": [
-      "Houston, TX"
+      "Bellevue, WA"
     ],
     "sponsorship": "Other",
     "active": true,
-    "company_name": "Catholic Charities Of The Archdiocese",
-    "title": "Development Analytics Intern, Fund Development",
+    "company_name": "Smartsheet Job Ads",
+    "title": "Revenue Operations Analytics Intern",
     "source": "vanshb03",
-    "id": "624b9447-3db1-48f5-8c3b-15379aaf6286",
-    "date_posted": 1797317811,
+    "id": "5674a273-c7d2-4343-b707-c12c54527c2a",
+    "date_posted": 1797286323,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -21,13 +21,76 @@
     ]
   },
   {
-    "date_updated": 1797401368,
+    "date_updated": 1797410028,
+    "url": "https://go.vansh.nyc/RE",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Rivian",
+    "title": "Software Engineering Co-op, Product Lifecycle Management",
+    "source": "vanshb03",
+    "id": "a942900a-3314-425b-99aa-089abb5084ba",
+    "date_posted": 1792339604,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797410028,
+    "url": "https://go.vansh.nyc/1Qj",
+    "locations": [
+      "Allentown, PA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "PPL",
+    "title": "Information Technology Intern",
+    "source": "vanshb03",
+    "id": "7f954da0-9274-491e-b188-8402792b10db",
+    "date_posted": 1793979060,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797410028,
+    "url": "https://go.vansh.nyc/1YY",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": false,
+    "company_name": "DocuSign",
+    "title": "Product Manager Intern, Innovation",
+    "source": "vanshb03",
+    "id": "c8f09e6a-fb47-4043-a9cb-10960034db9d",
+    "date_posted": 1797033600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797410028,
     "url": "https://go.vansh.nyc/22l",
     "locations": [
       "New York, NY"
     ],
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "company_name": "Foot Locker",
     "title": "iOS Mobile Engineering Intern, Technology",
     "source": "vanshb03",
@@ -42,18 +105,81 @@
     ]
   },
   {
-    "date_updated": 1797401368,
+    "date_updated": 1797410028,
     "url": "https://go.vansh.nyc/22m",
     "locations": [
       "New York, NY"
     ],
     "sponsorship": "Other",
-    "active": true,
+    "active": false,
     "company_name": "Foot Locker",
     "title": "GenAI & Automation Intern, Technology",
     "source": "vanshb03",
     "id": "f0e41c35-e3a9-4e11-b458-f8996387cbe7",
     "date_posted": 1797330434,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797408682,
+    "url": "https://go.vansh.nyc/22u",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Sephora",
+    "title": "AI Analyst Intern, Merchandising",
+    "source": "vanshb03",
+    "id": "a5202c1d-7954-444f-a991-3190e134bb4e",
+    "date_posted": 1797268725,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797408682,
+    "url": "https://go.vansh.nyc/22v",
+    "locations": [
+      "Redwood City, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Corcept Therapeutics",
+    "title": "Biostatistics Intern",
+    "source": "vanshb03",
+    "id": "d9724dac-c8e9-46b3-94b5-fe007d5a92a0",
+    "date_posted": 1797355286,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797401368,
+    "url": "https://go.vansh.nyc/22k",
+    "locations": [
+      "Houston, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Catholic Charities Of The Archdiocese",
+    "title": "Development Analytics Intern, Fund Development",
+    "source": "vanshb03",
+    "id": "624b9447-3db1-48f5-8c3b-15379aaf6286",
+    "date_posted": 1797317811,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -11002,27 +11128,6 @@
     ]
   },
   {
-    "date_updated": 1797124213,
-    "url": "https://go.vansh.nyc/1YY",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": true,
-    "company_name": "DocuSign",
-    "title": "Product Manager Intern, Innovation",
-    "source": "vanshb03",
-    "id": "c8f09e6a-fb47-4043-a9cb-10960034db9d",
-    "date_posted": 1797033600,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "date_updated": 1797123994,
     "url": "https://go.vansh.nyc/1YW",
     "locations": [
@@ -21934,7 +22039,7 @@
     "company_name": "Sanofi",
     "id": "64fc9e4f-45be-4e8b-96fc-534ec549c7dd",
     "title": "Operational Excellence Digital Analytics Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -40201,27 +40306,6 @@
     ]
   },
   {
-    "date_updated": 1796285137,
-    "url": "https://go.vansh.nyc/1Qj",
-    "locations": [
-      "Allentown, PA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "PPL",
-    "title": "Information Technology Intern",
-    "source": "vanshb03",
-    "id": "7f954da0-9274-491e-b188-8402792b10db",
-    "date_posted": 1793979060,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "date_updated": 1796285135,
     "url": "https://go.vansh.nyc/1Qf",
     "locations": [
@@ -40507,7 +40591,7 @@
     "company_name": "Genentech",
     "id": "fffb6316-7e52-49fb-a4d3-871c62db7ace",
     "title": "Summer Intern - AI for Drug Discovery",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -176678,27 +176762,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793031368,
-    "url": "https://go.vansh.nyc/RE",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Rivian",
-    "title": "Software Engineering Co-op, Product Lifecycle Management",
-    "source": "vanshb03",
-    "id": "a942900a-3314-425b-99aa-089abb5084ba",
-    "date_posted": 1792339604,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Spring",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"

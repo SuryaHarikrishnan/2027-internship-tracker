@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (1836)
+# Data Science, AI & Machine Learning (1834)
 
 [← back to index](../README.md)
 
@@ -210,7 +210,6 @@
 | [Goaly](https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application?embed=true) | AI Research Scientist Intern | Palo Alto, CA | Summer 2027 | 2026-12-09 | 7 | simplify-2026 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582) | Legal AI Enablement Intern | Santa Clara, CA | Summer 2027 | 2026-12-09 | 7 | simplify-2026 |
 | [General Motors](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575) | Summer Intern - Research and Development - Connected Experience and Agentic Systems Research | Warren, MI | Summer 2027 | 2026-12-09 | 7 | simplify-2026 |
-| [Sanofi](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1) | Operational Excellence Digital Analytics Co-op | Framingham, MA | Summer 2027 | 2026-12-09 | 7 | simplify-2026 |
 | [American University](https://american.wd1.myworkdayjobs.com/au/job/Main-Campus-Washington-DC/OMA-Program-Assistant--Data--Student-_R5273) | OMA Program Assistant Intern - Data - Student | Washington, DC | Winter 2027 | 2026-12-09 | 7 | simplify-2026 |
 | [World Mechanics](https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true) | Fellow | Montreal, QC, Canada, Berkeley, CA | N/A | 2026-12-09 | 7 | simplify-2026 |
 | [EPRI](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) | Energy Supply Student Internship: Data Analytics and Data Science Intern | Remote in USA, Charlotte, NC | Summer 2027 | 2026-12-09 | 7 | simplify-2026 |
@@ -362,7 +361,6 @@
 | [Intuitive Surgical](https://jobs.smartrecruiters.com/Intuitive/744000164668289) | Medical Imaging Intern | Sunnyvale, CA | Summer 2027 | 2026-12-02 | 14 | simplify-2026 |
 | [Snorkel AI](https://job-boards.greenhouse.io/snorkelai/jobs/6277005004) | Research Intern | SF, NYC | N/A | 2026-12-02 | 14 | simplify-2026 |
 | [SAS](https://global-sas.icims.com/jobs/43372/job?mobile=true&needsRedirect=false) | AI and Data Science Intern | Marlow, UK | N/A | 2026-12-02 | 14 | simplify-2026 |
-| [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1) | Summer Intern - AI for Drug Discovery | NYC | Summer 2027 | 2026-12-02 | 14 | simplify-2026 |
 | [Revelyst](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1) | Marketing Analyst Intern | Irvine, CA | Summer 2027 | 2026-12-02 | 14 | simplify-2026 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019) | Computer Vision / Algorithm Engineering Intern | Milpitas, CA | N/A | 2026-12-02 | 14 | simplify-2026 |
 | [Tapestry](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) | Data Analyst Intern | Jacksonville, FL | Summer 2027 | 2026-12-02 | 14 | simplify-2026 |
