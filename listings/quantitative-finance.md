@@ -1,4 +1,4 @@
-# Quantitative Finance (176)
+# Quantitative Finance (175)
 
 [← back to index](../README.md)
 
@@ -179,4 +179,3 @@
 | [Susquehanna International Group (SIG)](https://careers-sig.icims.com/jobs/10817/job?mobile=true&needsRedirect=false) | Quantitative Research Intern - PhD: Summer 2027 | Ardmore, PA | Summer 2027 | 2026-04-21 | 240 | simplify-2026 |
 | [Susquehanna International Group (SIG)](https://careers-sig.icims.com/jobs/10823/job?mobile=true&needsRedirect=false) | Quantitative Systematic Trading Intern - Master's: Summer 2027 | Ardmore, PA | Summer 2027 | 2026-04-21 | 240 | simplify-2026 |
 | [Susquehanna International Group (SIG)](https://careers-sig.icims.com/jobs/10819/job?mobile=true&needsRedirect=false) | Quantitative Research Intern | Ardmore, PA | Summer 2027 | 2026-04-21 | 240 | simplify-2026 |
-| [CCLIM - Quantitative Equity](https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223842009) | Quantitative Equity Alpha Research Intern | Vancouver, BC, Canada | Winter 2027, Spring 2027 | 2026-04-21 | 240 | simplify-2026 |

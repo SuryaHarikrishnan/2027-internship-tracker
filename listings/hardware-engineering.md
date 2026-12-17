@@ -1,11 +1,16 @@
-# Hardware Engineering (872)
+# Hardware Engineering (877)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Canada Rocket Company](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) | Avionics Intern - Avionics | Toronto, ON, Canada | Spring 2027 | 2026-12-17 | 0 | simplify-2026 |
+| [Honeywell](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159306) | Full Stack Software Engineer Co-op | Atlanta, GA | N/A | 2026-12-17 | 0 | simplify-2026 |
+| [Skyworks](https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-(May-Aug-'27)-OR-97006/1459492700/?ats=successfactors) | Analog Mixed-Signal Integrated Circuit Design Intern | Hillsboro, OR | Summer 2027 | 2026-12-17 | 0 | simplify-2026 |
 | [Q-Block Computing](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) | Embedded Systems Developer Intern | Ottawa, ON, Canada | N/A | 2026-12-17 | 0 | simplify-2026 |
 | [Amperesand](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) | Reliability Engineering Intern | Reno, NV | Spring 2027 | 2026-12-17 | 0 | simplify-2026 |
+| [Intel](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103) | High Speed SerDes Logic Design Intern | Toronto, ON, Canada | N/A | 2026-12-17 | 0 | simplify-2026 |
+| [Draper](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Contested-Environment-Integration---Test-Intern_JR003275) | Contested Environment Integration & Test Intern | Cambridge, MA | N/A | 2026-12-17 | 0 | simplify-2026 |
 | [Figure](https://job-boards.greenhouse.io/figureai/jobs/4736969006) | Embedded Software Engineer Intern | San Jose, CA | Summer 2027 | 2026-12-16 | 1 | simplify-2026 |
 | [SAAZ Micro](https://saaz.bamboohr.com/careers/56/) | Engineer Intern | Camarillo, CA | N/A | 2026-12-16 | 1 | simplify-2026 |
 | [Cantor Fitzgerald](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250937) | UK Technology Intern - FMX | London, UK | Summer 2027 | 2026-12-16 | 1 | simplify-2026 |
