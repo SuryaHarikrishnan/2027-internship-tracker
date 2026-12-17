@@ -1,9 +1,10 @@
-# Other (2063)
+# Other (2059)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [The New York Times](https://go.vansh.nyc/23y) | Cybersecurity Intern | New York, NY |  | 2026-12-17 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Clario](https://go.vansh.nyc/23x) | Software Engineer Intern | Menlo Park, CA |  | 2026-12-17 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Handshake](https://go.vansh.nyc/23r) | Software Engineer Intern | San Francisco, CA |  | 2026-12-17 | 0 | vanshb03-2026, vanshb03-2027 |
 | [University of Phoenix](https://go.vansh.nyc/23p) | Data Engineer Intern | Remote, United States |  | 2026-12-17 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -37,7 +38,6 @@
 | [Superhuman](https://go.vansh.nyc/22L) | Machine Learning Research Intern | Toronto, Canada, New York, NY |  | 2026-12-16 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Plains](https://go.vansh.nyc/22K) | Cybersecurity and Risk Intern | Houston, TX |  | 2026-12-16 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Riverside Research](https://go.vansh.nyc/22I) | Cyber Scientist Intern | Beavercreek, OH |  | 2026-12-16 | 1 | vanshb03-2026, vanshb03-2027 |
-| [Mouser](https://go.vansh.nyc/22A) | ERP Software Engineer Intern | Mansfield, TX |  | 2026-12-16 | 1 | vanshb03-2026, vanshb03-2027 |
 | [HUD](https://go.vansh.nyc/22y) | Research Engineer Intern | San Francisco, CA |  | 2026-12-16 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Empire State Realty Trust](https://go.vansh.nyc/224) | AI Intern | New York, NY |  | 2026-12-15 | 2 | vanshb03-2026, vanshb03-2027 |
 | [W.R. Berkley](https://go.vansh.nyc/21I) | Software Developer Intern, Java | Urbandale, IA |  | 2026-12-15 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -194,7 +194,6 @@
 | [Proofpoint](https://go.vansh.nyc/1Xt) | AI Integration Intern | Toronto, Canada |  | 2026-12-10 | 7 | vanshb03-2026, vanshb03-2027 |
 | [Mackenzie Investments](https://go.vansh.nyc/1Xp) | Data Science Intern | Toronto, Canada |  | 2026-12-10 | 7 | vanshb03-2026, vanshb03-2027 |
 | [Mackenzie Investments](https://go.vansh.nyc/1Xq) | Quantitative Developer Intern, Investment Management Fixed Income Platform Engineering | Canada |  | 2026-12-10 | 7 | vanshb03-2026, vanshb03-2027 |
-| [Mouser](https://go.vansh.nyc/1Xm) | Software Engineer Intern | Mansfield, TX |  | 2026-12-10 | 7 | vanshb03-2026, vanshb03-2027 |
 | [John Deere](https://go.vansh.nyc/1Xe) | Data Science and Engineering Student Intern | Urbandale, IA, Ames, IA |  | 2026-12-10 | 7 | vanshb03-2026, vanshb03-2027 |
 | [Excellus BCBS](https://go.vansh.nyc/1Xf) | AI Engineering College Intern | Rochester, NY, Buffalo, NY, Utica, NY, DeWitt, NY, Binghamton, NY, Albany, NY |  | 2026-12-10 | 7 | vanshb03-2026, vanshb03-2027 |
 | [Humble Robotics](https://go.vansh.nyc/1Xa) | Autonomy Engineer Intern, Data | San Francisco, CA |  | 2026-12-10 | 7 | vanshb03-2026, vanshb03-2027 |
@@ -686,7 +685,6 @@
 | [Lawrence Livermore National Laboratory (LLNL)](https://go.vansh.nyc/1QO) | Computing Undergraduate Intern | Livermore, CA |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
 | [Microsoft](https://go.vansh.nyc/1Dx) | Research Intern, AI/Machine Learning Numerics & Efficiency | Redmond, WA, Mountain View, CA |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
 | [Lutron](https://go.vansh.nyc/1De) | Embedded Software Engineering Intern | Cincinnati, OH |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
-| [Lutron](https://go.vansh.nyc/1Df) | Software Engineering Intern | Coopersburg, PA |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
 | [Lutron](https://go.vansh.nyc/1Dg) | Software Engineering Intern | Philadelphia, PA |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
 | [Lutron](https://go.vansh.nyc/1Dh) | Software Engineering Intern | Boston, MA |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
 | [Lutron](https://go.vansh.nyc/1Di) | Software Engineering Intern | Austin, TX |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
@@ -694,7 +692,6 @@
 | [Lutron](https://go.vansh.nyc/1Dk) | Data Engineering Intern | Philadelphia, PA |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
 | [Lutron](https://go.vansh.nyc/1Dl) | Data Science and Machine Learning Intern | Philadelphia, PA |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
 | [Lutron](https://go.vansh.nyc/1Dm) | Data Engineering Intern | Coopersburg, PA |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
-| [Lutron](https://go.vansh.nyc/1Dn) | Data Science and Machine Learning Intern | Boston, MA |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
 | [NinjaHoldings](https://go.vansh.nyc/1Kg) | Software Engineer Intern | Chicago, IL |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
 | [NinjaHoldings](https://go.vansh.nyc/1Kf) | Data Science Intern | Chicago, IL |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
 | [EUNA Solutions](https://go.vansh.nyc/1D7) | Associate AI-Enablement Developer Co-op | Oakville, Canada |  | 2026-11-19 | 28 | vanshb03-2026, vanshb03-2027 |
@@ -1895,7 +1892,6 @@
 | [Navy Federal](https://go.vansh.nyc/N7) | Associate Intern, Security Automation | Vienna, VA |  | 2026-09-09 | 99 | vanshb03-2026, vanshb03-2027 |
 | [Coinbase](https://go.vansh.nyc/Mw) | Software Engineer Intern | San Francisco, CA |  | 2026-09-09 | 99 | vanshb03-2026, vanshb03-2027 |
 | [Coinbase](https://go.vansh.nyc/Mt) | Analytics Engineer Intern | San Francisco, CA |  | 2026-09-09 | 99 | vanshb03-2026, vanshb03-2027 |
-| [Navy Federal](https://go.vansh.nyc/1uq) | Associate Zero Trust Information Security Analyst Intern | Vienna, VA |  | 2026-09-09 | 99 | vanshb03-2026, vanshb03-2027 |
 | [Navy Federal](https://go.vansh.nyc/1ur) | Associate Product Security Engineer Intern | Vienna, VA |  | 2026-09-09 | 99 | vanshb03-2026, vanshb03-2027 |
 | [Navy Federal](https://go.vansh.nyc/1us) | Associate Information Security Analyst Intern | Vienna, VA |  | 2026-09-09 | 99 | vanshb03-2026, vanshb03-2027 |
 | [Navy Federal](https://go.vansh.nyc/QD) | Associate Intern, Identity & Access Management | Vienna, VA |  | 2026-09-09 | 99 | vanshb03-2026, vanshb03-2027 |
