@@ -1,4 +1,4 @@
-# Hardware Engineering (877)
+# Hardware Engineering (878)
 
 [← back to index](../README.md)
 
@@ -9,6 +9,8 @@
 | [Skyworks](https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-(May-Aug-'27)-OR-97006/1459492700/?ats=successfactors) | Analog Mixed-Signal Integrated Circuit Design Intern | Hillsboro, OR | Summer 2027 | 2026-12-17 | 0 | simplify-2026 |
 | [Q-Block Computing](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) | Embedded Systems Developer Intern | Ottawa, ON, Canada | N/A | 2026-12-17 | 0 | simplify-2026 |
 | [Amperesand](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) | Reliability Engineering Intern | Reno, NV | Spring 2027 | 2026-12-17 | 0 | simplify-2026 |
+| [Boston Dynamics](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Intern_R3543) | Systems Test Engineer Intern | Waltham, MA | N/A | 2026-12-17 | 0 | simplify-2026 |
+| [Analog Devices](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1) | RF Design Engineer Intern | Wilmington, MA | Summer 2027 | 2026-12-17 | 0 | simplify-2026 |
 | [Intel](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103) | High Speed SerDes Logic Design Intern | Toronto, ON, Canada | N/A | 2026-12-17 | 0 | simplify-2026 |
 | [Draper](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Contested-Environment-Integration---Test-Intern_JR003275) | Contested Environment Integration & Test Intern | Cambridge, MA | N/A | 2026-12-17 | 0 | simplify-2026 |
 | [Figure](https://job-boards.greenhouse.io/figureai/jobs/4736969006) | Embedded Software Engineer Intern | San Jose, CA | Summer 2027 | 2026-12-16 | 1 | simplify-2026 |
@@ -346,7 +348,6 @@
 | [Lutron Electronics](https://careers.lutron.com/jobs/5650?icims=1&lang=en-us) | Electronics Technician Work Study Intern | Boston, MA | N/A | 2026-11-09 | 38 | simplify-2026 |
 | [Lutron Electronics](https://careers.lutron.com/jobs/5648?icims=1&lang=en-us) | Electronics Technician Work Study Intern | Austin, TX | N/A | 2026-11-09 | 38 | simplify-2026 |
 | [Skydio](https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a/application?embed=true) | Systems Engineering Intern | San Mateo, CA | N/A | 2026-11-09 | 38 | simplify-2026 |
-| [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/San-Jose-California-United-States-of-America/Wireless-Hardware-Engineering-Intern_1218701) | Wireless Hardware Engineer Intern | San Jose, CA | N/A | 2026-11-09 | 38 | simplify-2026 |
 | [Viavi Solutions](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Lenexa-KS-USA/Digital-Hardware-Engineering-Intern_260005289-1) | Digital Hardware Engineer Intern | Lenexa, KS | N/A | 2026-11-09 | 38 | simplify-2026 |
 | [Microchip Technology](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/CA---San-Jose---Fortune-Dr-Micrel-HDQ/Intern---Device-Engineer_R4398-26) | Device Engineer Intern | San Jose, CA | N/A | 2026-11-09 | 38 | simplify-2026 |
 | [Schweitzer Engineering Laboratories](https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Engineering-Intern_2026-24373-1) | Hardware Engineer Intern | Pullman, WA | N/A | 2026-11-09 | 38 | simplify-2026 |
