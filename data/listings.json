@@ -1,5 +1,161 @@
 [
   {
+    "date_updated": 1797606687,
+    "url": "https://go.vansh.nyc/24K",
+    "locations": [
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Paccar",
+    "title": "Data Analyst Intern",
+    "source": "vanshb03",
+    "id": "e338c123-2f05-4f5e-a23a-25f4e7db6915",
+    "date_posted": 1797519831,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797603087,
+    "url": "https://go.vansh.nyc/24J",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Mercedes-Benz in the UK",
+    "title": "Software Developer Intern",
+    "source": "vanshb03",
+    "id": "224dd815-6abc-47dd-820c-c25ef11ec928",
+    "date_posted": 1797534255,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797601287,
+    "url": "https://go.vansh.nyc/24G",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": true,
+    "company_name": "Lanteris Space",
+    "title": "V&V Infrastructure Intern",
+    "source": "vanshb03",
+    "id": "0202eac4-9d97-4818-97e8-a16862cb3a23",
+    "date_posted": 1797441669,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797601287,
+    "url": "https://go.vansh.nyc/24H",
+    "locations": [
+      "Fort Worth, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "GM Financial",
+    "title": "Data Engineer Intern",
+    "source": "vanshb03",
+    "id": "45b2d1e2-b50e-4f2b-b5e9-d91433e52350",
+    "date_posted": 1797552000,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Ohiohealth",
+    "id": "3fd7253d-2183-4a1a-be02-d0335201c3de",
+    "title": "Customer Insights Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797600253,
+    "date_posted": 1797379200,
+    "url": "https://ohiohealth.wd5.myworkdayjobs.com/ohiohealthjobs/job/HYBRID---BLOM-ADMINISTRATIVE-CAMPUS/Customer-Insights-Intern_JR159438",
+    "locations": [
+      "Ohio"
+    ],
+    "company_url": "https://simplify.jobs/c/Ohiohealth",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1797599189,
+    "url": "https://go.vansh.nyc/24B",
+    "locations": [
+      "Greensboro, NC"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Kontoor Brands",
+    "title": "Data Science Intern, Demand Planning",
+    "source": "vanshb03",
+    "id": "888c2558-f8e7-47d4-83d9-93faf6fd506a",
+    "date_posted": 1797465600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Northrop Grumman",
+    "id": "fceead39-b0e5-4b02-8d4e-6728dbd1e602",
+    "title": "Hardware Electronics Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797598647,
+    "date_posted": 1797552000,
+    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833",
+    "locations": [
+      "Buffalo, NY"
+    ],
+    "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1797591995,
     "url": "https://go.vansh.nyc/24z",
     "locations": [
@@ -44,7 +200,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -71,7 +229,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -1923,7 +2083,9 @@
       "Associate's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2409,7 +2571,7 @@
     "company_name": "Centene",
     "id": "d684e79e-2892-4925-a7ec-a8c0b87c0e5f",
     "title": "Health Equity Data Analyst Intern - Undergraduate",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -3266,7 +3428,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -20627,7 +20791,7 @@
     "company_name": "Royal Bank of Canada",
     "id": "dcf16908-e66c-4f4c-b085-9891a9fe7a09",
     "title": "Creditor Insurance Product Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -20672,7 +20836,7 @@
     "company_name": "McGill University",
     "id": "cf673e2e-0be8-4ce1-a80f-88c03f1f3b52",
     "title": "IT Assistant C \u2013 Web Development Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -21222,7 +21386,7 @@
     "company_name": "Bristol Myers Squibb",
     "id": "963a736d-97df-4647-b481-0256fa9e397c",
     "title": "Data Science Intern - MS/PhD",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -25143,7 +25307,7 @@
     "company_name": "Rockwell Automation",
     "id": "49213335-4138-4e8d-9660-958315bf5f91",
     "title": "Robotics Integration & Development Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -40755,7 +40919,7 @@
     "company_name": "Roche",
     "id": "d3e4e5ce-da04-4b63-8271-001ce4b0123c",
     "title": "Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -57379,7 +57543,7 @@
     "company_name": "ASML",
     "id": "e58b2d10-3f41-485d-99f7-465da01af38c",
     "title": "Test Bench Automation Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -57590,7 +57754,7 @@
     "company_name": "State Street",
     "id": "c7fba807-5093-4c31-8530-a4f7cc173e57",
     "title": "Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -60707,7 +60871,7 @@
     "company_name": "ASML",
     "id": "a0e15362-1362-49ad-8197-c9b8bb9060bd",
     "title": "AI & Computational Science Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -64290,7 +64454,7 @@
     "company_name": "Intel",
     "id": "67871974-bf66-4af8-bea9-b49556179f85",
     "title": "Semiconductor Device Modeling PhD Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -64489,7 +64653,7 @@
     "company_name": "Trimble",
     "id": "ce4a6b21-c387-4c6e-93d8-ae85c664d8f5",
     "title": "Workplace Experience Data and Automation Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],
@@ -67754,7 +67918,7 @@
     "company_name": "Moderna",
     "id": "ef9b6fb5-d879-4284-8f7a-e3bdc6e94b37",
     "title": "mRNA Design Co-op - mRNA Design Engineering",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -83289,7 +83453,7 @@
     "company_name": "First Bank & Trust",
     "id": "c19ddb09-a366-491b-8f74-c4e088f343a8",
     "title": "Data Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -86937,7 +87101,7 @@
     "company_name": "Calamos Investments",
     "id": "fcad26d5-da99-4a4a-afb0-bff921831aec",
     "title": "Data Engineer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2026"
     ],
@@ -103923,7 +104087,7 @@
     "company_name": "Blizzard Entertainment",
     "id": "a66d16d8-304f-49d6-ae57-3f9db2d9042c",
     "title": "Animation & Cinematic Tools Engineering Intern - Animation & Cinematic Tools Engineering",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -117842,7 +118006,7 @@
     "company_name": "Rockwell Automation",
     "id": "c61918bd-5ada-4656-a323-df5bf5b467a8",
     "title": "Software Developer/Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -126603,7 +126767,7 @@
     "company_name": "Vizient",
     "id": "8fb17759-1a28-45b3-b121-6e6307c1666c",
     "title": "Data Management Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -139232,7 +139396,7 @@
     "company_name": "NASA Jet Propulsion Laboratory",
     "id": "e04d6353-4982-4bf4-ac14-0b166b6ecaaa",
     "title": "Electrical & Computer Engineering Intern - Flight Communications and Tracking Section - GNSS, Radiometric & Gravity Sensing Instruments Group",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -152171,7 +152335,7 @@
     "company_name": "Aries Global",
     "id": "5f5e08f2-71d3-4ae2-b01c-1c9c38deb834",
     "title": "Data Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -195533,7 +195697,7 @@
     "company_name": "Citi",
     "id": "dc4fde37-ff4b-4326-ad59-9a80cfc0019f",
     "title": "Technology Placement Analyst Intern - Application Development",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -201881,7 +202045,7 @@
     "company_name": "CVS Health",
     "id": "752e7b9a-ef6d-4bb0-883b-ec5cc4e3207c",
     "title": "Innovation & Technology Data Science Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -205246,7 +205410,7 @@
     "company_name": "General Dynamics Information Technology",
     "id": "ca54c597-62db-4da0-94dc-586e386ef525",
     "title": "AI and Estimation Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -222096,7 +222260,7 @@
     "company_name": "General Motors",
     "id": "8efc5434-3c49-410a-90f6-5f6124037e2b",
     "title": "Product Management Intern - Vehicle Autonomy",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -245934,7 +246098,7 @@
     "company_name": "General Motors",
     "id": "a251a7a4-2be2-4567-8c27-fe56f705f40e",
     "title": "Machine Learning Intern - Autonomous Vehicles - Software Validation",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -249151,7 +249315,7 @@
     "company_name": "Garmin",
     "id": "29cc1917-c9cb-4752-93da-a7dcf67711dd",
     "title": "Electronics Technician Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -250257,7 +250421,7 @@
     "company_name": "Jump Trading",
     "id": "95b7110e-12cf-466a-8c11-28c72de75408",
     "title": "Campus Quantitative Researcher Intern - Trading Team PhD/Postdoc",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -275381,7 +275545,7 @@
     "company_name": "The Aerospace Corporation",
     "id": "e9e5a7ad-e923-47e1-9db6-284c1cb7744f",
     "title": "Machine Learning Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -287141,6 +287305,32 @@
   },
   {
     "source": "Simplify",
+    "category": "Software",
+    "company_name": "RTX",
+    "id": "06c5700d-2702-4f7a-a7c1-e713c7de94a4",
+    "title": "Software Engineer Intern",
+    "active": false,
+    "terms": [
+      "Winter 2026"
+    ],
+    "date_updated": 1789598873,
+    "date_posted": 1789516800,
+    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-Intern_01874282",
+    "locations": [
+      "Tucson, AZ"
+    ],
+    "company_url": "https://simplify.jobs/c/RTX",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "Barr",
     "id": "79e0f6b0-0ebd-4559-9d9c-88216eb679cb",
@@ -298678,7 +298868,7 @@
     "company_name": "Definity Financial",
     "id": "b83d94c7-7ca2-4da6-a521-6e5cabc072e7",
     "title": "Technology Business Administration Co-op Intern - IT Business Management",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -311137,7 +311327,7 @@
     "company_name": "The Aerospace Corporation",
     "id": "d4635072-e119-4baf-b36e-a727b1f20c52",
     "title": "Machine Learning Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -318939,7 +319129,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -327495,7 +327687,7 @@
     "company_name": "CIBC",
     "id": "5824240e-2adc-4a7c-9e37-ff62114f248e",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -507018,59 +507210,6 @@
     "degrees": [
       "Bachelor's",
       "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Leidos",
-    "id": "c35d1b43-249a-4765-8cf5-ae533ce5aaa6",
-    "title": "Internal Audit Data Analytics & Automation Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776867416,
-    "date_posted": 1776867126,
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Internal-Audit-Data-Analytics---Automation-Intern_R-00181457",
-    "locations": [
-      "Reston, VA"
-    ],
-    "company_url": "https://simplify.jobs/c/Leidos",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "RTX",
-    "id": "df3e5115-f1d2-477f-b7e8-20a275bf2d04",
-    "title": "Software Engineer Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1776867270,
-    "date_posted": 1776866891,
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-807--1151-E-Hermans-Rd--BLDG-807/XMLNAME-2026-Raytheon-Summer-Intern--Software-Engineer--Onsite-_01840066",
-    "locations": [
-      "Tucson, AZ"
-    ],
-    "company_url": "https://simplify.jobs/c/RTX",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
     ],
     "_sources": [
       "simplify-2026"

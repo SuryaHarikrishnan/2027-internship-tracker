@@ -17,7 +17,7 @@ Ranked by freshness + company tier + role category.
 | 7 | **Anduril** | Software Engineer Intern - Connected Warfare | Washington, DC | Summer 2027 | 2026-12-16 (2d ago) | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) |
 | 8 | **Amazon** | NLP Engineer Intern - Artificial General Intelligence | Boston, MA | Summer 2027 | 2026-12-16 (2d ago) | [Apply](https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) |
 | 9 | **Salesforce** | Finance Intern - Finance Operations Associate | Indianapolis, IN, Atlanta, GA | Summer 2027 | 2026-12-16 (2d ago) | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) |
-| 10 | **Northrop Grumman** | Embedded Software Engineer Intern | Buffalo, NY | Summer 2027 | 2026-12-18 (0d ago) | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765) |
+| 10 | **Northrop Grumman** | Hardware Electronics Engineer Intern | Buffalo, NY | Summer 2027 | 2026-12-18 (0d ago) | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833) |
 | 11 | **Corsair** | Software Engineer Intern: Web Platform | Milpitas, CA | Summer 2027 | 2026-12-18 (0d ago) | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067) |
 | 12 | **Intel** | High Speed SerDes Logic Design Intern | Toronto, Canada |  | 2026-12-17 (1d ago) | [Apply](https://go.vansh.nyc/23S) |
 | 13 | **Genentech** | Computational Sciences Center of Excellence Intern - Analytics and Workflows | South SF | Summer 2027 | 2026-12-16 (2d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040) |
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Dedalus Labs** | Systems Engineer Intern | SF | Winter 2026 | 2026-09-02 (107d ago) | [Apply](https://jobs.ashbyhq.com/dedalus-labs/6037de96-d9c7-418f-ad23-56bb327225a6/application?embed=true) |
 
 ---
-*Generated 2026-12-18 11:39 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-18 15:27 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
