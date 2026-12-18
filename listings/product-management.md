@@ -1,4 +1,4 @@
-# Product Management (258)
+# Product Management (259)
 
 [← back to index](../README.md)
 
@@ -251,6 +251,7 @@
 | [OpusClip](https://jobs.ashbyhq.com/opusclip/501d374d-7d4f-4889-bc53-0a1fd16253ea/application?embed=true) | AI Product Management Intern | Mountain View, CA | Fall 2026 | 2026-08-11 | 129 | simplify-2026 |
 | [LPL Financial Holdings](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Product_R-052918) | Product Intern - Product | Austin, TX, Fort Mill, SC | Summer 2027 | 2026-08-10 | 130 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7670010726514493749) | AI Agent Product Manager Intern - Product Infrastructure-Customer Service Platform | San Jose, CA | Summer 2027 | 2026-08-07 | 133 | simplify-2026 |
+| [Medline](https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Northfield-Illinois/MBA-Intern--Product-Management---Summer-2027_R2615805) | MBA Intern - Product Management | Chicago, IL, Northfield, IL | Summer 2027 | 2026-08-07 | 133 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7668820702623467781) | Product Operations Intern - TikTok Shop Apps and API - MBA | Seattle, WA | Summer 2027 | 2026-08-06 | 134 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7670420017544251701) | AI Product Operations Intern | San Jose, CA | N/A | 2026-08-06 | 134 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7670420287191517493) | Strategy Product Manager Intern - Platform Responsibility | San Jose, CA | Summer 2027 | 2026-08-06 | 134 | simplify-2026 |
