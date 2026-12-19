@@ -1,9 +1,20 @@
-# Other (2103)
+# Other (2115)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Disney](https://go.vansh.nyc/25T) | Site Reliability Engineering Intern | Orlando, FL |  | 2026-12-19 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Revolution Medicines](https://go.vansh.nyc/25R) | R&D Information Operations Intern, Research Informatics | Redwood City, CA |  | 2026-12-19 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Amazon](https://go.vansh.nyc/25D) | Junior Software Development Engineer Intern, Junior Developer Program | Austin, TX |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Amazon](https://go.vansh.nyc/25F) | Junior Software Development Engineer Intern, Junior Developer Program | New York, NY |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Amazon](https://go.vansh.nyc/25G) | Junior Software Development Engineer Intern, Junior Developer Program | Santa Cruz, CA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Amazon](https://go.vansh.nyc/25A) | Junior Software Development Engineer Intern, Junior Developer Program | Sunnyvale, CA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Amazon](https://go.vansh.nyc/25B) | Junior Software Development Engineer Intern, Junior Developer Program | Seattle, WA, Bellevue, WA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Amazon](https://go.vansh.nyc/25z) | Junior Software Development Engineer Intern, Junior Developer Program | Arlington, VA, Herndon, VA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Amazon](https://go.vansh.nyc/25w) | Junior Software Development Engineer Intern, Junior Developer Program | Vancouver, Canada |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Amazon](https://go.vansh.nyc/25x) | Junior Software Development Engineer Intern, Junior Developer Program | Detroit, MI |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Amazon](https://go.vansh.nyc/25y) | Junior Software Development Engineer Intern, Junior Developer Program | Portland, OR |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Apex Clean Energy](https://go.vansh.nyc/25s) | Performance Engineering Associate Intern | Charlottesville, VA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Apex Technology, Inc.](https://go.vansh.nyc/25o) | Software Engineering Intern, FPGA | Los Angeles, CA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Eaton](https://go.vansh.nyc/257) | Software Engineering Intern, Research and Development Engineering | Burlington, Canada |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -25,7 +36,6 @@
 | [Kontoor Brands](https://go.vansh.nyc/25g) | Data & Analytics Intern, Analytics & Data Governance | Greensboro, NC |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Moog](https://go.vansh.nyc/25h) | Design Engineer Intern, Embedded Systems | Blacksburg, VA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Tokio Marine North America Services](https://go.vansh.nyc/25i) | Software Engineer Intern, Application Development | Bala Cynwyd, PA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
-| [Ambiq](https://go.vansh.nyc/25b) | MCU Software Security Intern | Austin, TX |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Rubrik Job Board](https://go.vansh.nyc/25c) | Software Engineering Intern | Palo Alto, CA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Kira Learning](https://go.vansh.nyc/256) | AI Research Engineer Intern | San Francisco, CA, New York, NY |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Brookhaven Lab](https://go.vansh.nyc/251) | Student Assistant Intern, High-Frequency ASIC Design | Upton, NY |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -229,7 +239,6 @@
 | [Philadelphia Gas Works](https://go.vansh.nyc/1YI) | Data Science Intern, Engineering Services | Philadelphia, PA |  | 2026-12-11 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Rescale](https://go.vansh.nyc/1Yq) | Software Engineer Intern, Agent Platform | Remote, United States |  | 2026-12-11 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/1XU) | Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo | Redmond, WA |  | 2026-12-11 | 8 | vanshb03-2026, vanshb03-2027 |
-| [Hologic, Inc.](https://go.vansh.nyc/1XC) | Software Engineer Co-op | Marlborough, MA |  | 2026-12-11 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Southwest Power Pool](https://go.vansh.nyc/1Xj) | Programmer/Developer Intern, IT Corporate Applications | Little Rock, AR |  | 2026-12-10 | 9 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Mission Systems, Inc.](https://go.vansh.nyc/1Xb) | Software Test Engineering Intern | Dedham, MA |  | 2026-12-10 | 9 | vanshb03-2026, vanshb03-2027 |
 | [Bosch](https://go.vansh.nyc/1X8) | A.I. Integration Intern | Albion, IN |  | 2026-12-10 | 9 | vanshb03-2026, vanshb03-2027 |
@@ -368,6 +377,7 @@
 | [Hammond Power Solutions](https://go.vansh.nyc/1SO) | Simulation Platform Developer Co-op | Guelph, Canada |  | 2026-12-04 | 15 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/1T1) | Software Engineer Intern | San Francisco, CA |  | 2026-12-04 | 15 | vanshb03-2026, vanshb03-2027 |
 | [Lux Aeterna](https://go.vansh.nyc/1SB) | Software Engineering Intern, Ground & Operations | Denver, CO |  | 2026-12-04 | 15 | vanshb03-2026, vanshb03-2027 |
+| [Tactile Medical](https://go.vansh.nyc/25L) | Data Analytics Intern, Enablement | Minneapolis, MN |  | 2026-12-04 | 15 | vanshb03-2026, vanshb03-2027 |
 | [ATSG](https://go.vansh.nyc/1Sw) | Cybersecurity Intern, ATG | Wilmington, OH |  | 2026-12-04 | 15 | vanshb03-2026, vanshb03-2027 |
 | [Intact Insurance Specialty Solutions](https://go.vansh.nyc/1Tu) | Cybersecurity Intern | Raleigh, NC |  | 2026-12-04 | 15 | vanshb03-2026, vanshb03-2027 |
 | [Capcom](https://go.vansh.nyc/1Sh) | Data Science & Business Analytics Intern | San Francisco, CA, Remote, United States |  | 2026-12-04 | 15 | vanshb03-2026, vanshb03-2027 |
@@ -551,6 +561,7 @@
 | [Amazon](https://go.vansh.nyc/1M0) | Associate Delivery Consultant Intern, AIML, AWS Professional Services | Toronto, Canada |  | 2026-11-28 | 21 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/1M1) | Associate Delivery Consultant Intern, AIML, AWS Professional Services | Montreal, Canada |  | 2026-11-28 | 21 | vanshb03-2026, vanshb03-2027 |
 | [CARFAX Canada](https://go.vansh.nyc/1Ly) | Developer Co-op | London, Canada |  | 2026-11-27 | 22 | vanshb03-2026, vanshb03-2027 |
+| [Intercept](https://go.vansh.nyc/25P) | Analytics & Intelligence Co-op | Toronto, Canada |  | 2026-11-27 | 22 | vanshb03-2026, vanshb03-2027 |
 | [The Home Depot](https://go.vansh.nyc/1Lv) | Full Stack Software Developer Intern | Canada |  | 2026-11-27 | 22 | vanshb03-2026, vanshb03-2027 |
 | [Ciena](https://go.vansh.nyc/1LK) | Automation Engineer Intern, Global Technical Support | Ottawa, Canada |  | 2026-11-27 | 22 | vanshb03-2026, vanshb03-2027 |
 | [Axis Capital](https://go.vansh.nyc/1KI) | Data Engineer Co-op | Halifax, Canada |  | 2026-11-26 | 23 | vanshb03-2026, vanshb03-2027 |
@@ -760,6 +771,7 @@
 | [State Street](https://go.vansh.nyc/1Lb) | AI Engineering Intern | Cambridge, MA |  | 2026-11-19 | 30 | vanshb03-2026, vanshb03-2027 |
 | [State Street](https://go.vansh.nyc/1Lc) | Data Engineering & Product Intern, Technology | Quincy, MA |  | 2026-11-19 | 30 | vanshb03-2026, vanshb03-2027 |
 | [State Street](https://go.vansh.nyc/1Ld) | Data Engineering & Product Intern, Technology | Boston, MA |  | 2026-11-19 | 30 | vanshb03-2026, vanshb03-2027 |
+| [Hewlett Packard Enterprise](https://go.vansh.nyc/25S) | Product Line Manager Intern, Photonics & Optical Networking | Westford, MA |  | 2026-11-19 | 30 | vanshb03-2026, vanshb03-2027 |
 | [Lucid Motors](https://go.vansh.nyc/1Dw) | Software Engineer Intern, SDET | Newark, CA |  | 2026-11-19 | 30 | vanshb03-2026, vanshb03-2027 |
 | [Idaho National Laboratory](https://go.vansh.nyc/1D6) | Software Engineering Intern, Java/API Development for Neutronics Code | Idaho Falls, ID |  | 2026-11-19 | 30 | vanshb03-2026, vanshb03-2027 |
 | [Carnival Corporation](https://go.vansh.nyc/1CV) | BI Report Developer Intern, Crew Operations | Seattle, WA |  | 2026-11-19 | 30 | vanshb03-2026, vanshb03-2027 |
