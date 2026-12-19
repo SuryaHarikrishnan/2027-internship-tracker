@@ -1,5 +1,193 @@
 [
   {
+    "date_updated": 1797700263,
+    "url": "https://go.vansh.nyc/25U",
+    "locations": [
+      "Pittsburgh, PA"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": true,
+    "company_name": "Applied Visions & Software Design Solutions",
+    "title": "Embedded Systems Engineering Intern",
+    "source": "vanshb03",
+    "id": "9f1bf134-6d05-4816-b66f-f708f59f8cf8",
+    "date_posted": 1797559100,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797700263,
+    "url": "https://go.vansh.nyc/25V",
+    "locations": [
+      "Morrisville, NC"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Teleflex",
+    "title": "Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "34759b06-6303-4eda-b2bd-f0fda633be39",
+    "date_posted": 1797585181,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797700263,
+    "url": "https://go.vansh.nyc/25W",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": true,
+    "company_name": "PKFOD",
+    "title": "Cybersecurity Intern",
+    "source": "vanshb03",
+    "id": "0a6b520c-c2cb-4b0a-babf-8bd4317d4878",
+    "date_posted": 1797632483,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797700263,
+    "url": "https://go.vansh.nyc/25X",
+    "locations": [
+      "Houston, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Atlas Oil",
+    "title": "AI Projects Intern",
+    "source": "vanshb03",
+    "id": "6ce9745d-b11a-49e4-a02e-eee848e7580b",
+    "date_posted": 1797635973,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797700263,
+    "url": "https://go.vansh.nyc/25Y",
+    "locations": [
+      "Lenexa, KS"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Corbion",
+    "title": "Data Lab Intern",
+    "source": "vanshb03",
+    "id": "97ecbee9-c28b-4b6f-b781-8ed33b74961e",
+    "date_posted": 1797636595,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Exowatt",
+    "id": "7ff96ed3-be01-4f9c-8a9a-a08acf9f9411",
+    "title": "Physical Systems & AI Intern - Austin",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1797693709,
+    "date_posted": 1797693631,
+    "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply",
+    "locations": [
+      "Austin, TX",
+      "Miami, FL"
+    ],
+    "company_url": "https://simplify.jobs/c/Exowatt",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Invesco",
+    "id": "fb7e00be-c06e-4da5-ac90-cfa59bc145fa",
+    "title": "Early Career Engineering Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797691296,
+    "date_posted": 1797552000,
+    "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "company_url": "https://simplify.jobs/c/Invesco",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Invesco",
+    "id": "caac545c-66f9-49ee-812a-fd09427bf227",
+    "title": "Early Career Intern - Engineering",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797691295,
+    "date_posted": 1797552000,
+    "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "company_url": "https://simplify.jobs/c/Invesco",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "source": "Simplify",
     "category": "Product",
     "company_name": "Zoox",
@@ -278628,7 +278816,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],

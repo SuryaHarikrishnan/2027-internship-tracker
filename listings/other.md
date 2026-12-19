@@ -1,4 +1,4 @@
-# Other (2115)
+# Other (2120)
 
 [← back to index](../README.md)
 
@@ -15,6 +15,9 @@
 | [Amazon](https://go.vansh.nyc/25w) | Junior Software Development Engineer Intern, Junior Developer Program | Vancouver, Canada |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/25x) | Junior Software Development Engineer Intern, Junior Developer Program | Detroit, MI |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/25y) | Junior Software Development Engineer Intern, Junior Developer Program | Portland, OR |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Corbion](https://go.vansh.nyc/25Y) | Data Lab Intern | Lenexa, KS |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Atlas Oil](https://go.vansh.nyc/25X) | AI Projects Intern | Houston, TX |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
+| [PKFOD](https://go.vansh.nyc/25W) | Cybersecurity Intern | New York, NY |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Apex Clean Energy](https://go.vansh.nyc/25s) | Performance Engineering Associate Intern | Charlottesville, VA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Apex Technology, Inc.](https://go.vansh.nyc/25o) | Software Engineering Intern, FPGA | Los Angeles, CA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Eaton](https://go.vansh.nyc/257) | Software Engineering Intern, Research and Development Engineering | Burlington, Canada |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -24,7 +27,9 @@
 | [Disney](https://go.vansh.nyc/24Y) | AI Software Engineering Intern | Orlando, FL |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [GoFundMe](https://go.vansh.nyc/24W) | Infrastructure Security Intern | San Francisco, CA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Arup](https://go.vansh.nyc/24z) | Geospatial Digital Consulting Intern | New York, NY |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Teleflex](https://go.vansh.nyc/25V) | Software Engineering Intern | Morrisville, NC |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Prosper Global](https://go.vansh.nyc/249) | Geospatial Analytics & Mapping Intern | Remote, United States |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Applied Visions & Software Design Solutions](https://go.vansh.nyc/25U) | Embedded Systems Engineering Intern | Pittsburgh, PA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Pika](https://go.vansh.nyc/24l) | Growth Analytics Intern, Applied AI | Palo Alto, CA |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Extant Aerospace](https://go.vansh.nyc/248) | Cybersecurity Intern | Melbourne, FL |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Braze](https://go.vansh.nyc/25p) | Application Security Intern | New York, NY |  | 2026-12-18 | 1 | vanshb03-2026, vanshb03-2027 |
