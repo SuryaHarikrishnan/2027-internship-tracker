@@ -25,7 +25,7 @@ python scripts/track.py render   # writes APPLICATIONS.md
 
 ## Listings
 
-**6581 active listings** across 6 categories. Last refreshed: 2026-12-19 11:05 UTC.
+**6581 active listings** across 6 categories. Last refreshed: 2026-12-19 14:45 UTC.
 
 Browse by category below, or go straight to **[today's Top 20 picks](TOP20.md)**.
 
