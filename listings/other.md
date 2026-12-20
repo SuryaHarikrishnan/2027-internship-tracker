@@ -1,9 +1,15 @@
-# Other (2131)
+# Other (2137)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Saint-Gobain](https://go.vansh.nyc/26p) | Manufacturing Data & Business Intelligence Intern | New York, NY |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Chicago Transit Authority](https://go.vansh.nyc/26o) | Project and Data Analytics Intern | Chicago, IL |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Chicago Transit Authority](https://go.vansh.nyc/26n) | Safety Data Analyst Intern | Chicago, IL |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Chicago Transit Authority](https://go.vansh.nyc/26m) | Safety Computer Asset/Data Analysis Intern | Chicago, IL |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Chicago Transit Authority](https://go.vansh.nyc/26l) | Transit Data Analyst Intern | Chicago, IL |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Spectrum Brands](https://go.vansh.nyc/26k) | AI & Automation Development Intern | United States |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Disney](https://go.vansh.nyc/25T) | Site Reliability Engineering Intern | Orlando, FL |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Revolution Medicines](https://go.vansh.nyc/25R) | R&D Information Operations Intern, Research Informatics | Redwood City, CA |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Code Metal](https://go.vansh.nyc/26d) | Research Intern, Formal Methods | Boston, MA |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
