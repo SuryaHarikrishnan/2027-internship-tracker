@@ -1,5 +1,55 @@
 [
   {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "iA Financial Group",
+    "id": "a5cb8f45-0faa-41ca-9868-b2fe30f4acf0",
+    "title": "Investment Data Management and Governance Analyst Student Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797775575,
+    "date_posted": 1797724800,
+    "url": "https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509",
+    "locations": [
+      "Montreal, QC, Canada",
+      "Qu\u00e9bec City, QC, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/IA-Financial-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1797771901,
+    "url": "https://go.vansh.nyc/26h",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Unanet",
+    "title": "AI Data Strategy Intern",
+    "source": "vanshb03",
+    "id": "2b7e5d14-2fec-4945-b2d9-da4a52a23250",
+    "date_posted": 1797613441,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1797758345,
     "url": "https://go.vansh.nyc/1Rs",
     "locations": [
@@ -17013,7 +17063,7 @@
     "company_name": "Infleqtion",
     "id": "db5993e3-db90-4772-a60b-484a327a7631",
     "title": "Test Automation Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -17337,7 +17387,7 @@
     "company_name": "Infleqtion",
     "id": "e9014c8d-c8f6-4711-85e7-e93bb3c39779",
     "title": "Embedded Systems Intern - Hardware Acceleration for QEC",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -17395,7 +17445,7 @@
     "company_name": "Infleqtion",
     "id": "d3af9d37-c58d-48d3-86a3-016288595b85",
     "title": "Embedded Systems Intern - Time-Sensitive Networks",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -34285,6 +34335,34 @@
       "St. Louis, MO"
     ],
     "company_url": "https://simplify.jobs/c/Post-Holdings",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Stifel",
+    "id": "1cfa42f2-8398-4025-9522-9d0d9bac7934",
+    "title": "Data Analyst Intern",
+    "active": false,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1796857923,
+    "date_posted": 1796774400,
+    "url": "https://careers-stifel.icims.com/jobs/11510/job?mobile=true&needsRedirect=false",
+    "locations": [
+      "St. Louis, MO"
+    ],
+    "company_url": "https://simplify.jobs/c/Stifel",
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [
@@ -164509,34 +164587,6 @@
   },
   {
     "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Stifel",
-    "id": "d3e3302c-314b-4f84-aa21-6fa5e88e2bb8",
-    "title": "Data Analyst Intern",
-    "active": true,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1793428202,
-    "date_posted": 1777037340,
-    "url": "https://stifel.jibeapply.com/jobs/9137?icims=1",
-    "locations": [
-      "St. Louis, MO"
-    ],
-    "company_url": "https://simplify.jobs/c/Stifel",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026",
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "source": "Simplify",
     "category": "Hardware",
     "company_name": "Morph Labs",
     "id": "aa2c7268-6de0-4779-a6f3-3bb996208ee7",
@@ -279184,7 +279234,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -437405,7 +437455,7 @@
     "company_name": "1X",
     "id": "cce4a124-68d8-4941-9fff-ddbee5dfc0b3",
     "title": "AI Residency Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Fall 2026"
     ],
@@ -471127,33 +471177,6 @@
     "sponsorship": "Other",
     "degrees": [
       "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Kimley-Horn",
-    "id": "a9e4963e-9c03-4c04-baac-918844cc6375",
-    "title": "Experienced Civil Engineer-in-Training - Land Development",
-    "active": false,
-    "terms": [
-      "N/A"
-    ],
-    "date_updated": 1779835519,
-    "date_posted": 1777039609,
-    "url": "https://careers-kimley-horn.icims.com/jobs/23627/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "St Paul, MN"
-    ],
-    "company_url": "https://simplify.jobs/c/Kimley-Horn",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
     ],
     "_sources": [
       "simplify-2026"
@@ -508197,6 +508220,32 @@
   },
   {
     "source": "Simplify",
+    "category": "Software",
+    "company_name": "Savannah River National Laboratory",
+    "id": "a5e59c3a-7030-46cd-8daa-99308ceb287d",
+    "title": "Software Developer ASPIRE Undergraduate Intern",
+    "active": false,
+    "terms": [
+      "Summer 2026"
+    ],
+    "date_updated": 1777068541,
+    "date_posted": 1777068414,
+    "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2062",
+    "locations": [
+      "North Augusta, SC"
+    ],
+    "company_url": "https://simplify.jobs/c/Savannah-River-National-Laboratory",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "Itron",
     "id": "c5ff7859-ee64-4ded-8ead-b4cd885d8bf0",
@@ -508238,162 +508287,6 @@
       "Fort Wayne, IN"
     ],
     "company_url": "https://simplify.jobs/c/DuCharme-McMillen-Associates",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Product",
-    "company_name": "Royal Bank of Canada",
-    "id": "6d0a99c3-26b2-432f-a176-97fe6fe5ad14",
-    "title": "Global Asset Management \u2013 Product Management Intern",
-    "active": false,
-    "terms": [
-      "Fall 2026",
-      "Winter 2026"
-    ],
-    "date_updated": 1777039788,
-    "date_posted": 1777039550,
-    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2026-Global-Asset-Management--Product-Management-Intern-Fall-Winter--8-months-_R-0000169633",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "Savannah River National Laboratory",
-    "id": "dbb176e9-6cbd-4572-b528-893a2189379c",
-    "title": "Software Developer ASPIRE Undergraduate Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777039741,
-    "date_posted": 1777039591,
-    "url": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2048",
-    "locations": [
-      "North Augusta, SC"
-    ],
-    "company_url": "https://simplify.jobs/c/Savannah-River-National-Laboratory",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Hardware",
-    "company_name": "Robert Bosch Venture Capital",
-    "id": "37e2d03b-a044-4334-bab9-9949fc0d4015",
-    "title": "Vehicle Test Engineering Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777039741,
-    "date_posted": 1777039605,
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000122679019",
-    "locations": [
-      "Plymouth, MI"
-    ],
-    "company_url": "https://simplify.jobs/c/Bosch",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Hardware",
-    "company_name": "Robert Bosch Venture Capital",
-    "id": "842cc8f9-2dde-46a5-b0c3-824fc9313220",
-    "title": "Automotive Technician Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777039741,
-    "date_posted": 1777039656,
-    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000113214232",
-    "locations": [
-      "Plymouth, MI"
-    ],
-    "company_url": "https://simplify.jobs/c/Bosch",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "Palantir",
-    "id": "a40eeecb-2655-4172-8dad-cedc88e6fc40",
-    "title": "Year at Palantir \u2013 Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777039731,
-    "date_posted": 1777039500,
-    "url": "https://jobs.lever.co/palantir/9410b487-c6c0-4178-903c-3311ce6b1861/apply",
-    "locations": [
-      "Washington, DC"
-    ],
-    "company_url": "https://simplify.jobs/c/Palantir",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Stifel",
-    "id": "22115bc7-24f2-41c3-bde2-365c65e14eb0",
-    "title": "Data Analyst Intern - Summer 2026",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777039561,
-    "date_posted": 1777039502,
-    "url": "https://careers-stifel.icims.com/jobs/9137/job?mobile=true&needsRedirect=false",
-    "locations": [
-      "St. Louis, MO"
-    ],
-    "company_url": "https://simplify.jobs/c/Stifel",
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [

@@ -1,4 +1,4 @@
-# Other (2130)
+# Other (2131)
 
 [← back to index](../README.md)
 
@@ -27,6 +27,7 @@
 | [Corning](https://go.vansh.nyc/24Z) | Software Engineering Intern | Fairport, NY |  | 2026-12-18 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Sephora](https://go.vansh.nyc/250) | Applied AI & Automation Intern | San Francisco, CA |  | 2026-12-18 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Disney](https://go.vansh.nyc/24Y) | AI Software Engineering Intern | Orlando, FL |  | 2026-12-18 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Unanet](https://go.vansh.nyc/26h) | AI Data Strategy Intern | Remote, United States |  | 2026-12-18 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Unanet](https://go.vansh.nyc/26g) | AI Builder Intern | Remote, United States |  | 2026-12-18 | 2 | vanshb03-2026, vanshb03-2027 |
 | [GoFundMe](https://go.vansh.nyc/24W) | Infrastructure Security Intern | San Francisco, CA |  | 2026-12-18 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Arup](https://go.vansh.nyc/24z) | Geospatial Digital Consulting Intern | New York, NY |  | 2026-12-18 | 2 | vanshb03-2026, vanshb03-2027 |

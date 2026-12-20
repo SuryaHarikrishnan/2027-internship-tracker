@@ -1,4 +1,4 @@
-# Hardware Engineering (851)
+# Hardware Engineering (848)
 
 [← back to index](../README.md)
 
@@ -55,10 +55,7 @@
 | [RFA Engineering](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc) | Software Engineer Intern | Dubuque, IA | Summer 2027 | 2026-12-15 | 5 | simplify-2026 |
 | [Renesas Electronics](https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530) | Embedded Electronics Intern | Bourne End, UK | Summer 2027 | 2026-12-15 | 5 | simplify-2026 |
 | [AMETEK](https://jobs.ametek.com/job/Leicester-Student-Placement-Electronics-Engineer-LEC-LE49JD/1458666800/?ats=successfactors) | Electronics Engineer Intern | Leicester, UK | N/A | 2026-12-15 | 5 | simplify-2026 |
-| [Infleqtion](https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply) | Test Automation Engineer Intern | Louisville, CO | Summer 2027 | 2026-12-15 | 5 | simplify-2026 |
 | [Twenty-Six Defense](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753) | Electrical Engineer Intern | Roanoke, VA | Summer 2027 | 2026-12-15 | 5 | simplify-2026 |
-| [Infleqtion](https://apply.workable.com/coldquanta/j/588EF5FDD7/apply) | Embedded Systems Intern - Hardware Acceleration for QEC | Madison, WI, Chicago, IL, Louisville, CO | Summer 2027 | 2026-12-15 | 5 | simplify-2026 |
-| [Infleqtion](https://apply.workable.com/coldquanta/j/08C5925B21/apply) | Embedded Systems Intern - Time-Sensitive Networks | Madison, WI, Chicago, IL, Louisville, CO | Summer 2027 | 2026-12-15 | 5 | simplify-2026 |
 | [AMETEK](https://jobs.ametek.com/job/San-Diego-FPGA-Engineering-Intern-CA-92121/1457438700/?ats=successfactors) | FPGA Engineer Intern | San Diego, CA | N/A | 2026-12-15 | 5 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [AMETEK](https://jobs.ametek.com/job/Franklin-Electrical-Engineering-Intern-MA-02038/1458447100/?ats=successfactors) | Electrical Engineer Intern | Franklin, MA | N/A | 2026-12-15 | 5 | simplify-2026 |
 | [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HIG-PSE-Component-Validation_JR119814) | HBM Component Validation Intern | Boise, ID | N/A | 2026-12-15 | 5 | simplify-2026 |
