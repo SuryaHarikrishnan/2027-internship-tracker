@@ -8,10 +8,10 @@ Ranked by freshness + company tier + role category.
 
 | # | Company | Role | Location | Terms | Date Posted | Apply |
 |---|---|---|---|---|---|---|
-| 1 | **Tesla** | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | Summer 2027 | 2026-12-19 (2d ago) | [Apply](https://www.tesla.com/careers/search/job/293527) |
-| 2 | **Amazon** | Junior Software Development Engineer Intern, Junior Developer Program | Vancouver, Canada |  | 2026-12-18 (3d ago) | [Apply](https://go.vansh.nyc/25w) |
-| 3 | **Salesforce** | Product & Program Management Intern | SF, NYC | Summer 2027 | 2026-12-18 (3d ago) | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) |
-| 4 | **Microsoft** | Research Intern - AI Systems Architecture & Codesign | Redmond, WA, Mountain View, CA, United States | Summer 2027 | 2026-12-18 (3d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557140508) |
+| 1 | **Microsoft** | Applied Scientist Intern - Multi-Person Tracking | Cambridge, UK | N/A | 2026-12-21 (0d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557140133) |
+| 2 | **Tesla** | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | Summer 2027 | 2026-12-19 (2d ago) | [Apply](https://www.tesla.com/careers/search/job/293527) |
+| 3 | **Amazon** | Junior Software Development Engineer Intern, Junior Developer Program | Vancouver, Canada |  | 2026-12-18 (3d ago) | [Apply](https://go.vansh.nyc/25w) |
+| 4 | **Salesforce** | Product & Program Management Intern | SF, NYC | Summer 2027 | 2026-12-18 (3d ago) | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) |
 | 5 | **Meta** | Research Scientist Intern - AI & Compute Foundation, MTIA Software | London, UK | N/A | 2026-12-18 (3d ago) | [Apply](https://www.metacareers.com/jobs/2700681457060166) |
 | 6 | **Apple** | Data Science Intern - Data Science and Evaluation Methods, Siri Agentic Evaluation | Cambridge, UK | N/A | 2026-12-18 (3d ago) | [Apply](https://jobs.apple.com/en-us/details/200701681) |
 | 7 | **Boston Dynamics** | Software Engineer Intern - Multiple Teams | Waltham, MA | Summer 2027 | 2026-12-18 (3d ago) | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Dedalus Labs** | Systems Engineer Intern | SF | Winter 2026 | 2026-09-02 (110d ago) | [Apply](https://jobs.ashbyhq.com/dedalus-labs/6037de96-d9c7-418f-ad23-56bb327225a6/application?embed=true) |
 
 ---
-*Generated 2026-12-21 13:37 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-21 18:17 UTC — rankings update with each refresh. See [README](README.md) for all listings.*

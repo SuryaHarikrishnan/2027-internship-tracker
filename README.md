@@ -25,18 +25,18 @@ python scripts/track.py render   # writes APPLICATIONS.md
 
 ## Listings
 
-**6593 active listings** across 6 categories. Last refreshed: 2026-12-21 13:37 UTC.
+**6571 active listings** across 6 categories. Last refreshed: 2026-12-21 18:17 UTC.
 
 Browse by category below, or go straight to **[today's Top 20 picks](TOP20.md)**.
 
 | Category | Active listings |
 |---|---|
-| [Data Science, AI & Machine Learning](listings/data-science-ai-machine-learning.md) | 1878 |
-| [Hardware Engineering](listings/hardware-engineering.md) | 843 |
-| [Other](listings/other.md) | 2147 |
-| [Product Management](listings/product-management.md) | 259 |
-| [Quantitative Finance](listings/quantitative-finance.md) | 173 |
-| [Software Engineering](listings/software-engineering.md) | 1293 |
+| [Data Science, AI & Machine Learning](listings/data-science-ai-machine-learning.md) | 1873 |
+| [Hardware Engineering](listings/hardware-engineering.md) | 839 |
+| [Other](listings/other.md) | 2138 |
+| [Product Management](listings/product-management.md) | 260 |
+| [Quantitative Finance](listings/quantitative-finance.md) | 174 |
+| [Software Engineering](listings/software-engineering.md) | 1287 |
 
 ---
 **[Domestic India roles](listings/domestic-india.md)** -- a separate, auto-refreshed list of India-based postings pulled directly from a few big tech companies' own career-site APIs, every ~3 days. List only -- not part of the auto-refresh above and not integrated with the application tracker.
