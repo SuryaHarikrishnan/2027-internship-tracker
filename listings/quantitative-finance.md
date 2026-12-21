@@ -1,9 +1,11 @@
-# Quantitative Finance (174)
+# Quantitative Finance (176)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Santander](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055) | Risk Model Development Intern | Boston, MA | Summer 2027 | 2026-12-21 | 0 | simplify-2026 |
+| [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1) | Credit Modeling Intern - Credit Modeling & Methodology | Toronto, ON, Canada | Summer 2027 | 2026-12-21 | 0 | simplify-2026 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | Summer 2027 | 2026-12-21 | 0 | simplify-2026 |
 | [Burford Capital](https://apply.workable.com/burford-capital/j/620DED398F/apply) | Summer Analyst Intern | NYC | Summer 2027 | 2026-12-18 | 3 | simplify-2026 |
 | [Burford Capital](https://apply.workable.com/burford-capital/j/23CB1335AC/apply) | Summer Analyst Intern | London, UK | Summer 2027 | 2026-12-18 | 3 | simplify-2026 |
