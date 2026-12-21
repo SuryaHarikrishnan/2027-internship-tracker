@@ -1,6 +1,225 @@
 [
   {
     "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Metrea",
+    "id": "e9a8f513-6327-4416-ae11-b2b31976ce2d",
+    "title": "Engineer Co-op",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797852095,
+    "date_posted": 1795200979,
+    "url": "https://www.metrea.aero/careers/jobs/apply?gh_jid=4488685009",
+    "locations": [
+      "Victor, NY"
+    ],
+    "company_url": "https://simplify.jobs/c/Metrea",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "SPAICE Technology",
+    "id": "bf3a9d5a-4f0d-43a5-96ee-75a9bb708b03",
+    "title": "Computer Vision Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797852061,
+    "date_posted": 1797811200,
+    "url": "https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b/application?embed=true",
+    "locations": [
+      "London, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/SPAICE-Technology",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1797848080,
+    "url": "https://go.vansh.nyc/1nJ",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Stripe",
+    "title": "Data Analyst Intern",
+    "source": "vanshb03",
+    "id": "fc8233cc-5c02-4e1d-b5c0-5fb369428195",
+    "date_posted": 1790893239,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797829511,
+    "url": "https://go.vansh.nyc/26B",
+    "locations": [
+      "Albuquerque, NM"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": true,
+    "company_name": "Sandia National Laboratories",
+    "title": "Intern Rd Undergraduate Summer Computer Science Research Institute Csri Onsite",
+    "source": "vanshb03",
+    "id": "8ecf5f05-03f3-443e-8b9f-bd57df010a6d",
+    "date_posted": 1797815333,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797815505,
+    "url": "https://go.vansh.nyc/26v",
+    "locations": [
+      "Mason, OH"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Software Development Intern",
+    "source": "vanshb03",
+    "id": "ebcc48a0-2e01-4b32-bda0-d3f88712b3a9",
+    "date_posted": 1797815333,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797815505,
+    "url": "https://go.vansh.nyc/26w",
+    "locations": [
+      "Costa Mesa, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "241a5662-6790-4ed7-b79d-ed052f6169e7",
+    "date_posted": 1797815333,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797815505,
+    "url": "https://go.vansh.nyc/26x",
+    "locations": [
+      "Mason, OH"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program AI Software Development Intern",
+    "source": "vanshb03",
+    "id": "7323b04c-e1cc-4978-8612-018ffb24be11",
+    "date_posted": 1797815333,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797815505,
+    "url": "https://go.vansh.nyc/26y",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Infrastructure Security Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "b41a981e-205b-4439-a860-80f36ca76fec",
+    "date_posted": 1797815333,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797815505,
+    "url": "https://go.vansh.nyc/26z",
+    "locations": [
+      "Maryland Heights, MO"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Software Development Intern",
+    "source": "vanshb03",
+    "id": "c4779c8d-e853-4e8d-b736-1783bcf8d137",
+    "date_posted": 1797815333,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797815304,
+    "url": "https://go.vansh.nyc/26u",
+    "locations": [
+      "North Chicago, IL"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "AbbVie",
+    "title": "Undergraduate Business Technology Solutions Intern, Data & Software Engineering",
+    "source": "vanshb03",
+    "id": "5153c339-fd53-452c-94b5-ebf851391450",
+    "date_posted": 1797802437,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
     "category": "Software",
     "company_name": "AbbVie",
     "id": "1ebf7262-59a4-436a-b566-852705123aaa",
@@ -29,7 +248,7 @@
     "date_updated": 1797800704,
     "url": "https://go.vansh.nyc/26t",
     "locations": [
-      "United States"
+      "Brentwood, MO"
     ],
     "sponsorship": "Other",
     "active": true,
@@ -71,7 +290,7 @@
     "date_updated": 1797800703,
     "url": "https://go.vansh.nyc/26s",
     "locations": [
-      "United States"
+      "Indianapolis, IN"
     ],
     "sponsorship": "Other",
     "active": true,
@@ -4565,7 +4784,7 @@
     "company_name": "Northrop Grumman",
     "id": "fceead39-b0e5-4b02-8d4e-6728dbd1e602",
     "title": "Hardware Electronics Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -4613,7 +4832,7 @@
     "company_name": "Northrop Grumman",
     "id": "824818a5-4410-4f46-b9e2-5c1ac74ea90c",
     "title": "Embedded Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -4642,7 +4861,7 @@
     "company_name": "Northrop Grumman",
     "id": "2fb8216a-906a-4b5f-a731-81778b96edfe",
     "title": "Software Digital Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -10698,7 +10917,7 @@
     "company_name": "Synopsys",
     "id": "b58e9869-58c1-41a3-9bb0-d192835a5a06",
     "title": "S&D Design Intern - Computational Geometry",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -20419,7 +20638,7 @@
     "company_name": "Salesforce",
     "id": "a48677cd-fbfb-468a-9d71-5f2db7309c9e",
     "title": "AI Builder Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -22805,7 +23024,7 @@
     "company_name": "Parsons",
     "id": "09b36260-b58c-4582-850d-9ee04409b99d",
     "title": "Electrical Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -23661,7 +23880,7 @@
     "company_name": "Rockwell Automation",
     "id": "f561e207-adf4-4bdd-9e17-d79ae42e8b7d",
     "title": "Robotics Research Co-op - Physical AI",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -29159,7 +29378,7 @@
     "company_name": "Royal Bank of Canada",
     "id": "3a86732d-0760-4bd6-87f0-0f63ecff786f",
     "title": "Wealth Management Data Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -32213,7 +32432,7 @@
     "company_name": "Royal Bank of Canada",
     "id": "76fb01b5-3efd-46dc-9a74-2111ad2b30b1",
     "title": "Wealth Management Technology/Developer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -33539,7 +33758,7 @@
     "company_name": "Caterpillar",
     "id": "f3605420-1abe-4a36-9a71-adf4c1d8f364",
     "title": "Corporate Intern - Autonomy & Intelligent Systems Engineering",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -39908,7 +40127,7 @@
     "company_name": "Synopsys",
     "id": "d969f4a7-068d-48ad-a4f3-0fcf14f0f5c3",
     "title": "R&D Intern - AI-Driven FPGA",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -42975,7 +43194,7 @@
     "company_name": "UK Atomic Energy Authority",
     "id": "317260ae-8aee-4ce2-a46a-8210ff04f4a0",
     "title": "Mechatronics Intern - Race",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -79270,7 +79489,7 @@
     "company_name": "ManTech",
     "id": "907ac2b0-1ba3-4cc3-bce0-e61334c9d123",
     "title": "C++ Developer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -88704,7 +88923,7 @@
     "company_name": "Rolls-Royce",
     "id": "e02d7030-30ac-407a-9855-1a49d83479e1",
     "title": "FPGA Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],
@@ -94661,7 +94880,7 @@
     "company_name": "AI Security Institute",
     "id": "11ea2e35-1022-4acb-968a-8d8381dcc2f5",
     "title": "Red Team Researcher Resident - Red Team",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -134194,27 +134413,6 @@
   },
   {
     "date_updated": 1794211593,
-    "url": "https://go.vansh.nyc/1nJ",
-    "locations": [
-      "Toronto, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Stripe",
-    "title": "Data Analyst Intern",
-    "source": "vanshb03",
-    "id": "fc8233cc-5c02-4e1d-b5c0-5fb369428195",
-    "date_posted": 1790893239,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Spring",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1794211593,
     "url": "https://go.vansh.nyc/1nK",
     "locations": [
       "Malvern, PA"
@@ -141728,7 +141926,7 @@
     "company_name": "Cintas",
     "id": "93fee1f3-52c2-4e39-b47d-88c9185693aa",
     "title": "IT Intern \u2013 Engineer - Customer Channels",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -173318,7 +173516,7 @@
     "company_name": "Qube Research & Technologies",
     "id": "2ef8d3a4-d742-471f-81ab-d84c40ed6070",
     "title": "Data Engineering Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -179772,7 +179970,7 @@
     "company_name": "HP IQ",
     "id": "88e69973-8eee-44d0-91fe-a0c3dce55ece",
     "title": "Product Design Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -215011,7 +215209,7 @@
     "company_name": "RTX",
     "id": "a5702f5f-906d-4b1f-8b18-e4034368a2cb",
     "title": "Software Engineer Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -258638,7 +258836,7 @@
     "company_name": "Stripe",
     "id": "c8b772fa-9433-4ff4-8516-2c6249a464dd",
     "title": "Data Scientist Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -258666,7 +258864,7 @@
     "company_name": "Stripe",
     "id": "cb963062-e51b-4ae6-999e-695c504dfd52",
     "title": "Data Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -258695,7 +258893,7 @@
     "company_name": "Stripe",
     "id": "8d662f47-4018-4534-bc0e-e3a416371581",
     "title": "Data Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027",
       "Summer 2028"
@@ -258723,7 +258921,7 @@
     "company_name": "Stripe",
     "id": "d9bb2856-f02d-4539-b7c0-81e9ade1a86b",
     "title": "Data Scientist Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -259151,7 +259349,7 @@
     "company_name": "The Home Depot",
     "id": "e16ac71f-72f4-4100-b277-2a92a88c6d05",
     "title": "AI Machine Learning Developer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -274964,7 +275162,7 @@
     "company_name": "Booz Allen",
     "id": "c0f5bb29-73b3-4d6d-ae4a-8630ce8569e6",
     "title": "Quantum Research Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -305050,7 +305248,7 @@
     "company_name": "Robinhood",
     "id": "1db1012e-71c6-49b5-9a0e-3399dce55cea",
     "title": "Software Engineer Intern - Android - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -360921,7 +361119,7 @@
     "company_name": "HP IQ",
     "id": "0520e2cb-e59c-4d5a-a2a8-9dbd3e17a76a",
     "title": "Software Engineer Intern - Product & Developer Productivity - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -507565,32 +507763,6 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "Chamberlain Group",
-    "id": "ca78020b-a0c8-4bb4-9a33-d7f0e6c2ac30",
-    "title": "Myq Front End Developer Intern - Android or iOS",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777079402,
-    "date_posted": 1777079210,
-    "url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group/job/Oak-Brook-IL/Intern--myQ-Front-End-Developer--Android-or-iOS---Summer-2026-_JR29298",
-    "locations": [
-      "Western Springs, IL"
-    ],
-    "company_url": "https://simplify.jobs/c/Chamberlain-Group",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
     ]
   },
   {

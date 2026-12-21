@@ -16,13 +16,13 @@ Ranked by freshness + company tier + role category.
 | 6 | **Apple** | Data Science Intern - Data Science and Evaluation Methods, Siri Agentic Evaluation | Cambridge, UK | N/A | 2026-12-18 (3d ago) | [Apply](https://jobs.apple.com/en-us/details/200701681) |
 | 7 | **Boston Dynamics** | Software Engineer Intern - Multiple Teams | Waltham, MA | Summer 2027 | 2026-12-18 (3d ago) | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
 | 8 | **Netflix** | Internet Measurement Research Intern - Openconnect Edge & Traffic Control | LA, Los Gatos, CA | Summer 2027 | 2026-12-18 (3d ago) | [Apply](https://explore.jobs.netflix.net/careers/job/790320171999) |
-| 9 | **AbbVie** | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Summer 2027 | 2026-12-20 (1d ago) | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
+| 9 | **AbbVie** | Undergraduate Business Technology Solutions Intern, Data & Software Engineering | North Chicago, IL |  | 2026-12-20 (1d ago) | [Apply](https://go.vansh.nyc/26u) |
 | 10 | **NVIDIA** | Developer Relations Intern, Physical AI | Santa Clara, CA |  | 2026-12-15 (6d ago) | [Apply](https://go.vansh.nyc/23v) |
 | 11 | **Anduril** | Software Engineer Intern - Connected Warfare | Washington, DC | Summer 2027 | 2026-12-16 (5d ago) | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) |
 | 12 | **Virtu Financial** | Site Reliability Engineer Intern | New York, NY |  | 2026-12-18 (3d ago) | [Apply](https://go.vansh.nyc/25r) |
 | 13 | **Accenture** | AI/ML Computational Scientist Intern | Boston, MA, Seattle, WA, Orlando, FL, Houston, TX, Nashville, TN, SF, Austin, TX, Detroit, MI, Cleveland, OH, LA, Miami, FL, Morristown, NJ, Dallas, TX, Raleigh, NC, Redmond, WA, Philadelphia, PA, Chicago, IL, Charlotte, NC, Arlington County, Arlington, VA, St. Louis, MO, Milwaukee, WI, Carmel, IN, Pittsburgh, PA, Sacramento, CA, Walnut Creek, CA, Kirkland, WA, Albany, NY, Scottsdale, AZ, Columbus, OH, Hartford, CT, Oklahoma City, OK, NYC, Minneapolis, MN, Denver, CO, Mountain View, CA, Atlanta, GA, San Diego, CA, St. Petersburg, FL, Cincinnati, OH, Overland Park, KS | N/A | 2026-12-18 (3d ago) | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863) |
 | 14 | **Genentech** | Summer Intern: AI for Biology and Translation | SF | Summer 2027 | 2026-12-18 (3d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770) |
-| 15 | **Northrop Grumman** | Hardware Electronics Engineer Intern | Buffalo, NY | Summer 2027 | 2026-12-18 (3d ago) | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833) |
+| 15 | **Asana** | Software Engineer Intern | Vancouver, BC, Canada | Summer 2027 | 2026-12-10 (11d ago) | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
 
 ## 🚀 Top 5 Startups — YC-backed, actively hiring
 
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Dedalus Labs** | Systems Engineer Intern | SF | Winter 2026 | 2026-09-02 (110d ago) | [Apply](https://jobs.ashbyhq.com/dedalus-labs/6037de96-d9c7-418f-ad23-56bb327225a6/application?embed=true) |
 
 ---
-*Generated 2026-12-21 00:19 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-21 13:37 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
