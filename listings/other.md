@@ -1,4 +1,4 @@
-# Other (2137)
+# Other (2139)
 
 [← back to index](../README.md)
 
@@ -17,6 +17,8 @@
 | [Siemens Digital Industries Software](https://go.vansh.nyc/26x) | Strategic Student Program AI Software Development Intern | Mason, OH |  | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Siemens Digital Industries Software](https://go.vansh.nyc/26y) | Strategic Student Program Infrastructure Security Software Engineering Intern | Huntsville, AL |  | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Siemens Digital Industries Software](https://go.vansh.nyc/26z) | Strategic Student Program Software Development Intern | Maryland Heights, MO |  | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
+| [State Street](https://go.vansh.nyc/272) | Software Engineer Intern, AI Engineering Technology | Boston, MA, Quincy, MA |  | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Element Biosciences](https://go.vansh.nyc/271) | Software Development Intern | San Diego, CA |  | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Insulet Corporation](https://go.vansh.nyc/26T) | Product Analytics Intern | United States |  | 2026-12-21 | 0 | vanshb03-2026, vanshb03-2027 |
 | [AbbVie](https://go.vansh.nyc/26u) | Undergraduate Business Technology Solutions Intern, Data & Software Engineering | North Chicago, IL |  | 2026-12-20 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Taleo Social Sourcing](https://go.vansh.nyc/26W) | Computational Design Intern | Omaha, NE |  | 2026-12-20 | 1 | vanshb03-2026, vanshb03-2027 |

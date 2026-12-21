@@ -1,5 +1,48 @@
 [
   {
+    "date_updated": 1797894524,
+    "url": "https://go.vansh.nyc/272",
+    "locations": [
+      "Boston, MA",
+      "Quincy, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "State Street",
+    "title": "Software Engineer Intern, AI Engineering Technology",
+    "source": "vanshb03",
+    "id": "0a77b1ee-3c48-439f-ae2b-b6934f9dcf62",
+    "date_posted": 1797811200,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797892812,
+    "url": "https://go.vansh.nyc/271",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Element Biosciences",
+    "title": "Software Development Intern",
+    "source": "vanshb03",
+    "id": "871e2ad7-a1af-4953-9808-2e37f332e112",
+    "date_posted": 1797811200,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1797887425,
     "url": "https://go.vansh.nyc/26W",
     "locations": [
@@ -249,7 +292,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -3949,7 +3994,7 @@
     "company_name": "CCC Intelligent Solutions",
     "id": "8ad9ad72-47ea-4d3e-9f1a-0b226df77db1",
     "title": "R&D & Data Science Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -12094,7 +12139,7 @@
     "company_name": "Smartsheet",
     "id": "239ceb8f-5634-4723-b9f3-14df2d753a9b",
     "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -14334,7 +14379,7 @@
     "company_name": "The Wonderful Company",
     "id": "048f06f7-cfb7-4d36-a4ed-f717dd172112",
     "title": "Corporate Social Responsibility Intern - Health and Wellness Data and Analytics",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -32731,7 +32776,7 @@
     "company_name": "Menasha",
     "id": "03bfadc3-faae-4852-b6ac-694b1e535ce6",
     "title": "Data Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -34985,7 +35030,7 @@
     "company_name": "Smartsheet",
     "id": "96b5f520-8a78-452a-862e-1f113301e835",
     "title": "Software Engineer Intern - Agent Engineering",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -49674,7 +49719,7 @@
     "company_name": "North Carolina's Electric Cooperatives",
     "id": "5d78fec5-505e-45bf-9cfd-a4487d68b865",
     "title": "Data Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -52026,7 +52071,7 @@
     "company_name": "Pacific Defense",
     "id": "30183857-b7a3-4985-b6f2-d8db104f0ae1",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -75777,7 +75822,7 @@
     "company_name": "State Street",
     "id": "2af4ca94-a7c2-4090-808d-1cdb480ca83b",
     "title": "Data Engineering & Product Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027",
       "Summer 2027"
@@ -94280,7 +94325,7 @@
     "company_name": "Jewelers Mutual Group",
     "id": "96b2db8f-93b3-48a1-bebe-b449840817c8",
     "title": "Business Intelligence Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -94374,7 +94419,7 @@
     "company_name": "SIG SAUER",
     "id": "3a6c3acd-6adc-4247-921d-1542972ff15f",
     "title": "Electrical Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -102032,7 +102077,7 @@
     "company_name": "Lightmatter",
     "id": "54de568b-e42f-497c-b9c2-77927e5e338f",
     "title": "Photonics Circuit Simulation Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -105539,7 +105584,7 @@
     "company_name": "Terranova",
     "id": "41612ff8-92f1-4246-90fb-49193cf5ca38",
     "title": "AI Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -107361,7 +107406,7 @@
     "company_name": "BGE",
     "id": "7463809a-409b-4ae8-925c-bc370d1626ed",
     "title": "GIS Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -133872,7 +133917,7 @@
     "company_name": "KLA Corporation",
     "id": "4c976905-4876-48ed-8c5e-7cc71c1dbbe8",
     "title": "Electrical Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -189601,7 +189646,7 @@
     "company_name": "Parallel Systems",
     "id": "0aca0586-50f8-43e9-91ec-40151024c17f",
     "title": "Product Management Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -204761,7 +204806,7 @@
     "company_name": "Fab2",
     "id": "9394c884-c394-4dd6-aa66-f6123cbfe0c9",
     "title": "Process Engineer Intern - Winter",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -212753,7 +212798,7 @@
     "company_name": "Meta",
     "id": "250b02be-a1c4-4629-937c-bcba947df550",
     "title": "Research Intern - Audio Hardware",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -223631,7 +223676,7 @@
     "company_name": "Impulse Space",
     "id": "6d5015af-faac-4bea-9f05-f7226b20c046",
     "title": "Enterprise Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -237784,7 +237829,7 @@
     "company_name": "Intel",
     "id": "827e615a-db98-431b-849f-68a2ee50ad9e",
     "title": "AI-Driven Physical Design Engineering PhD Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -323188,7 +323233,7 @@
     "company_name": "Coinbase",
     "id": "3bb1cef5-cd4d-4c81-afd9-b4770557e5b1",
     "title": "Analytics Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -362168,7 +362213,7 @@
     "company_name": "Aerotech",
     "id": "2f9629e6-d596-4732-b145-84c6123660ec",
     "title": "Electrical/Computer Engineering Intern Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -428536,7 +428581,7 @@
     "company_name": "NeoCognition",
     "id": "6c0ab4e5-360b-4ac9-870b-63679e2b79d0",
     "title": "Research Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
