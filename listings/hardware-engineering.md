@@ -1,4 +1,4 @@
-# Hardware Engineering (850)
+# Hardware Engineering (854)
 
 [← back to index](../README.md)
 
@@ -19,6 +19,10 @@
 | [Seagate Technology](https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-(Summer-2027)-MN/1458316600/?ats=successfactors) | Engineering Intern - Technical Storage Product Analysis | Shakopee, MN, Longmont, CO | Summer 2027 | 2026-12-22 | 0 | simplify-2026 |
 | [Seagate Technology](https://seagatecareers.com/job/Bloomington-NFT-Optimization-in-Comsol-Internship-Summer-2027-MN/1456870800/?ats=successfactors) | NFT Optimization in Comsol Intern | United States | Summer 2027 | 2026-12-22 | 0 | simplify-2026 |
 | [Seagate Technology](https://seagatecareers.com/job/Shakopee-Intern-Advanced-Signal-Processing-and-Embedded-Engineer-MN/1454953700/?ats=successfactors) | Advanced Signal Processing and Embedded Engineer Intern | Shakopee, MN, Longmont, CO | N/A | 2026-12-22 | 0 | simplify-2026 |
+| [Analog Devices](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1) | Design Verification Engineer Intern | Chandler, AZ | N/A | 2026-12-22 | 0 | simplify-2026 |
+| [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---System-Engineer--HBM_JR120704) | System Engineer Intern - HBM | Boise, ID | N/A | 2026-12-22 | 0 | simplify-2026 |
+| [AeroVironment](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626) | Software Engineering Intern - Underwater Robotics | Pottstown, PA | Summer 2027 | 2026-12-22 | 0 | simplify-2026 |
+| [Collaborative Robotics](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true) | Robotics Engineer Intern | Santa Clara, CA | Summer 2027 | 2026-12-22 | 0 | simplify-2026 |
 | [Yunex Traffic](https://jobs.yunextraffic.com/job/Dorset-Degree-Apprentice-Software-Engineer-BH23-6BU/1376915557/?ats=successfactors) | Software Engineer Apprentice | England, UK | Fall 2027 | 2026-12-21 | 1 | simplify-2026 |
 | [AMETEK](https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/?ats=successfactors) | Integrated Production Services Design Intern | Pasadena, CA | N/A | 2026-12-21 | 1 | simplify-2026 |
 | [AMETEK](https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors) | Electrical Engineer Intern - Power Electronics | San Diego, CA | N/A | 2026-12-21 | 1 | simplify-2026 |
