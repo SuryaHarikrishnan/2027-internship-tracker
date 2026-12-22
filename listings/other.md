@@ -1,9 +1,14 @@
-# Other (2142)
+# Other (2147)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Rolls-Royce Motorcars](https://go.vansh.nyc/27l) | IT Innovation & Research Intern | Greenville, SC |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Rolls-Royce Motorcars](https://go.vansh.nyc/27k) | Production Digitalization Intern, Data/Computer Science | Woodruff, SC |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Rolls-Royce Motorcars](https://go.vansh.nyc/27i) | Software Engineer Co-op, Data/AI | Greenville, SC |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Bosch](https://go.vansh.nyc/27h) | Foundation Models Intern, AI/ML | Sunnyvale, CA |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
+| [BEUMER Group](https://go.vansh.nyc/27o) | AI Development Intern | Somerset, NJ |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Boise Cascade](https://go.vansh.nyc/275) | Data Integration Intern | Boise, ID |  | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Echo Neurotechnologies](https://go.vansh.nyc/27b) | Machine Learning Intern | San Francisco, CA |  | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Port Authority NY NJ](https://go.vansh.nyc/26U) | Business & Data Analytics Intern | New York, NY |  | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -27,12 +32,13 @@
 | [Insulet Corporation](https://go.vansh.nyc/26T) | Product Analytics Intern | United States |  | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [AbbVie](https://go.vansh.nyc/26u) | Undergraduate Business Technology Solutions Intern, Data & Software Engineering | North Chicago, IL |  | 2026-12-20 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Taleo Social Sourcing](https://go.vansh.nyc/26W) | Computational Design Intern | Omaha, NE |  | 2026-12-20 | 2 | vanshb03-2026, vanshb03-2027 |
+| [T-Mobile](https://go.vansh.nyc/27m) | CSOC Intern | Bellevue, WA, Overland Park, KS, Frisco, TX |  | 2026-12-19 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Saint-Gobain](https://go.vansh.nyc/26p) | Manufacturing Data & Business Intelligence Intern | New York, NY |  | 2026-12-19 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Chicago Transit Authority](https://go.vansh.nyc/26o) | Project and Data Analytics Intern | Chicago, IL |  | 2026-12-19 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Chicago Transit Authority](https://go.vansh.nyc/26n) | Safety Data Analyst Intern | Chicago, IL |  | 2026-12-19 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Chicago Transit Authority](https://go.vansh.nyc/26m) | Safety Computer Asset/Data Analysis Intern | Chicago, IL |  | 2026-12-19 | 3 | vanshb03-2026, vanshb03-2027 |
 | [SPX Technologies](https://go.vansh.nyc/26t) | IT Intern | Brentwood, MO |  | 2026-12-19 | 3 | vanshb03-2026, vanshb03-2027 |
-| [Indiana Department of Correction](https://go.vansh.nyc/26s) | Governor's Intern, Office of Data and Analytics | Indianapolis, IN |  | 2026-12-19 | 3 | vanshb03-2026, vanshb03-2027 |
+| [Indiana Department of Health](https://go.vansh.nyc/26s) | Governor's Intern, Office of Data and Analytics | Indianapolis, IN |  | 2026-12-19 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Chicago Transit Authority](https://go.vansh.nyc/26l) | Transit Data Analyst Intern | Chicago, IL |  | 2026-12-19 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Chicago Transit Authority](https://go.vansh.nyc/26r) | Transportation Planning Analytics Intern | Chicago, IL |  | 2026-12-19 | 3 | vanshb03-2026, vanshb03-2027 |
 | [Spectrum Brands](https://go.vansh.nyc/26k) | AI & Automation Development Intern | United States |  | 2026-12-19 | 3 | vanshb03-2026, vanshb03-2027 |
@@ -787,6 +793,7 @@
 | [Lutron](https://go.vansh.nyc/1Dm) | Data Engineering Intern | Coopersburg, PA |  | 2026-11-19 | 33 | vanshb03-2026, vanshb03-2027 |
 | [EUNA Solutions](https://go.vansh.nyc/1D7) | Associate AI-Enablement Developer Co-op | Oakville, Canada |  | 2026-11-19 | 33 | vanshb03-2026, vanshb03-2027 |
 | [PTC](https://go.vansh.nyc/1EX) | Full-Stack Engineering Intern, Cloud Data Management (CAD) | Boston, MA |  | 2026-11-19 | 33 | vanshb03-2026, vanshb03-2027 |
+| [TMRW Sports](https://go.vansh.nyc/27n) | Technical Intern, AI & Business Solutions | Palm Beach Gardens, FL |  | 2026-11-19 | 33 | vanshb03-2026, vanshb03-2027 |
 | [Alberta Investment Management Corporation](https://go.vansh.nyc/1Da) | Test Automation Intern | Edmonton, Canada |  | 2026-11-19 | 33 | vanshb03-2026, vanshb03-2027 |
 | [HeartFlow](https://go.vansh.nyc/1Ds) | Platform Engineering Intern | San Francisco, CA |  | 2026-11-19 | 33 | vanshb03-2026, vanshb03-2027 |
 | [Peripheral](https://go.vansh.nyc/1CX) | Software Engineering Intern, Viewer | Toronto, Canada |  | 2026-11-19 | 33 | vanshb03-2026, vanshb03-2027 |
@@ -1874,7 +1881,6 @@
 | [Ricoh](https://go.vansh.nyc/Xq) | Robotics Engineer Intern | Boulder, CO |  | 2026-10-01 | 82 | vanshb03-2026, vanshb03-2027 |
 | [Ricoh](https://go.vansh.nyc/Vj) | Software Engineer Intern, Microservice Developer | Boulder, CO |  | 2026-10-01 | 82 | vanshb03-2026, vanshb03-2027 |
 | [Oceaneering](https://go.vansh.nyc/V3) | IT/OT Cybersecurity Intern | Houston, TX |  | 2026-10-01 | 82 | vanshb03-2026, vanshb03-2027 |
-| [Cisco](https://go.vansh.nyc/fX) | Software Consulting Engineer I Intern | Research Triangle Park, NC |  | 2026-10-01 | 82 | vanshb03-2026, vanshb03-2027 |
 | [Election Systems & Software](https://go.vansh.nyc/fY) | DevOps Intern | Omaha, NE |  | 2026-10-01 | 82 | vanshb03-2026, vanshb03-2027 |
 | [Rivian](https://go.vansh.nyc/E5) | Design Verification Co-op, Neural Engine | Palo Alto, CA |  | 2026-09-30 | 83 | vanshb03-2026, vanshb03-2027 |
 | [Oceaneering](https://go.vansh.nyc/H2) | IT Security Architecture Intern | Houston, TX |  | 2026-09-30 | 83 | vanshb03-2026, vanshb03-2027 |
@@ -1887,7 +1893,6 @@
 | [Thrivent](https://go.vansh.nyc/DU) | Application Engineer Intern, Investments | Minneapolis, MN |  | 2026-09-29 | 84 | vanshb03-2026, vanshb03-2027 |
 | [Risepoint](https://go.vansh.nyc/DV) | Analytics Engineering Co-op | Remote, United States |  | 2026-09-29 | 84 | vanshb03-2026, vanshb03-2027 |
 | [Hermeus](https://go.vansh.nyc/fR) | Flight Software Engineering Intern, Simulation/Hardware-In-The-Loop | Los Angeles, CA |  | 2026-09-29 | 84 | vanshb03-2026, vanshb03-2027 |
-| [Insulet Corporation](https://go.vansh.nyc/fS) | Software Development Engineer in Test Co-op | Acton, MA |  | 2026-09-29 | 84 | vanshb03-2026, vanshb03-2027 |
 | [Coveo](https://go.vansh.nyc/1o0) | Frontend Developer Intern | Montreal, Canada |  | 2026-09-28 | 85 | vanshb03-2026, vanshb03-2027 |
 | [Qualcomm](https://go.vansh.nyc/DT) | Silicon Engineering Intern | Toronto, Canada |  | 2026-09-28 | 85 | vanshb03-2026, vanshb03-2027 |
 | [Qualcomm](https://go.vansh.nyc/DS) | Soft IP ASIC Engineer Intern | Ottawa, Canada |  | 2026-09-28 | 85 | vanshb03-2026, vanshb03-2027 |

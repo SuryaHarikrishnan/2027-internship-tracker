@@ -1,4 +1,4 @@
-# Quantitative Finance (175)
+# Quantitative Finance (174)
 
 [← back to index](../README.md)
 
@@ -150,7 +150,6 @@
 | [Center for Strategic and International Studies](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4314577009) | Research Intern - Economics Program | Washington, DC | Fall 2026 | 2026-07-14 | 161 | simplify-2026 |
 | [Hudson River Trading](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845) | Algorithm Developer Intern - Quant Research & Trading | London, UK, NYC, Singapore | N/A | 2026-07-13 | 162 | simplify-2026 |
 | [DRW](https://job-boards.greenhouse.io/drweng/jobs/7818540) | Quantitative Research Intern | Chicago, IL, NYC | Winter 2028, Spring 2028, Summer 2028 | 2026-07-13 | 162 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [DRW](https://job-boards.greenhouse.io/drweng/jobs/7668776) | Quantitative Trading Analyst Intern | Chicago, IL | Summer 2026 | 2026-07-13 | 162 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Citadel](https://www.citadel.com/careers/details/quantitative-research-engineer-phd-intern-europe/) | Quantitative Research Engineer Intern | London, UK | Summer 2026 | 2026-07-13 | 162 | simplify-2026 |
 | [Jump Trading](https://boards.greenhouse.io/embed/job_app?token=8050772) | Campus Quantitative Trader Intern | London, UK | Fall 2026 | 2026-07-13 | 162 | simplify-2026 |
 | [Jump Trading](https://boards.greenhouse.io/embed/job_app?token=8059384) | Campus Quantitative Researcher M1/M2 Intern | London, UK | Fall 2026 | 2026-07-13 | 162 | simplify-2026 |
