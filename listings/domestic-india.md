@@ -4,7 +4,7 @@
 
 **A standalone list, not part of the rest of this repo.** It is not fed by the auto-refresh pipeline used for the categories above and does not integrate with the application tracker (`scripts/track.py`). The companies below are checked directly against their own public career-site APIs every ~3 days -- no AI judgment, no aggregators, just a plain scraper like the one used for the rest of this repo.
 
-Last automated check: 2026-12-14 00:24 UTC
+Last automated check: 2026-12-22 16:25 UTC
 
 ## Confirmed open postings (auto-checked every 3 days)
 
@@ -12,7 +12,7 @@ Last automated check: 2026-12-14 00:24 UTC
 
 | Role | Location | Link |
 |---|---|---|
-| Software Dev Engineer I, Amazon University Talent Acquisition | Bengaluru | [Apply](https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition) |
+| SDE I Intern, Amazon University Talent Acquisition | Bengaluru | [Apply](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) |
 | Software Dev Engineer I, Amazon University Talent Acquisition | Bengaluru | [Apply](https://www.amazon.jobs/en/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition) |
 | Financial Analyst Intern | Bengaluru | [Apply](https://www.amazon.jobs/en/jobs/10498382/financial-analyst-intern) |
 
@@ -21,6 +21,7 @@ Last automated check: 2026-12-14 00:24 UTC
 | Role | Location | Link |
 |---|---|---|
 | 2027 Intern - Research PhD Intern | Bangalore | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016) |
+| Adobe Intern FY27 | Bangalore | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Adobe-Intern-FY27_R173562) |
 
 ### Razorpay
 
