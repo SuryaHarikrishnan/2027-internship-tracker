@@ -12,9 +12,9 @@ Ranked by freshness + company tier + role category.
 | 2 | **Microsoft** | Research Intern - Algorithms for Inference Acceleration | United States | Summer 2027 | 2026-12-21 (1d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557141678) |
 | 3 | **Tesla** | Embedded Software Engineer Intern | Palo Alto, CA | Summer 2027 | 2026-12-21 (1d ago) | [Apply](https://www.tesla.com/careers/search/job/293546) |
 | 4 | **Airbnb** | Data Science Intern - Guest & Host | SF | Summer 2027 | 2026-12-21 (1d ago) | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
-| 5 | **Cisco** | Site Reliability Engineer I Intern | Research Triangle Park, NC |  | 2026-12-21 (1d ago) | [Apply](https://go.vansh.nyc/27g) |
-| 6 | **Samsung** | Sales Data Analyst Intern | Plano, TX | N/A | 2026-12-21 (1d ago) | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815) |
-| 7 | **Genentech** | AI for Drug Discovery Intern - Small Molecule Team | South SF | Summer 2027 | 2026-12-21 (1d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1) |
+| 5 | **Genentech** | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations | South SF | Summer 2027 | 2026-12-22 (0d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) |
+| 6 | **Cisco** | Site Reliability Engineer I Intern | Research Triangle Park, NC |  | 2026-12-21 (1d ago) | [Apply](https://go.vansh.nyc/27g) |
+| 7 | **Samsung** | Sales Data Analyst Intern | Plano, TX | N/A | 2026-12-21 (1d ago) | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815) |
 | 8 | **Amazon** | Junior Software Development Engineer Intern, Junior Developer Program | Vancouver, Canada |  | 2026-12-18 (4d ago) | [Apply](https://go.vansh.nyc/25w) |
 | 9 | **Salesforce** | Product & Program Management Intern | SF, NYC | Summer 2027 | 2026-12-18 (4d ago) | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) |
 | 10 | **Meta** | Research Scientist Intern - AI & Compute Foundation, MTIA Software | London, UK | N/A | 2026-12-18 (4d ago) | [Apply](https://www.metacareers.com/jobs/2700681457060166) |
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Dedalus Labs** | Systems Engineer Intern | SF | Winter 2026 | 2026-09-02 (111d ago) | [Apply](https://jobs.ashbyhq.com/dedalus-labs/6037de96-d9c7-418f-ad23-56bb327225a6/application?embed=true) |
 
 ---
-*Generated 2026-12-22 16:15 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-22 19:45 UTC — rankings update with each refresh. See [README](README.md) for all listings.*

@@ -1,18 +1,22 @@
-# Other (2146)
+# Other (2142)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Bosch](https://go.vansh.nyc/27t) | Software Engineer Intern, Agentic AI Platform | Sunnyvale, CA |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Rolls-Royce Motorcars](https://go.vansh.nyc/27l) | IT Innovation & Research Intern | Greenville, SC |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Rolls-Royce Motorcars](https://go.vansh.nyc/27k) | Production Digitalization Intern, Data/Computer Science | Woodruff, SC |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Rolls-Royce Motorcars](https://go.vansh.nyc/27i) | Software Engineer Co-op, Data/AI | Greenville, SC |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Bosch](https://go.vansh.nyc/27h) | Foundation Models Intern, AI/ML | Sunnyvale, CA |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Idaho National Laboratory](https://go.vansh.nyc/27x) | Embedded Software Engineering Intern | Idaho Falls, ID |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Savannah River National Laboratory](https://go.vansh.nyc/27v) | Global Security Software Engineer Undergraduate Intern | Aiken, SC |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Kodiak Robotics](https://go.vansh.nyc/27p) | Software Intern | Mountain View, CA |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [BEUMER Group](https://go.vansh.nyc/27o) | AI Development Intern | Somerset, NJ |  | 2026-12-22 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Boise Cascade](https://go.vansh.nyc/275) | Data Integration Intern | Boise, ID |  | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Echo Neurotechnologies](https://go.vansh.nyc/27b) | Machine Learning Intern | San Francisco, CA |  | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Port Authority NY NJ](https://go.vansh.nyc/26U) | Business & Data Analytics Intern | New York, NY |  | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Takeda](https://go.vansh.nyc/27u) | Business Excellence Intern | Round Lake, IL |  | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Acima](https://go.vansh.nyc/26J) | Cybersecurity Intern | Plano, TX |  | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Henry Ford Health](https://go.vansh.nyc/26X) | College Data Analytics Intern | Troy, MI |  | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Henry Ford Health](https://go.vansh.nyc/26P) | Data Analytics Intern | Troy, MI |  | 2026-12-21 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -1006,7 +1010,6 @@
 | [Rivet](https://go.vansh.nyc/1ru) | Full-Stack Engineering Intern | United States |  | 2026-11-10 | 42 | vanshb03-2026, vanshb03-2027 |
 | [SemiAnalysis](https://go.vansh.nyc/1rv) | Data Engineer Intern | Chicago, IL |  | 2026-11-10 | 42 | vanshb03-2026, vanshb03-2027 |
 | [SigIQ.ai](https://go.vansh.nyc/1rw) | Machine Learning Intern/Resident | Berkeley, CA |  | 2026-11-10 | 42 | vanshb03-2026, vanshb03-2027 |
-| [Substrate](https://go.vansh.nyc/1rx) | Systems Software Engineer Intern | San Francisco, CA |  | 2026-11-10 | 42 | vanshb03-2026, vanshb03-2027 |
 | [Vooma](https://go.vansh.nyc/1rA) | Software Engineering Intern | San Mateo, CA |  | 2026-11-10 | 42 | vanshb03-2026, vanshb03-2027 |
 | [Zingage](https://go.vansh.nyc/1rB) | Software Engineer Co-op | New York, NY |  | 2026-11-10 | 42 | vanshb03-2026, vanshb03-2027 |
 | [Palantir Technologies](https://go.vansh.nyc/1rs) | Software Engineer Intern, Connectivity Platform and Product | Denver, CO |  | 2026-11-10 | 42 | vanshb03-2026, vanshb03-2027 |
@@ -1093,7 +1096,6 @@
 | [Shure](https://go.vansh.nyc/1lx) | Cloud Software Engineering Intern | Niles, IL |  | 2026-11-06 | 46 | vanshb03-2026, vanshb03-2027 |
 | [Baird](https://go.vansh.nyc/1lb) | IT Data & Analytics Intern | Milwaukee, WI, Madison, WI |  | 2026-11-06 | 46 | vanshb03-2026, vanshb03-2027 |
 | [Samsung](https://go.vansh.nyc/1le) | Care AI Data Analytic Intern | Plano, TX |  | 2026-11-06 | 46 | vanshb03-2026, vanshb03-2027 |
-| [SharkNinja](https://go.vansh.nyc/1la) | Applied AI & Analytics Co-op, AI | Miami, FL, Needham, MA |  | 2026-11-06 | 46 | vanshb03-2026, vanshb03-2027 |
 | [Qualcomm](https://go.vansh.nyc/1kR) | Software Validation Engineering Intern | Markham, Canada |  | 2026-11-06 | 46 | vanshb03-2026, vanshb03-2027 |
 | [Rivian](https://go.vansh.nyc/1kS) | ML AI Motor Controls Algorithm Intern | Champaign, IL |  | 2026-11-06 | 46 | vanshb03-2026, vanshb03-2027 |
 | [Notion](https://go.vansh.nyc/1kP) | Software Engineering Intern, Frontend | New York, NY |  | 2026-11-06 | 46 | vanshb03-2026, vanshb03-2027 |
@@ -1803,10 +1805,6 @@
 | [TransMarket Group](https://go.vansh.nyc/81) | Junior Data Center/Desktop Engineer Intern | Chicago, IL |  | 2026-10-10 | 73 | vanshb03-2026, vanshb03-2027 |
 | [Coinbase](https://go.vansh.nyc/Gv) | Forward Deployed Engineer Intern, HR Technology | New York, NY |  | 2026-10-09 | 74 | vanshb03-2026, vanshb03-2027 |
 | [Allison Transmission](https://go.vansh.nyc/Hl) | IT Security Analyst Intern | Indianapolis, IN |  | 2026-10-09 | 74 | vanshb03-2026, vanshb03-2027 |
-| [Rivian](https://go.vansh.nyc/Hi) | Software Engineering Intern | Palo Alto, CA |  | 2026-10-09 | 74 | vanshb03-2026, vanshb03-2027 |
-| [Rivian](https://go.vansh.nyc/Hj) | Artificial Intelligence, Machine Learning, & Data Intern | Palo Alto, CA |  | 2026-10-09 | 74 | vanshb03-2026, vanshb03-2027 |
-| [Rivian](https://go.vansh.nyc/Hk) | Cybersecurity Intern | Palo Alto, CA |  | 2026-10-09 | 74 | vanshb03-2026, vanshb03-2027 |
-| [Rivian](https://go.vansh.nyc/Hh) | Controls, Automation & Embedded Software Intern | Palo Alto, CA |  | 2026-10-09 | 74 | vanshb03-2026, vanshb03-2027 |
 | [Tenstorrent](https://go.vansh.nyc/1qf) | Hardware Intern, Architecture, AI HW & SoC | Austin, TX, Boston, MA, Fort Collins, CO, Santa Clara, CA |  | 2026-10-09 | 74 | vanshb03-2026, vanshb03-2027 |
 | [Aptiv](https://go.vansh.nyc/1ny) | Compiler Intern, Compiler Team | Walnut Creek, CA |  | 2026-10-09 | 74 | vanshb03-2026, vanshb03-2027 |
 | [Danaher Corporation](https://go.vansh.nyc/Gk) | Software Engineer Intern | Vista, CA |  | 2026-10-09 | 74 | vanshb03-2026, vanshb03-2027 |
@@ -1881,7 +1879,6 @@
 | [Ricoh](https://go.vansh.nyc/Vj) | Software Engineer Intern, Microservice Developer | Boulder, CO |  | 2026-10-01 | 82 | vanshb03-2026, vanshb03-2027 |
 | [Oceaneering](https://go.vansh.nyc/V3) | IT/OT Cybersecurity Intern | Houston, TX |  | 2026-10-01 | 82 | vanshb03-2026, vanshb03-2027 |
 | [Election Systems & Software](https://go.vansh.nyc/fY) | DevOps Intern | Omaha, NE |  | 2026-10-01 | 82 | vanshb03-2026, vanshb03-2027 |
-| [Rivian](https://go.vansh.nyc/E5) | Design Verification Co-op, Neural Engine | Palo Alto, CA |  | 2026-09-30 | 83 | vanshb03-2026, vanshb03-2027 |
 | [Oceaneering](https://go.vansh.nyc/H2) | IT Security Architecture Intern | Houston, TX |  | 2026-09-30 | 83 | vanshb03-2026, vanshb03-2027 |
 | [RTX](https://go.vansh.nyc/H1) | Cyber Intern | Cambridge, MA |  | 2026-09-30 | 83 | vanshb03-2026, vanshb03-2027 |
 | [SAS](https://go.vansh.nyc/H0) | Data Science Research Intern | Bloomington, MN |  | 2026-09-30 | 83 | vanshb03-2026, vanshb03-2027 |
@@ -1919,7 +1916,6 @@
 | [Insulet Corporation](https://go.vansh.nyc/JZ) | DevOps Engineer Intern | San Diego, CA |  | 2026-09-23 | 90 | vanshb03-2026, vanshb03-2027 |
 | [Analog Devices](https://go.vansh.nyc/Jm) | Embedded Software Engineer Intern | Toronto, Canada, Vancouver, Canada |  | 2026-09-23 | 90 | vanshb03-2026, vanshb03-2027 |
 | [Two Sigma](https://go.vansh.nyc/Jg) | Hardware Engineering Intern | New York, NY |  | 2026-09-22 | 91 | vanshb03-2026, vanshb03-2027 |
-| [Rivian](https://go.vansh.nyc/Jb) | Software Engineer Co-op, Product Lifecycle Management | Palo Alto, CA |  | 2026-09-22 | 91 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/1yo) | Security Engineer Intern | Seattle, WA |  | 2026-09-22 | 91 | vanshb03-2026, vanshb03-2027 |
 | [Idaho National Laboratory](https://go.vansh.nyc/1jX) | Computer Security Research Intern | Idaho Falls, ID |  | 2026-09-22 | 91 | vanshb03-2026, vanshb03-2027 |
 | [Idaho National Laboratory](https://go.vansh.nyc/1jY) | Cyber Security Research Intern | Idaho Falls, ID |  | 2026-09-22 | 91 | vanshb03-2026, vanshb03-2027 |
