@@ -1,4 +1,4 @@
-# Product Management (262)
+# Product Management (261)
 
 [← back to index](../README.md)
 
@@ -61,7 +61,6 @@
 | [Philips](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270) | MBA Marketing Intern | San Diego, CA | Summer 2027 | 2026-12-02 | 21 | simplify-2026 |
 | [Arch Capital Group](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) | Digital Product Management Intern | Greensboro, NC | Summer 2027 | 2026-12-02 | 21 | simplify-2026 |
 | [Podium](https://job-boards.greenhouse.io/podium81/jobs/8395930) | Product Intern | Lehi, UT | Spring 2027, Summer 2027 | 2026-12-01 | 22 | simplify-2026 |
-| [United Educators](https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007) | Product Management Intern | Bethesda, MD | N/A | 2026-12-01 | 22 | simplify-2026 |
 | [Insulet](https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170) | Product Management Intern | Massachusetts | Summer 2027 | 2026-12-01 | 22 | simplify-2026 |
 | [Veradigm](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) | Product Management Intern | Raleigh, NC | Spring 2027 | 2026-12-01 | 22 | simplify-2026 |
 | [Lennox International](https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false) | Product Management Intern | Richardson, TX | N/A | 2026-12-01 | 22 | simplify-2026 |

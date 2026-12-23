@@ -1,10 +1,12 @@
-# Quantitative Finance (171)
+# Quantitative Finance (173)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Engelhart](https://job-boards.greenhouse.io/engelhart/jobs/8267059) | Quantitative Research Intern | Houston, TX | Summer 2027 | 2026-12-23 | 0 | simplify-2026 |
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) | Quantitative Research Intern | Houston, TX | N/A | 2026-12-23 | 0 | simplify-2026 |
+| [Engelhart](https://job-boards.greenhouse.io/engelhart/jobs/8511545) | Power & Gas Research Intern | Houston, TX | Winter 2027 | 2026-12-23 | 0 | simplify-2026 |
 | [Santander](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055) | Risk Model Development Intern | Boston, MA | Summer 2027 | 2026-12-21 | 2 | simplify-2026 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1) | Credit Modeling Intern - Credit Modeling & Methodology | Toronto, ON, Canada | Summer 2027 | 2026-12-21 | 2 | simplify-2026 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | Quantitative Risk Intern - Group Risk Management | Toronto, ON, Canada | Summer 2027 | 2026-12-21 | 2 | simplify-2026 |
