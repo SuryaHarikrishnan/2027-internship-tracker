@@ -1,9 +1,10 @@
-# Software Engineering (1295)
+# Software Engineering (1290)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Nowadays](https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a/application?embed=true) | Product Engineer Intern | SF | Winter 2027 | 2026-12-23 | 0 | simplify-2026 |
 | [Infleqtion](https://apply.workable.com/infleqtion/j/EB77DE8198/apply) | Quantum Software Intern | Chicago, IL | Summer 2027 | 2026-12-22 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Encepta](https://encepta.bamboohr.com/careers/189/) | Software Developer Co-op | Burnaby, BC, Canada | Winter 2027 | 2026-12-22 | 1 | simplify-2026 |
 | [Tapestry](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002) | Software Engineer Intern - Backend | NYC | Winter 2027 | 2026-12-22 | 1 | simplify-2026 |
@@ -119,7 +120,6 @@
 | [TikTok](https://lifeattiktok.com/search/7670281449669790005) | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA | Summer 2027 | 2026-12-16 | 7 | simplify-2026 |
 | [Synopsys](https://synopsys.avature.net/careers/JobDetail/20028) | R&D Engineering Intern | Sunnyvale, CA | Summer 2027 | 2026-12-16 | 7 | simplify-2026 |
 | [Amtrak](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) | System Engineer Intern | Wilmington, DE | Summer 2027 | 2026-12-16 | 7 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Arthrex](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors) | 3D Application Developer Intern | Naples, FL | Summer 2027 | 2026-12-16 | 7 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [CareSource](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) | AI Healthcare Operations Intern | Remote in USA | Summer 2027 | 2026-12-16 | 7 | simplify-2026 |
 | [Keysight Technologies](https://jobs.keysight.com/jobs/61920?icims=1&lang=en-us) | Application Engineer Intern | Santa Rosa, CA | N/A | 2026-12-16 | 7 | simplify-2026 |
 | [Synopsys](https://synopsys.avature.net/careers/JobDetail/20043) | AI Engineering Intern | Mississauga, ON, Canada | Summer 2027 | 2026-12-16 | 7 | simplify-2026 |
@@ -215,6 +215,7 @@
 | [CarMax](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---HR-Platform_JR-191462) | Software Engineer Intern - HR Platform | Richmond, VA | N/A | 2026-12-11 | 12 | simplify-2026 |
 | [CarMax](https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447) | Software Engineering & AI Intern | Richmond, VA | N/A | 2026-12-11 | 12 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Veradigm](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267) | Software Development Intern | Raleigh, NC | Spring 2027 | 2026-12-11 | 12 | simplify-2026, vanshb03-2026, vanshb03-2027 |
+| [KLA](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014) | Software Engineer Intern | Ann Arbor, MI | N/A | 2026-12-11 | 12 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Mastercard](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619) | Software Engineer Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-11 | 12 | simplify-2026 |
 | [IDEMIA](https://uscareers-idemia.icims.com/jobs/8707/job?mobile=true&needsRedirect=false) | Full Stack Software Engineer Intern | Eden Prairie, MN | Summer 2027 | 2026-12-10 | 13 | simplify-2026 |
 | [Southwest Power Pool](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0) | IT Corporate Applications Internship - Programmer/Developer | Little Rock, AR | Summer 2027 | 2026-12-10 | 13 | simplify-2026 |
@@ -239,7 +240,6 @@
 | [Systems Planning and Analysis](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us) | Full Stack AI Developer Intern | Alexandria, VA | N/A | 2026-12-09 | 14 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [iCapital Network](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002) | Post-Investments Technology Intern | NYC | Summer 2027 | 2026-12-09 | 14 | simplify-2026 |
 | [Emerson Electric](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995) | Cloud Software Engineer Intern | Austin, TX | N/A | 2026-12-09 | 14 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [AstraZeneca](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) | Research Assistant Intern - AI Drug Discovery in Preclinical Hematology | Cambridge, MA | Summer 2027 | 2026-12-09 | 14 | simplify-2026 |
 | [Booz Allen](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033) | Software Developer Intern | McLean, VA | Summer 2027 | 2026-12-09 | 14 | simplify-2026 |
 | [Baxter International](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) | Digital Applications SW-Systems Intern | Raleigh, NC | Summer 2027 | 2026-12-09 | 14 | simplify-2026 |
 | [Magna](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270) | AI & Business Process Improvement Intern | Highland Park, MI | N/A | 2026-12-09 | 14 | simplify-2026 |
@@ -263,7 +263,6 @@
 | [HeartFlow](https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004) | Software Development Intern - Reporting and Visualization | SF | Summer 2027 | 2026-12-07 | 16 | simplify-2026 |
 | [Samsung Research America](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002) | 2027 Spring/Summer Intern - Memory and Personalization | Mountain View, CA | Spring 2027, Summer 2027 | 2026-12-07 | 16 | simplify-2026 |
 | [Pinterest](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) | Software Engineer Intern | Remote in USA | Summer 2027 | 2026-12-07 | 16 | simplify-2026 |
-| [Textron](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346600) | Software Engineer 1 Intern | Hunt Valley, Cockeysville, MD | N/A | 2026-12-07 | 16 | simplify-2026 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557114913) | Software Engineer Intern - CoreAI | SF, Redmond, WA, NYC | Summer 2027 | 2026-12-07 | 16 | simplify-2026 |
 | [Bristol Myers Squibb](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303) | Data Science Intern - Data Science - Pharmacometric Programming | Cambridge, MA, Princeton, NJ | Summer 2027 | 2026-12-07 | 16 | simplify-2026 |
 | [Proofpoint](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) | Software Engineer Intern | Toronto, ON, Canada, Pittsburgh, PA, Draper, UT | Summer 2027 | 2026-12-07 | 16 | simplify-2026 |
@@ -274,7 +273,6 @@
 | [Hammond Power Solutions](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5) | Simulation Platform Developer Co-op | Guelph, ON, Canada | Winter 2027 | 2026-12-04 | 19 | simplify-2026 |
 | [Tesla](https://www.tesla.com/careers/search/job/292179) | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | Summer 2027 | 2026-12-04 | 19 | simplify-2026 |
 | [Tactile Medical](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) | Salesforce Software Engineer Intern | Minneapolis, MN | Summer 2027 | 2026-12-04 | 19 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [TerraPower](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) | Digital Twin Developer Intern | Bellevue, WA | Summer 2027 | 2026-12-04 | 19 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Auburn University](https://jobs.auburn.edu/jobs/12896?icims=1&lang=en-us) | Student Web Assistant Intern | Auburn, AL | N/A | 2026-12-04 | 19 | simplify-2026 |
 | [Integration Innovation (i3)](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us) | Software Engineering Intern | Huntsville, AL | Summer 2027 | 2026-12-04 | 19 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://amazon.jobs/en/jobs/10619681/software-engineering-intern) | Software Engineer Intern | SF | Winter 2027 | 2026-12-04 | 19 | simplify-2026 |
@@ -348,7 +346,6 @@
 | [Netic](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1/application?embed=true) | Software Engineer Intern | SF | Winter 2026, Summer 2027 | 2026-11-30 | 23 | simplify-2026 |
 | [University Corporation for Atmospheric Research](https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2) | EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams | Boulder, CO | Summer 2027 | 2026-11-30 | 23 | simplify-2026 |
 | [Dairyland Power Cooperative](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Software-Engineering_JR101118) | Software Engineer Intern | La Crosse, WI | N/A | 2026-11-30 | 23 | simplify-2026 |
-| [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871) | Product Development AI Intern | Boise, ID | N/A | 2026-11-29 | 24 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Intercept](https://intercept.bamboohr.com/careers/49/) | Solutions Engineer Co-op | Toronto, ON, Canada | Summer 2027 | 2026-11-27 | 26 | simplify-2026 |
 | [PQShield](https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101) | Software Engineer Intern | Oxford, UK | Summer 2027 | 2026-11-26 | 27 | simplify-2026 |
 | [Accenture](https://accenture.pinpointhq.com/en/postings/5ccdc16c-a443-441c-9728-ec68d0735724?ats=pinpointhq) | AI Engineer Apprentice | Manchester, UK | Spring 2027 | 2026-11-26 | 27 | simplify-2026 |
@@ -369,8 +366,10 @@
 | [Apex](https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915/application?embed=true) | Software Engineering Operating Systems Intern | LA | Summer 2027 | 2026-11-25 | 28 | simplify-2026 |
 | [Waters](https://uscareers-waters.icims.com/jobs/30387/job?mobile=true&needsRedirect=false) | IT Digital Intern | Milford, MA | Summer 2027 | 2026-11-25 | 28 | simplify-2026 |
 | [SambaNova Systems](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004) | Runtime Engineer Intern | Austin, TX, San Jose, CA | Summer 2027 | 2026-11-24 | 29 | simplify-2026 |
+| [Accenture](https://accenture.pinpointhq.com/en/postings/3128cd06-a384-437f-b9d4-0621f65ab28f?ats=pinpointhq) | Technology Apprentice | Manchester, UK | Fall 2027 | 2026-11-24 | 29 | simplify-2026 |
 | [BEUMER Group](https://jobs.smartrecruiters.com/BEUMERGroup1/744000163483739) | AI Development Intern | Somerset County, NJ | N/A | 2026-11-24 | 29 | simplify-2026 |
 | [iCapital Network](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958714002) | SI and Annuities Intern | NYC | Summer 2027 | 2026-11-24 | 29 | simplify-2026 |
+| [Accenture](https://accenture.pinpointhq.com/en/postings/ba12d56d-e651-4a3c-8b47-06a2cdc5bff2?ats=pinpointhq) | Technology Apprentice | Leeds, UK | Fall 2027 | 2026-11-24 | 29 | simplify-2026 |
 | [York Space Systems](https://jobs.dayforcehcm.com/en-US/yss/CANDIDATEPORTAL/jobs/4902) | Ground Software Engineer Intern | Greenwood Village, CO | N/A | 2026-11-24 | 29 | simplify-2026 |
 | [Draper](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Simulation-Engineering-Intern--Summer-2027-_JR003181) | Simulation Engineer Intern | Cambridge, MA | Summer 2027 | 2026-11-24 | 29 | simplify-2026 |
 | [General Dynamics Information Technology](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023) | Artificial Intelligence/Machine Learning Software Development and Engineer Intern | Bossier City, LA | Summer 2027 | 2026-11-24 | 29 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -518,7 +517,6 @@
 | [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Systems-Architecture-Lab-Research-Associate-Intern_1218728) | Systems Architecture Research Associate Intern - Systems Architecture Lab | Milpitas, CA | N/A | 2026-11-11 | 42 | simplify-2026 |
 | [PTC](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Core-Geometry-Intern--Summer-2027-_JR112959) | Creo Core Geometry Intern | Boston, MA | Summer 2027 | 2026-11-11 | 42 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [PTC](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Graphics-Engineering-Intern--Summer-2027-_JR112970) | Creo Graphics Engineering Intern | Boston, MA | Summer 2027 | 2026-11-11 | 42 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [AeroVironment](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Lawrence-KS/Software-Engineering-Intern_9360) | Software Engineer Intern | Lawrence, KS | Summer 2026 | 2026-11-11 | 42 | simplify-2026 |
 | [Bose](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Agentic-AI-Engineering-Co-op---Active-Noise-Cancellation---Fall-2027_R29391) | Agentic AI Engineering Co-op - Active Noise Cancellation | Framingham, MA | Fall 2027 | 2026-11-11 | 42 | simplify-2026 |
 | [DwyerOmega](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650662) | Applied AI Intern | Remote in USA | Summer 2027 | 2026-11-10 | 43 | simplify-2026 |
 | [Hunt Oil Company](https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1104) | Application Developer Intern | Dallas, TX | Summer 2027 | 2026-11-10 | 43 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -594,7 +592,6 @@
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449) | Math Libraries Intern | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-11-02 | 51 | simplify-2026 |
 | [The Aerospace Corporation](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Engineering-Grad-Intern_R017101) | Software Engineering Intern | El Segundo, CA | N/A | 2026-11-02 | 51 | simplify-2026 |
 | [Aries Global](https://jobs.ashbyhq.com/ariesglobal/f5f204ad-8b51-4aee-a269-9a5d2ee7e3b8/application?embed=true) | Software Engineer Intern | London, UK | N/A | 2026-11-02 | 51 | simplify-2026 |
-| [Elucid](https://elucid.applytojob.com/apply/6VSEqF73l9/Software-Engineering-Intern-Spring-2027) | Software Engineer Intern | Boston, MA | Spring 2027 | 2026-10-30 | 54 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://amazon.jobs/en/jobs/10593872/software-development-engineer) | Software Development Engineer Intern | Cupertino, CA | N/A | 2026-10-30 | 54 | simplify-2026 |
 | [Amazon](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027) | Software Engineer Intern - Machine Learning/Automated Reasoning | Boston, MA, Seattle, WA, Austin, TX, Irvine, CA, Arlington County, Arlington, VA, NYC, Bellevue, WA, Sunnyvale, CA, San Diego, CA | Summer 2027, Fall 2027 | 2026-10-30 | 54 | simplify-2026 |
 | [Sophinea](https://apply.workable.com/sophinea/j/B392177653/apply) | Mobile App Developer Intern | Manassas, VA | N/A | 2026-10-30 | 54 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -618,7 +615,6 @@
 | [Great American Insurance Company](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Extreme-Programming-Engineer-Intern---Summer-2027_R9821) | Extreme Programming Engineer Intern | Cincinnati, OH | Summer 2027 | 2026-10-29 | 55 | simplify-2026 |
 | [PTC](https://ptc.wd1.myworkdayjobs.com/ptc/job/USA-San-Mateo-CA/Arena-Engineering-Intern_JR112955) | Arena Engineering Intern | San Mateo, CA | Summer 2027 | 2026-10-29 | 55 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [KLA Corporation](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642700) | Software Intern | Milpitas, CA | N/A | 2026-10-29 | 55 | simplify-2026 |
-| [Danaher](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Brea-California-United-States/Intern---Application-Integration-Developer_R1316677) | Application Integration Developer Intern | Brea, CA | N/A | 2026-10-29 | 55 | simplify-2026 |
 | [General Motors](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439) | AI/ML Engineer Intern - Autonomous Vehicles | Seattle, WA, Sunnyvale, CA | Summer 2027 | 2026-10-29 | 55 | simplify-2026 |
 | [Nintendo](https://careers.nintendo.com/?gh_jid=4469778009) | Software Engineer Intern - Platform Security | Redmond, WA | Summer 2027 | 2026-10-28 | 56 | simplify-2026 |
 | [Nintendo](https://careers.nintendo.com/?gh_jid=4470048009) | Software Engineer Intern - Audio | Redmond, WA | Summer 2027 | 2026-10-28 | 56 | simplify-2026 |
@@ -707,7 +703,6 @@
 | [Keysight Technologies](https://jobs.keysight.com/jobs/54614?icims=1) | Optical Design Software & Automation Engineer Intern | Pasadena, CA, Santa Clara, CA | N/A | 2026-10-19 | 65 | simplify-2026 |
 | [Keysight Technologies](https://jobs.keysight.com/jobs/54619?icims=1) | Photonics Design Software & Automation Engineer Intern | Pasadena, CA, Santa Clara, CA | N/A | 2026-10-19 | 65 | simplify-2026 |
 | [Braze](https://job-boards.greenhouse.io/braze/jobs/8301086) | Software Engineer Intern | NYC | Summer 2026 | 2026-10-19 | 65 | simplify-2026 |
-| [Citco](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964) | Software Engineer Intern | Toronto, ON, Canada | N/A | 2026-10-19 | 65 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Tyler Technologies](https://jobs.jobvite.com/tylertech/job/ouQXAfwB?nl=1&nl=1&fr=false) | Software Developer Intern | Orono, ME | Summer 2027 | 2026-10-19 | 65 | simplify-2026 |
 | [Adobe](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---AI---Architecture_R172998) | AI & Architecture Intern | San Jose, CA | Summer 2027 | 2026-10-19 | 65 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Salesforce](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911) | Software Engineer Intern | SF, Bellevue, WA | Summer 2027 | 2026-10-19 | 65 | simplify-2026 |
@@ -836,7 +831,6 @@
 | [Acuity](https://careers.acuityinc.com/job/Atlanta-Finance-AI-Engineering-Intern-Onsite-GA-30309/1434878900/?ats=successfactors) | Finance AI Engineering Intern | Atlanta, GA | Summer 2027 | 2026-09-29 | 85 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Keysight Technologies](https://jobs.keysight.com/jobs/54414?icims=1) | Research and Development Software Engineer Intern | Santa Rosa, CA | Winter 2026 | 2026-09-29 | 85 | simplify-2026 |
 | [Plot Technologies](https://jobs.ashbyhq.com/plot/5f8cfeaa-c368-480f-aaa5-de52452a63d0/application?embed=true) | Applied AI Co-op | NYC | Winter 2026 | 2026-09-29 | 85 | simplify-2026 |
-| [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/BROOKFIELD-PLACE-FKA-3-WORLD-FINANCIAL-CENTER-200-VESEY-STREETNEW-YORK/XMLNAME-2027-Capital-Markets--AidenEdge-Program-Winter-Analyst--4-Months-_R-0000186586-1) | Capital Markets AidenEdge Program Winter Analyst Intern | NYC | Winter 2027 | 2026-09-29 | 85 | simplify-2026 |
 | [CACI](https://caci.wd1.myworkdayjobs.com/external/job/Omaha-NE-US/Software-Engineer-Intern---Summer-2027_332776) | Software Engineer Intern | Omaha, NE | Summer 2027 | 2026-09-29 | 85 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Q2](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/XMLNAME-2027-Summer-Internship---Software-Engineer_REQ-12798) | Software Engineer Intern | Cary, NC | Summer 2027 | 2026-09-29 | 85 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Tyler Technologies](https://jobs.jobvite.com/tylertech/job/oQFRAfwG?nl=1&nl=1&fr=false) | Software Development Intern | Troy, MI, Overland Park, KS | Summer 2027 | 2026-09-28 | 86 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -1184,6 +1178,7 @@
 | [Nebo](https://neboagency.applytojob.com/apply/AFMqe9Jb7b/Web-Development-Intern) | Web Development Intern | Atlanta, GA | Fall 2026 | 2026-08-03 | 142 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Nebo](https://neboagency.applytojob.com/apply/TtGKnP4ODV/FrontEnd-Engineering-Intern) | Front-End Engineer Intern | Atlanta, GA | Fall 2026 | 2026-08-03 | 142 | simplify-2026 |
 | [Nebo](https://neboagency.applytojob.com/apply/VhgOaS6Nx3/BackEnd-Engineering-Intern) | Back-End Engineer Intern | Atlanta, GA | Fall 2026 | 2026-08-03 | 142 | simplify-2026 |
+| [Stellar Science](https://stellarscience.applytojob.com/apply/my4AC4VXHI/Scientific-Software-Developer-Paid-CoopInternship) | Scientific Software Developer Intern Co-op | Albuquerque, NM | Fall 2026 | 2026-08-03 | 142 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7662684280234232117) | Software Engineer Intern - Trust and Safety Engineering | Seattle, WA | Summer 2027 | 2026-08-03 | 142 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7667934860750063925) | Backend Software Engineer Intern - Innovative Growth | San Jose, CA | Summer 2027 | 2026-08-03 | 142 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7667934302872537397) | Backend Software Engineer Intern - Digital Content Center | San Jose, CA | Summer 2027 | 2026-08-03 | 142 | simplify-2026 |
