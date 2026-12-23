@@ -1,5 +1,361 @@
 [
   {
+    "date_updated": 1798051233,
+    "url": "https://go.vansh.nyc/28f",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Freeman",
+    "title": "Strategic Analytics Intern, TFC",
+    "source": "vanshb03",
+    "id": "e1ebacb2-71d1-47bf-846b-d59da205687d",
+    "date_posted": 1797954177,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798051233,
+    "url": "https://go.vansh.nyc/28g",
+    "locations": [
+      "United States"
+    ],
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": true,
+    "company_name": "Entergy",
+    "title": "Data Scientist/Engineering Intern",
+    "source": "vanshb03",
+    "id": "e0666fc4-369f-4d0e-ade2-2fca43a4c2e0",
+    "date_posted": 1797956425,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798051233,
+    "url": "https://go.vansh.nyc/28h",
+    "locations": [
+      "Ashburn, VA"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": true,
+    "company_name": "Overview Energy",
+    "title": "Embedded Systems Intern",
+    "source": "vanshb03",
+    "id": "d8b96f20-30be-4420-91b1-5cb4f5fa7c25",
+    "date_posted": 1797984000,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798049423,
+    "url": "https://go.vansh.nyc/28c",
+    "locations": [
+      "Grand Rapids, MI"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "NHA",
+    "title": "Data Analytics Intern",
+    "source": "vanshb03",
+    "id": "ed8c05fd-2cbf-4954-99bd-4094452b0f48",
+    "date_posted": 1797984000,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798045998,
+    "url": "https://go.vansh.nyc/20D",
+    "locations": [
+      "Newark, NJ"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Panasonic North America",
+    "title": "Data Analytics Internal Audit Intern",
+    "source": "vanshb03",
+    "id": "9fb26334-26ed-41a7-8709-1b2213551490",
+    "date_posted": 1797284205,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798045998,
+    "url": "https://go.vansh.nyc/212",
+    "locations": [
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Panasonic Holdings",
+    "title": "Legal Technology & AI Intern",
+    "source": "vanshb03",
+    "id": "20c739ab-e5fa-4454-b465-e4c68f0cd190",
+    "date_posted": 1797270960,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798045998,
+    "url": "https://go.vansh.nyc/23k",
+    "locations": [
+      "Newark, NJ"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Panasonic Holdings",
+    "title": "Data Analytics and AI Intern, Cloud Applications",
+    "source": "vanshb03",
+    "id": "0b9dd4b0-8609-4d1f-a312-2239e24de9c0",
+    "date_posted": 1797463380,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798045998,
+    "url": "https://go.vansh.nyc/27O",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Kepler Communications Inc.",
+    "title": "Embedded Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "0ffaf923-0785-4b2e-a613-08cee15c9175",
+    "date_posted": 1797976119,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798045998,
+    "url": "https://go.vansh.nyc/28a",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Kepler Communications Inc.",
+    "title": "Flight Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "0771d763-59c6-4ca7-9cdd-5f93956c5ca1",
+    "date_posted": 1798041376,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798044208,
+    "url": "https://go.vansh.nyc/1Gk",
+    "locations": [
+      "Billerica, MA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Fabri",
+    "title": "DevOps, IT & Cybersecurity Intern",
+    "source": "vanshb03",
+    "id": "fadad925-c66c-40aa-831f-1d5f69e7849b",
+    "date_posted": 1795295451,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798042629,
+    "url": "https://go.vansh.nyc/N8",
+    "locations": [
+      "Indianapolis, IN"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Barnes & Thornburg",
+    "title": "Information Security Intern",
+    "source": "vanshb03",
+    "id": "4f7cfbea-f598-426b-9607-d0d33803055c",
+    "date_posted": 1788985045,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798042332,
+    "url": "https://go.vansh.nyc/28b",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Koniag Cyber",
+    "title": "Cybersecurity Intern",
+    "source": "vanshb03",
+    "id": "101d93cb-5cf5-45df-aad7-48d3a3e6494c",
+    "date_posted": 1797973374,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Pirelli",
+    "id": "9e3e2b90-6056-4a4f-a114-d3b7e500d02d",
+    "title": "Software Development Assistant Intern - Undergraduate Placement",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798041695,
+    "date_posted": 1798041543,
+    "url": "https://jobs.pirelli.com/job/Carlisle-Software-Development-Assistant-(Undergraduate-Placement)-Carlisle,-UK/1458347933/?ats=successfactors",
+    "locations": [
+      "Carlisle, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/Pirelli",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Quant",
+    "company_name": "Qube Research & Technologies",
+    "id": "cbe4b108-d548-4bce-8180-4b936c2294b5",
+    "title": "Quantitative Research Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798041640,
+    "date_posted": 1798040704,
+    "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002",
+    "locations": [
+      "Houston, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/Qube-Research-Technologies",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Kepler Communications",
+    "id": "efb06d2b-54cb-46c5-a299-4988c52d1eed",
+    "title": "Flight Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798041455,
+    "date_posted": 1798041376,
+    "url": "https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Kepler-Communications",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Product",
+    "company_name": "INNIO",
+    "id": "e58f8fc8-e366-46be-974e-5ba7ca773af2",
+    "title": "Product Management Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798040718,
+    "date_posted": 1798040671,
+    "url": "https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false",
+    "locations": [
+      "Waukesha, WI"
+    ],
+    "company_url": "https://simplify.jobs/c/INNIO",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1798040647,
     "url": "https://go.vansh.nyc/24z",
     "locations": [
@@ -18,6 +374,59 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "QuEra Computing",
+    "id": "a0a02532-ec0f-424b-9525-a75261511079",
+    "title": "Applied AI Engineer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798040577,
+    "date_posted": 1798031824,
+    "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+    "locations": [
+      "Boston, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/QuEra-Computing",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "CACI",
+    "id": "7000d1c2-04f0-43d2-937f-4bc88f9e958d",
+    "title": "Configuration Control/Data Management Co-op - Spring & Summer 2027",
+    "active": true,
+    "terms": [
+      "Spring 2027",
+      "Summer 2027"
+    ],
+    "date_updated": 1798040344,
+    "date_posted": 1798040172,
+    "url": "https://caci.wd1.myworkdayjobs.com/external/job/Danbury-CT-US/Configuration-Control-Data-Management-Co-op---Spring---Summer-2027_334005",
+    "locations": [
+      "Danbury, CT"
+    ],
+    "company_url": "https://simplify.jobs/c/CACI",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -1036,27 +1445,6 @@
     ]
   },
   {
-    "date_updated": 1797982892,
-    "url": "https://go.vansh.nyc/27O",
-    "locations": [
-      "Toronto, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Kepler Communications Inc.",
-    "title": "Embedded Software Engineering Intern",
-    "source": "vanshb03",
-    "id": "0ffaf923-0785-4b2e-a613-08cee15c9175",
-    "date_posted": 1797976119,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "date_updated": 1797982840,
     "url": "https://go.vansh.nyc/27L",
     "locations": [
@@ -1370,7 +1758,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -10298,7 +10688,7 @@
     "company_name": "Tokio Marine North America Services",
     "id": "74dc72ec-d561-472a-ad5c-0ad17f7fe527",
     "title": "Software Engineer Intern - Application Development",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -11872,7 +12262,7 @@
     "company_name": "Arup",
     "id": "9aec578b-eede-428d-a791-ff33f1a26e1a",
     "title": "Geospatial Digital Consulting Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -17433,27 +17823,6 @@
   },
   {
     "date_updated": 1797467763,
-    "url": "https://go.vansh.nyc/23k",
-    "locations": [
-      "Newark, NJ"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Panasonic Holdings",
-    "title": "Data Analytics and AI Intern, Cloud Applications",
-    "source": "vanshb03",
-    "id": "0b9dd4b0-8609-4d1f-a312-2239e24de9c0",
-    "date_posted": 1797463380,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1797467763,
     "url": "https://go.vansh.nyc/23l",
     "locations": [
       "New York, NY"
@@ -18217,7 +18586,7 @@
     "company_name": "Panasonic Holdings",
     "id": "8792f8fc-c03b-4d00-b3d0-5f0d77ea839c",
     "title": "Data Analytics and AI Intern - Cloud Applications",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -21812,7 +22181,7 @@
     "company_name": "Bright Machines",
     "id": "8863af05-0bea-4830-bf97-9dfede34987a",
     "title": "Robotics Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -24735,27 +25104,6 @@
     ]
   },
   {
-    "date_updated": 1797311103,
-    "url": "https://go.vansh.nyc/212",
-    "locations": [
-      "United States"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Panasonic Holdings",
-    "title": "Legal Technology & AI Intern",
-    "source": "vanshb03",
-    "id": "20c739ab-e5fa-4454-b465-e4c68f0cd190",
-    "date_posted": 1797270960,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Winter",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "Hardware",
     "company_name": "Infleqtion",
@@ -25510,27 +25858,6 @@
     ]
   },
   {
-    "date_updated": 1797294910,
-    "url": "https://go.vansh.nyc/20D",
-    "locations": [
-      "Newark, NJ"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Panasonic North America",
-    "title": "Data Analytics Internal Audit Intern",
-    "source": "vanshb03",
-    "id": "9fb26334-26ed-41a7-8709-1b2213551490",
-    "date_posted": 1797284205,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "OneDigital",
@@ -25844,7 +26171,7 @@
     "company_name": "Panasonic Holdings",
     "id": "f318c7ae-005b-4286-a465-f34c659dde23",
     "title": "Data Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -25870,7 +26197,7 @@
     "company_name": "Panasonic Holdings",
     "id": "a05dbd29-9e06-416f-bc97-ad6445207aaa",
     "title": "Legal Technology & AI Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -33606,7 +33933,7 @@
     "company_name": "Mastercard",
     "id": "a8d2e913-938f-4b09-baae-92c8faa89a91",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -47580,7 +47907,7 @@
     "company_name": "Austin Sensing Company",
     "id": "10734ebe-2f6c-497e-8174-13917077b008",
     "title": "R&D Special Projects Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -47604,7 +47931,7 @@
     "company_name": "Austin Sensing Company",
     "id": "411b17b7-3c4a-4f73-9564-323d83776e76",
     "title": "Electrical Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -47628,7 +47955,7 @@
     "company_name": "Austin Sensing Company",
     "id": "8aefa329-a2bd-48b8-9abc-ea06326a913f",
     "title": "Printed Circuit Board Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -66439,7 +66766,7 @@
     "company_name": "SharkNinja",
     "id": "6b7ad86b-5554-44a0-afb4-1c5530f648b3",
     "title": "HR Operations & AI Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -95241,27 +95568,6 @@
     ]
   },
   {
-    "date_updated": 1795295744,
-    "url": "https://go.vansh.nyc/1Gk",
-    "locations": [
-      "Billerica, MA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Fabri",
-    "title": "DevOps, IT & Cybersecurity Intern",
-    "source": "vanshb03",
-    "id": "fadad925-c66c-40aa-831f-1d5f69e7849b",
-    "date_posted": 1795295451,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "date_updated": 1795281431,
     "url": "https://go.vansh.nyc/1Gg",
     "locations": [
@@ -97456,7 +97762,7 @@
     "company_name": "Qualcomm",
     "id": "7b28eca7-bb38-4da1-90a6-5d35e1971877",
     "title": "Software Systems Engineer Intern - Systems Engineering Team - Data Center Group",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -106912,7 +107218,7 @@
     "company_name": "Qualcomm",
     "id": "9c26f843-81f4-492b-a081-bac4109fe966",
     "title": "Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -113604,7 +113910,7 @@
     "company_name": "Qualcomm",
     "id": "9f33eb65-3c19-47fa-b0ca-d0101c113023",
     "title": "GPU Compiler Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -120485,7 +120791,7 @@
     "company_name": "Huawei",
     "id": "a73caa08-a120-4dbc-9b79-976602108991",
     "title": "Researcher Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -122314,7 +122620,7 @@
     "company_name": "North Atlantic Industries",
     "id": "2b94607b-1a38-495e-a48c-3a753cda40d5",
     "title": "Embedded Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -192128,7 +192434,7 @@
     "company_name": "Highmark Health",
     "id": "bfbf3ca8-38df-48d8-9039-e1b886870dca",
     "title": "Enterprise Master Data Management Analyst Graduate Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -197378,27 +197684,6 @@
     "source": "vanshb03",
     "id": "bc21f09f-ced7-4846-b5a2-a4ad0494f8ed",
     "date_posted": 1788958800,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793024036,
-    "url": "https://go.vansh.nyc/N8",
-    "locations": [
-      "Indianapolis, IN"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Barnes & Thornburg",
-    "title": "Information Security Intern",
-    "source": "vanshb03",
-    "id": "4f7cfbea-f598-426b-9607-d0d33803055c",
-    "date_posted": 1788985045,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -207530,7 +207815,7 @@
     "company_name": "Panasonic Holdings",
     "id": "77d3a898-3115-43a0-a5c8-6bc7f55d1cae",
     "title": "Panasonic Transformation Group Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -207952,7 +208237,7 @@
     "company_name": "GlobalFoundries",
     "id": "37d0ad5e-0c6f-4e98-bc4f-aad3ad9c18b7",
     "title": "Circuit Design Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -272375,7 +272660,7 @@
     "company_name": "CACI",
     "id": "02f8a929-c160-48c2-818b-cebd23779a18",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -285770,7 +286055,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -301995,7 +302280,7 @@
     "company_name": "Baxter International",
     "id": "a4f155d6-42c5-4340-8b45-953fbb332d21",
     "title": "Associate Data Scientist Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],

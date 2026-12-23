@@ -1,9 +1,10 @@
-# Product Management (261)
+# Product Management (262)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [INNIO](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) | Product Management Intern | Waukesha, WI | Summer 2027 | 2026-12-23 | 0 | simplify-2026 |
 | [Henry Ford Health](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) | Product Operations Intern - Government Products | Remote in USA, Troy, MI | Summer 2027 | 2026-12-21 | 2 | simplify-2026 |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Product Development Intern | Needham, MA | Summer 2027 | 2026-12-21 | 2 | simplify-2026 |
 | [T-Mobile](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | Product Manager Intern - AI Consumer Services | Bellevue, WA | Summer 2027 | 2026-12-21 | 2 | simplify-2026 |
