@@ -1,5 +1,849 @@
 [
   {
+    "date_updated": 1797984527,
+    "url": "https://go.vansh.nyc/27Q",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Leidos",
+    "title": "AI/Automation Development Intern, Assessment & Authorization",
+    "source": "vanshb03",
+    "id": "57e58ade-9177-4c24-b37b-68c64b62a30e",
+    "date_posted": 1797897600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797984527,
+    "url": "https://go.vansh.nyc/27R",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Illinois Tool Works",
+    "title": "Software Development Intern",
+    "source": "vanshb03",
+    "id": "9ad08949-5bea-4847-9b8b-8753bae5ba9c",
+    "date_posted": 1797897600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797984527,
+    "url": "https://go.vansh.nyc/27S",
+    "locations": [
+      "Greenville, SC",
+      "Gilbert, AZ",
+      "Clearwater, FL"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "TD Synnex",
+    "title": "AI Pioneer Intern",
+    "source": "vanshb03",
+    "id": "3d8e4f12-660c-49bc-a55a-222a16167dcb",
+    "date_posted": 1797897600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Rio Tinto",
+    "id": "7befe349-be7c-4b78-b42d-f6d92a0f8b03",
+    "title": "Data Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797984207,
+    "date_posted": 1797897600,
+    "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056",
+    "locations": [
+      "Montreal, QC, Canada",
+      "Labrador City, NL, Canada",
+      "Sept-Iles, QC, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Rio-Tinto",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Chubb",
+    "id": "2f69dbba-b8cc-452e-aff5-5b9d0857d3cc",
+    "title": "Summer Intern - Analytics",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797984182,
+    "date_posted": 1797984090,
+    "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746",
+    "locations": [
+      "Markham, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Chubb",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Meta",
+    "id": "13c14bb4-75a9-4378-adf9-a0023ded3f94",
+    "title": "Research Intern - Machine Perception for Input and Interaction, PhD",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797984002,
+    "date_posted": 1797983976,
+    "url": "https://www.metacareers.com/jobs/954075164459022",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Meta",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Element Biosciences",
+    "id": "60857604-d7da-41fe-8e35-b3a28deaff9a",
+    "title": "Embedded Systems Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797983853,
+    "date_posted": 1797973284,
+    "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/ElementBiosciences",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Bloom Energy",
+    "id": "f082c9e2-00a0-4f14-8c76-7e7e380d2a6e",
+    "title": "System Test Engineering Software Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797983282,
+    "date_posted": 1797897600,
+    "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
+    "locations": [
+      "Fremont, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Bloom-Energy",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1797983152,
+    "url": "https://go.vansh.nyc/1QK",
+    "locations": [
+      "Foster City, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Zoox",
+    "title": "Software Engineer Intern, Mobile Developer Experience",
+    "source": "vanshb03",
+    "id": "fa9d8093-4fb8-44a2-8b5b-b9c9fa80cd59",
+    "date_posted": 1794600729,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797982892,
+    "url": "https://go.vansh.nyc/27M",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Coherent Corp.",
+    "title": "Supply Chain Data Management & APS Readiness Intern",
+    "source": "vanshb03",
+    "id": "2721826f-e27e-434e-9574-9a6e39f8aa00",
+    "date_posted": 1797897600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797982892,
+    "url": "https://go.vansh.nyc/27N",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Element Biosciences",
+    "title": "Embedded System Intern",
+    "source": "vanshb03",
+    "id": "f09b9ac6-bdae-4a9e-aa79-a7e61cfb1941",
+    "date_posted": 1797973284,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797982892,
+    "url": "https://go.vansh.nyc/27O",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Kepler Communications Inc.",
+    "title": "Embedded Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "0ffaf923-0785-4b2e-a613-08cee15c9175",
+    "date_posted": 1797976119,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797982840,
+    "url": "https://go.vansh.nyc/27L",
+    "locations": [
+      "Boise, ID"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "WPS",
+    "title": "Applications Integration Intern",
+    "source": "vanshb03",
+    "id": "b6cd379e-22f6-4042-8bf6-8fae8ed63d4c",
+    "date_posted": 1797887052,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797982693,
+    "url": "https://go.vansh.nyc/27H",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "CYLNDR Studios",
+    "title": "Junior Developer Intern",
+    "source": "vanshb03",
+    "id": "14a15b5c-04f4-4495-b926-b477f064fa85",
+    "date_posted": 1797976162,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797982693,
+    "url": "https://go.vansh.nyc/27I",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Tapestry",
+    "title": "Software Engineer Intern, Backend",
+    "source": "vanshb03",
+    "id": "7c7095e2-91ed-411f-9814-b9f43ae88217",
+    "date_posted": 1797976675,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797982693,
+    "url": "https://go.vansh.nyc/27J",
+    "locations": [
+      "Burnaby, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Encepta",
+    "title": "Software Developer Co-op",
+    "source": "vanshb03",
+    "id": "9d2bfc92-b3c4-410d-927d-62768e3f74b3",
+    "date_posted": 1797980691,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797982693,
+    "url": "https://go.vansh.nyc/27K",
+    "locations": [
+      "Burnaby, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Encepta",
+    "title": "Data Architecture Co-op",
+    "source": "vanshb03",
+    "id": "46ce7760-f128-4d08-ae45-ec4f5d4dd811",
+    "date_posted": 1797980692,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Infleqtion",
+    "id": "e2813b69-1675-4ff4-b2d0-936fc8f99612",
+    "title": "Quantum Software Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797982259,
+    "date_posted": 1797982070,
+    "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "company_url": "https://simplify.jobs/c/Infleqtion",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Synopsys",
+    "id": "2e322a6c-537f-4016-9608-459bbd4c7b5b",
+    "title": "AI Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797982220,
+    "date_posted": 1797982218,
+    "url": "https://synopsys.avature.net/careers/JobDetail/20168",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Synopsys",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Synopsys",
+    "id": "0fd5bfbf-d53e-4873-af7a-7be43d878916",
+    "title": "Agentic AI for Digital Implementation Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797982220,
+    "date_posted": 1797982220,
+    "url": "https://synopsys.avature.net/careers/JobDetail/20153",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Synopsys",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Samsung Research America",
+    "id": "86220783-be21-483f-882a-bd679d3f2528",
+    "title": "SoC Modeling Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797981892,
+    "date_posted": 1797980487,
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Samsung-Research-America",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Tapestry",
+    "id": "2a7d3b7c-58c2-4ab0-a7d5-eff7af6fa264",
+    "title": "Software Engineer Intern - Backend",
+    "active": true,
+    "terms": [
+      "Winter 2027"
+    ],
+    "date_updated": 1797981505,
+    "date_posted": 1797976675,
+    "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/Tapestryenergy-Com",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "CYLNDR Studios",
+    "id": "656714f0-d110-4133-a1f4-b721d30da10e",
+    "title": "Junior Developer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797981340,
+    "date_posted": 1797976162,
+    "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+    "locations": [
+      "Durham, NC",
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/CYLNDR-Studios",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Tesla",
+    "id": "c2fb55ff-d001-4192-84fd-a1c80a26bfa5",
+    "title": "Cell Engineer Intern - Cell Qualification, Fleet Analysis",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797981153,
+    "date_posted": 1797981103,
+    "url": "https://www.tesla.com/careers/search/job/293429",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Tesla",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Faith Technologies",
+    "id": "fe0db99d-61fa-402c-8cf8-e0d2df0d44d3",
+    "title": "Data Engineering Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797981142,
+    "date_posted": 1797897600,
+    "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513",
+    "locations": [
+      "Menasha, WI"
+    ],
+    "company_url": "https://simplify.jobs/c/Faith-Technologies",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Faith Technologies",
+    "id": "d436c6e6-d816-44ff-bbdc-3ac270816638",
+    "title": "AI Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797981141,
+    "date_posted": 1797897600,
+    "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516",
+    "locations": [
+      "Menasha, WI"
+    ],
+    "company_url": "https://simplify.jobs/c/Faith-Technologies",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Faith Technologies",
+    "id": "79149403-796b-4740-82cb-c6bdfe62e985",
+    "title": "Digital Analyst Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1797981123,
+    "date_posted": 1797897600,
+    "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1",
+    "locations": [
+      "Menasha, WI"
+    ],
+    "company_url": "https://simplify.jobs/c/Faith-Technologies",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Amentum",
+    "id": "2f738a0e-23c8-4541-b02d-a7e3c225935e",
+    "title": "Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797980976,
+    "date_posted": 1797897600,
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "company_url": "https://simplify.jobs/c/Amentum",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Encepta",
+    "id": "e1da9810-5117-41b1-81bf-dd2f0e047f7e",
+    "title": "Software Developer Co-op",
+    "active": true,
+    "terms": [
+      "Winter 2027"
+    ],
+    "date_updated": 1797980905,
+    "date_posted": 1797980691,
+    "url": "https://encepta.bamboohr.com/careers/189/",
+    "locations": [
+      "Burnaby, BC, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Encepta",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Crane Co.",
+    "id": "f865983d-c272-4cf2-a8bb-45bb67716c6e",
+    "title": "Operations Analyst Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797980766,
+    "date_posted": 1797897600,
+    "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198",
+    "locations": [
+      "Lynnwood, WA"
+    ],
+    "company_url": "https://simplify.jobs/c/Crane-Co",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Port Authority NY NJ",
+    "id": "c52b003a-c9e4-4cae-a7b4-f7392ce90339",
+    "title": "Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1797980766,
+    "date_posted": 1797980702,
+    "url": "https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/Port-Authority-NY-NJ",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Encepta",
+    "id": "4d6c2314-1f23-44a3-b29f-cf0031fbc575",
+    "title": "Data Architecture Co-op",
+    "active": true,
+    "terms": [
+      "Winter 2027",
+      "Summer 2027"
+    ],
+    "date_updated": 1797980766,
+    "date_posted": 1797980692,
+    "url": "https://encepta.bamboohr.com/careers/190/",
+    "locations": [
+      "Burnaby, BC, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Encepta",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1797979522,
+    "url": "https://go.vansh.nyc/8Q",
+    "locations": [
+      "Perry, OK"
+    ],
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": false,
+    "company_name": "The Toro Company",
+    "title": "IT Business Analyst Intern, Ditch Witch",
+    "source": "vanshb03",
+    "id": "6f4d2ff2-0ddf-4c20-80f4-237e97b165ef",
+    "date_posted": 1791874800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797979251,
+    "url": "https://go.vansh.nyc/27G",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "T-Mobile",
+    "title": "CyberSecurity Engineer Intern",
+    "source": "vanshb03",
+    "id": "8ab0abf1-03c2-4f97-aead-eb80a16d42fa",
+    "date_posted": 1797962934,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1797977291,
+    "url": "https://go.vansh.nyc/27D",
+    "locations": [
+      "Pottstown, PA"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": true,
+    "company_name": "AeroVironment",
+    "title": "Software Engineering Intern, Underwater Robotics",
+    "source": "vanshb03",
+    "id": "393ac784-a3d1-4e5f-9d78-17a0dffb00b0",
+    "date_posted": 1797897600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1797975872,
     "url": "https://go.vansh.nyc/1U1",
     "locations": [
@@ -17468,7 +18312,7 @@
     "company_name": "SAAZ Micro",
     "id": "f73c85c4-ae49-4e55-92aa-1e7465fd69b2",
     "title": "Engineer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -31649,7 +32493,7 @@
     "company_name": "Genentech",
     "id": "e4f884a6-b679-43b9-8afc-670a2c8ad37c",
     "title": "Technical Development Intern - Pharma - Engineering and Computer Science Focus",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -37453,7 +38297,7 @@
     "company_name": "Walmart",
     "id": "a8bf103a-59db-46dd-90f4-bc7bbc2686d2",
     "title": "Corporate Intern: APD Automation Engineer",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -40790,27 +41634,6 @@
     ]
   },
   {
-    "date_updated": 1796834460,
-    "url": "https://go.vansh.nyc/Xz",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "sponsorship": "Other",
-    "active": false,
-    "company_name": "Infleqtion",
-    "title": "Quantum Software Intern",
-    "source": "vanshb03",
-    "id": "3f178600-999b-4d23-8264-65108f950e20",
-    "date_posted": 1793196709,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "General Motors",
@@ -42408,7 +43231,7 @@
     "company_name": "Synopsys",
     "id": "0858e5e0-a1c9-426b-b27f-8cbcd6a9e53d",
     "title": "DME Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -48511,7 +49334,7 @@
     "company_name": "Solventum",
     "id": "d399c341-4a3c-4c0f-96e3-69859255bb3e",
     "title": "Data Science Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -51686,7 +52509,7 @@
     "company_name": "TerraPower",
     "id": "b3ddfe2a-6c3c-4af3-a41f-84b7188f6f29",
     "title": "AI Developer Intern - Finance",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -58423,27 +59246,6 @@
     "source": "vanshb03",
     "id": "c2551a41-c4b1-4f42-a404-2b9a3a5d40be",
     "date_posted": 1795042320,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1796285208,
-    "url": "https://go.vansh.nyc/1QK",
-    "locations": [
-      "Foster City, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Zoox",
-    "title": "Software Engineer Intern, Mobile Developer Experience",
-    "source": "vanshb03",
-    "id": "fa9d8093-4fb8-44a2-8b5b-b9c9fa80cd59",
-    "date_posted": 1794600729,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -69998,7 +70800,7 @@
     "company_name": "Signet Jewelers",
     "id": "423e873b-759f-43e5-a329-b9daf5763c5c",
     "title": "Developer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -76404,7 +77206,7 @@
     "company_name": "Canadian Solar",
     "id": "94714661-21c6-4c64-8f29-c95da3d8a76d",
     "title": "Data Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -97290,7 +98092,7 @@
     "company_name": "Southwest Power Pool",
     "id": "c214eb0d-a3e3-4af6-b809-0d880bfa49e4",
     "title": "Market Monitoring Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -99886,7 +100688,7 @@
     "company_name": "Avnan",
     "id": "eec7def1-2dd9-4afc-b912-c52ea1034c4c",
     "title": "Electronics Engineering Technologist Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -192137,7 +192939,7 @@
     "company_name": "Highmark Health",
     "id": "f096f832-5a90-40c5-b282-60a82886331e",
     "title": "Enterprise Data Governance Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -195270,7 +196072,7 @@
     "company_name": "Pattern",
     "id": "89b3498d-d513-460c-aae2-950c5bfec033",
     "title": "Revenue Operations Data Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -225172,27 +225974,6 @@
   },
   {
     "date_updated": 1792261427,
-    "url": "https://go.vansh.nyc/8Q",
-    "locations": [
-      "Perry, OK"
-    ],
-    "sponsorship": "Does Not Offer Sponsorship",
-    "active": true,
-    "company_name": "The Toro Company",
-    "title": "IT Business Analyst Intern, Ditch Witch",
-    "source": "vanshb03",
-    "id": "6f4d2ff2-0ddf-4c20-80f4-237e97b165ef",
-    "date_posted": 1791874800,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1792261427,
     "url": "https://go.vansh.nyc/8T",
     "locations": [
       "New York, NY"
@@ -237967,7 +238748,7 @@
     "company_name": "Scout Clean Energy",
     "id": "c63a51bb-9db9-4bab-91a4-279cec884af5",
     "title": "Geospatial Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -267206,7 +267987,7 @@
     "company_name": "GenScript",
     "id": "919e5412-3ece-4040-9f86-866837144172",
     "title": "AI Intern \u2013 Enterprise Agent Development",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -284430,7 +285211,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -300655,7 +301436,7 @@
     "company_name": "Baxter International",
     "id": "a4f155d6-42c5-4340-8b45-953fbb332d21",
     "title": "Associate Data Scientist Co-op",
-    "active": false,
+    "active": true,
     "terms": [
       "Winter 2026"
     ],
@@ -303285,7 +304066,7 @@
     "company_name": "General Dynamics Information Technology",
     "id": "3b8a1e9c-95f0-48a6-9240-24d3f59f6835",
     "title": "Software Development Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -341379,7 +342160,7 @@
     "company_name": "Sun Life",
     "id": "a9482871-d257-4ca0-8f13-7420ba68250d",
     "title": "Associate Software Engineer",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -353140,7 +353921,7 @@
     "company_name": "AeroVironment",
     "id": "fa72707f-4823-4764-8588-290af3f65bee",
     "title": "Systems Test Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -356116,7 +356897,7 @@
     "company_name": "AeroVironment",
     "id": "a2379b29-b59b-4caf-b306-c75979e0bc9e",
     "title": "Embedded Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -356160,7 +356941,7 @@
     "company_name": "AeroVironment",
     "id": "e23b6362-0fdf-49d6-ac3b-1c51d3febced",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -362709,7 +363490,7 @@
     "company_name": "Textron",
     "id": "974d081a-6d17-4aab-a42a-e9b35cafde7d",
     "title": "Software Engineer Intern - Electronic Systems",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -375571,7 +376352,7 @@
     "company_name": "Ancestry",
     "id": "ee03f6e5-4ee4-4045-9664-e38ffc7617bd",
     "title": "Software Engineer Co-op - Observability",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
@@ -401927,7 +402708,7 @@
     "company_name": "Vertiv",
     "id": "a042d610-957b-4d5c-a233-944efa6819fc",
     "title": "Product Management Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -404304,7 +405085,7 @@
     "company_name": "OpusClip",
     "id": "bbf77bc1-a60b-4e9b-94f4-e788816c9c46",
     "title": "AI Product Management Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
