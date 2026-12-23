@@ -14,15 +14,15 @@ Ranked by freshness + company tier + role category.
 | 4 | **Waymo** | Machine Learning Intern | Mountain View, CA | Summer 2027 | 2026-12-22 (1d ago) | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
 | 5 | **Microsoft** | Research Intern - Algorithms for Inference Acceleration | United States | Summer 2027 | 2026-12-21 (2d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557141678) |
 | 6 | **Airbnb** | Data Science Intern - Guest & Host | SF | Summer 2027 | 2026-12-21 (2d ago) | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
-| 7 | **Genentech** | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations | South SF | Summer 2027 | 2026-12-22 (1d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) |
-| 8 | **Amazon** | Junior Software Development Engineer Intern, Junior Developer Program | Vancouver, Canada |  | 2026-12-18 (5d ago) | [Apply](https://go.vansh.nyc/25w) |
-| 9 | **Salesforce** | Product & Program Management Intern | SF, NYC | Summer 2027 | 2026-12-18 (5d ago) | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) |
-| 10 | **Apple** | Data Science Intern - Data Science and Evaluation Methods, Siri Agentic Evaluation | Cambridge, UK | N/A | 2026-12-18 (5d ago) | [Apply](https://jobs.apple.com/en-us/details/200701681) |
-| 11 | **Boston Dynamics** | Software Engineer Intern - Multiple Teams | Waltham, MA | Summer 2027 | 2026-12-18 (5d ago) | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
-| 12 | **Netflix** | Internet Measurement Research Intern - Openconnect Edge & Traffic Control | LA, Los Gatos, CA | Summer 2027 | 2026-12-18 (5d ago) | [Apply](https://explore.jobs.netflix.net/careers/job/790320171999) |
-| 13 | **Anduril** | Software Engineer Intern - Connected Warfare | Washington, DC | Summer 2027 | 2026-12-16 (7d ago) | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) |
-| 14 | **Lockheed Martin** | AI Factory Apps Intern | Remote, United States |  | 2026-12-21 (2d ago) | [Apply](https://go.vansh.nyc/27C) |
-| 15 | **Cisco** | Site Reliability Engineer I Intern | Research Triangle Park, NC |  | 2026-12-21 (2d ago) | [Apply](https://go.vansh.nyc/27g) |
+| 7 | **Intel** | High Speed Serdes Design Validation PEY Intern | Toronto, ON, Canada | N/A | 2026-12-23 (0d ago) | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Design-Validation-PEY_JR0290102) |
+| 8 | **Genentech** | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations | South SF | Summer 2027 | 2026-12-22 (1d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) |
+| 9 | **Amazon** | Junior Software Development Engineer Intern, Junior Developer Program | Vancouver, Canada |  | 2026-12-18 (5d ago) | [Apply](https://go.vansh.nyc/25w) |
+| 10 | **Salesforce** | Product & Program Management Intern | SF, NYC | Summer 2027 | 2026-12-18 (5d ago) | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) |
+| 11 | **Apple** | Data Science Intern - Data Science and Evaluation Methods, Siri Agentic Evaluation | Cambridge, UK | N/A | 2026-12-18 (5d ago) | [Apply](https://jobs.apple.com/en-us/details/200701681) |
+| 12 | **Boston Dynamics** | Software Engineer Intern - Multiple Teams | Waltham, MA | Summer 2027 | 2026-12-18 (5d ago) | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
+| 13 | **Netflix** | Internet Measurement Research Intern - Openconnect Edge & Traffic Control | LA, Los Gatos, CA | Summer 2027 | 2026-12-18 (5d ago) | [Apply](https://explore.jobs.netflix.net/careers/job/790320171999) |
+| 14 | **Anduril** | Software Engineer Intern - Connected Warfare | Washington, DC | Summer 2027 | 2026-12-16 (7d ago) | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) |
+| 15 | **Lockheed Martin** | AI Factory Apps Intern | Remote, United States |  | 2026-12-21 (2d ago) | [Apply](https://go.vansh.nyc/27C) |
 
 ## 🚀 Top 5 Startups — YC-backed, actively hiring
 
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Dedalus Labs** | Systems Engineer Intern | SF | Winter 2026 | 2026-09-02 (112d ago) | [Apply](https://jobs.ashbyhq.com/dedalus-labs/6037de96-d9c7-418f-ad23-56bb327225a6/application?embed=true) |
 
 ---
-*Generated 2026-12-23 12:44 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-23 16:02 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
