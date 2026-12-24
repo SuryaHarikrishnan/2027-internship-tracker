@@ -250,6 +250,7 @@
 | [Keysight Technologies](https://jobs.keysight.com/jobs/58027?icims=1&lang=en-us) | Hardware Engineer Intern | Paignton, UK | N/A | 2026-11-25 | 29 | simplify-2026 |
 | [Tesla](https://www.tesla.com/careers/search/job/291226) | Robotics Electronic Design Engineer Intern | Palo Alto, CA | Summer 2027 | 2026-11-25 | 29 | simplify-2026 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557079445) | Research Intern - CXL Memory | Mountain View, CA | N/A | 2026-11-25 | 29 | simplify-2026 |
+| [Shield AI](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application?embed=true) | X-BAT Engineering Avionics Intern | Dallas, TX | Summer 2027 | 2026-11-25 | 29 | simplify-2026 |
 | [Apex](https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3/application?embed=true) | Flight Software Engineer Intern | LA | Summer 2027 | 2026-11-25 | 29 | simplify-2026 |
 | [Neuralink](https://boards.greenhouse.io/neuralink/jobs/8197808003) | Electrical Test Engineer Intern | South SF | Winter 2027 | 2026-11-24 | 30 | simplify-2026 |
 | [Meta](https://www.metacareers.com/jobs/1165674205921515) | Battery Engineer Intern - Battery Systems Engineering | Sunnyvale, CA | N/A | 2026-11-24 | 30 | simplify-2026 |
@@ -259,7 +260,6 @@
 | [Indie](https://www.indie.inc/careers/job-opportunities/?gh_jid=5291418007) | Camera Host Tools Intern | San Jose, CA | N/A | 2026-11-24 | 30 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006) | Firmware Engineer Intern - Advanced Development | Needham, MA | Summer 2027 | 2026-11-24 | 30 | simplify-2026 |
 | [Pennsylvania State University](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Electrical-Engineering-Designer-Intern_REQ_0000084512) | Electrical Engineer Intern | State College, PA | N/A | 2026-11-24 | 30 | simplify-2026 |
-| [RTX](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op--Summer-Fall-2027-_01890127) | Systems Engineer Co-op - Summer/Fall 2027 | Cedar Rapids, IA | Summer 2027, Fall 2027 | 2026-11-24 | 30 | simplify-2026 |
 | [Fermilab](https://fermilab.wd5.myworkdayjobs.com/FermilabCareers/job/Batavia/ASIC-Design-Associate_R_009924) | ASIC Design Associate Intern | Batavia, IL | N/A | 2026-11-24 | 30 | simplify-2026 |
 | [Legrand](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) | Electrical Engineer Intern | Canonsburg, PA | Summer 2027 | 2026-11-23 | 31 | simplify-2026 |
 | [L3Harris Technologies](https://jobs.l3harris.com/job/Greenville-(DoD-SkillBridge),-Specialist,-IntegrationTest-Engineering-TX-75402/1452921700/?ats=successfactors) | Specialist, Integration/Test Engineering Intern | Greenville, TX | N/A | 2026-11-23 | 31 | simplify-2026 |
@@ -376,6 +376,7 @@
 | [Moss](https://jobs.ashbyhq.com/mossrobotics/791e2c8b-be0d-42c6-85f1-4a7c101dc484/application?embed=true) | Electrical Engineering Intern | SF | Summer 2026 | 2026-11-07 | 47 | simplify-2026 |
 | [Moss](https://jobs.ashbyhq.com/mossrobotics/a5518c4a-9e9e-4bd7-9c4c-1875aa8813ff/application?embed=true) | Electrical Engineer Intern | SF | Summer 2026 | 2026-11-07 | 47 | simplify-2026 |
 | [Enovation Controls](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648371) | Manufacturing Engineering Test Intern | Tulsa, OK | Summer 2027 | 2026-11-06 | 48 | simplify-2026 |
+| [Amazon](https://amazon.jobs/en/jobs/10598841/2027-quantum-science-internship-masters-quantum-technologies-team) | Quantum Science Intern - Masters, Quantum Technologies team | Boston, MA, SF, Pasadena, CA, Santa Clara, CA | N/A | 2026-11-06 | 48 | simplify-2026 |
 | [Qualcomm](https://qualcomm.eightfold.ai/careers/job/446722005254) | Digital Design Engineer Intern - Interim Engineering Intern - Systems | Toronto, ON, Canada | Summer 2027 | 2026-11-06 | 48 | simplify-2026 |
 | [Astranis](https://job-boards.greenhouse.io/astranis/jobs/4704571006) | Embedded Software Developer – Network/Payload Software Intern | SF | Winter 2027 | 2026-11-06 | 48 | simplify-2026 |
 | [Qualcomm](https://qualcomm.eightfold.ai/careers/job/446722000505) | PMU Intern | Cambridge, UK | N/A | 2026-11-06 | 48 | simplify-2026 |
@@ -452,7 +453,6 @@
 | [Honeywell](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159029) | Electronics Engineer Intern | Leicester, UK | N/A | 2026-10-23 | 62 | simplify-2026 |
 | [Amazon](https://amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027) | Cloud Hardware Development Engineer Intern | Austin, TX, Cupertino, CA | Summer 2027 | 2026-10-23 | 62 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://amazon.jobs/en/jobs/10517535/asic-engineer-intern-annapurna-labs-2027) | ASIC Engineer Intern | Seattle, WA, Austin, TX, Cupertino, CA | N/A | 2026-10-23 | 62 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Amazon](https://amazon.jobs/en/jobs/10558918/asic-engineer-i-annapurna-labs-early-career-2027) | ASIC Engineer Early Career Intern | Seattle, WA, Austin, TX, Cupertino, CA | N/A | 2026-10-23 | 62 | simplify-2026 |
 | [Amazon](https://amazon.jobs/en/jobs/10576619/asic-engineer-intern-summer-2027) | ASIC Engineer Intern | Sunnyvale, CA | Summer 2027 | 2026-10-23 | 62 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa) | Software Engineer Intern - Embedded Systems | United States | Summer 2027, Winter 2027, Fall 2027 | 2026-10-23 | 62 | simplify-2026 |
 | [Rivian and Volkswagen Group Technologies](https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0/application?embed=true) | Software Engineer Intern - Vehicle Controls | Vancouver, BC, Canada | Summer 2027, Fall 2027 | 2026-10-23 | 62 | simplify-2026 |

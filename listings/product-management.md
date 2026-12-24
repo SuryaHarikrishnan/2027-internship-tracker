@@ -1,9 +1,10 @@
-# Product Management (261)
+# Product Management (262)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Consumers Credit Union](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) | Product Management Intern | Lake Forest, IL | Summer 2027 | 2026-12-24 | 0 | simplify-2026 |
 | [INNIO](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) | Product Management Intern | Waukesha, WI | Summer 2027 | 2026-12-23 | 1 | simplify-2026 |
 | [Adobe](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) | GTM AI Product Management Intern | San Jose, CA | Summer 2027 | 2026-12-23 | 1 | simplify-2026 |
 | [Henry Ford Health](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) | Product Operations Intern - Government Products | Remote in USA, Troy, MI | Summer 2027 | 2026-12-21 | 3 | simplify-2026 |
