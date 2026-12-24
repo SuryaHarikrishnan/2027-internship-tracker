@@ -1,4 +1,4 @@
-# Software Engineering (1280)
+# Software Engineering (1278)
 
 [← back to index](../README.md)
 
@@ -40,7 +40,6 @@
 | [Illinois Tool Works](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) | Software Development Intern | Pennsylvania, Delaware, Washington, DC, Vermont, Connecticut, Florida, New Hampshire, South Carolina, Georgia, Virginia, Rhode Island, NYC, Maryland, Massachusetts, North Carolina, New Jersey, Louisiana | Summer 2027 | 2026-12-22 | 2 | simplify-2026 |
 | [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations | South SF | Summer 2027 | 2026-12-22 | 2 | simplify-2026 |
 | [Centrica](https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714) | Technology Intern | Reading, UK | Summer 2027 | 2026-12-22 | 2 | simplify-2026 |
-| [PNC Financial Services](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) | Technology Undergraduate Intern | Cleveland, OH, Birmingham, AL, Dallas, TX, Pittsburgh, PA, Phoenix, AZ, Denver, CO | Summer 2027 | 2026-12-22 | 2 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [AMETEK](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) | Artificial Intelligence Co-op | Rochester, NY | N/A | 2026-12-21 | 3 | simplify-2026 |
 | [Element Biosciences](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) | Software Development Intern | San Diego, CA | Summer 2027 | 2026-12-21 | 3 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [PURIS](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) | Software Engineer Intern | Minneapolis, MN | N/A | 2026-12-21 | 3 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -430,7 +429,6 @@
 | [Lucid Motors](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) | Infotainment Software Intern | Newark, CA | Summer 2027, Fall 2027 | 2026-11-20 | 34 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Shield AI](https://jobs.ashbyhq.com/shield/52dfdcb9-e279-49de-97d0-08b7cc33179e/application?embed=true) | Summer Intern - Human Machine Teaming | Arlington County, Arlington, VA | Summer 2027 | 2026-11-20 | 34 | simplify-2026 |
 | [GlobalFoundries](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641) | Fab Systems Setup & Routing Intern | Essex Junction, VT | Summer 2027 | 2026-11-20 | 34 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [The Aerospace Corporation](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Systems-Engineer-and-Acquisition-Grad-Intern_R017175) | Software Systems Engineer and Acquisition Intern | Chantilly, VA, El Segundo, CA | N/A | 2026-11-20 | 34 | simplify-2026 |
 | [Sierra Space](https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Centennial-CO/XMLNAME-2027-Summer-Internship---Software-Engineering_R26560-1) | Software Engineering Intern - Software Engineering | Madison, WI, Centennial, CO, Durham, NC, Louisville, CO, Broomfield, CO | Summer 2027 | 2026-11-20 | 34 | simplify-2026 |
 | [Gorbel](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Front-End-Web-Developer-Co-Op_REQ-2026-2375-1) | Front-End Web Developer Co-op | Victor, NY | N/A | 2026-11-20 | 34 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Ford Motor Company](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74636) | Vehicle Access System Engineering Intern - Advanced EV | Allen Park, MI | N/A | 2026-11-19 | 35 | simplify-2026 |

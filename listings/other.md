@@ -1,16 +1,22 @@
-# Other (2160)
+# Other (2166)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Evolve Technology](https://go.vansh.nyc/28Q) | Applied Scientist Intern, CV and Sensor Fusion | Waltham, MA |  | 2026-12-24 | 0 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/28L) | Software Engineer Project Intern, AI Agent Security | San Jose, CA |  | 2026-12-24 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Cummins](https://go.vansh.nyc/28R) | Information Technology Intern | Columbus, IN |  | 2026-12-24 | 0 | vanshb03-2026, vanshb03-2027 |
 | [PCL Construction](https://go.vansh.nyc/28x) | Student AI Developer Intern | Edmonton, Canada |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [OceanX](https://go.vansh.nyc/28G) | Data & AI Intern | New York, NY |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Zions Bancorporation](https://go.vansh.nyc/28N) | Software Engineer Intern | Midvale, UT |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Kepler Communications Inc.](https://go.vansh.nyc/28w) | Guidance, Navigation and Control (GNC) Software Intern | Toronto, Canada |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Port Authority NY NJ](https://go.vansh.nyc/28q) | Roadside Tolling and Data Analytics Intern | New York, NY |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Wavestone](https://go.vansh.nyc/28y) | Undergraduate Cybersecurity Intern | Pittsburgh, PA |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
+| [West Monroe](https://go.vansh.nyc/28T) | Cybersecurity & Cloud and Infrastructure Consulting Intern | New York, NY |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
+| [West Monroe](https://go.vansh.nyc/28U) | Cybersecurity & Cloud and Infrastructure Consulting Intern | Los Angeles, CA |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
+| [West Monroe](https://go.vansh.nyc/28V) | Cybersecurity & Cloud and Infrastructure Consulting Intern | Chicago, IL |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Koniag Cyber Solutions](https://go.vansh.nyc/28S) | Cybersecurity Intern | Grand Rapids, MI |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Silna Health](https://go.vansh.nyc/28J) | AI Deployment Analyst Intern | New York, NY |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Evolv Technologies](https://go.vansh.nyc/28B) | ML Engineer Intern, Edge AI & Model Optimization | Waltham, MA |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Thomson Reuters](https://go.vansh.nyc/28u) | Research Engineer Intern | Toronto, Canada |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |

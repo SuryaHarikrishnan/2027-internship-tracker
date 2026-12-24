@@ -1,5 +1,264 @@
 [
   {
+    "date_updated": 1798139426,
+    "url": "https://go.vansh.nyc/28T",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "West Monroe",
+    "title": "Cybersecurity & Cloud and Infrastructure Consulting Intern",
+    "source": "vanshb03",
+    "id": "40586374-ffda-4ae0-b258-147860e55d85",
+    "date_posted": 1798044871,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798139426,
+    "url": "https://go.vansh.nyc/28U",
+    "locations": [
+      "Los Angeles, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "West Monroe",
+    "title": "Cybersecurity & Cloud and Infrastructure Consulting Intern",
+    "source": "vanshb03",
+    "id": "3832bd2f-133d-4084-8dc0-138dda407ba0",
+    "date_posted": 1798044871,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798139426,
+    "url": "https://go.vansh.nyc/28V",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "West Monroe",
+    "title": "Cybersecurity & Cloud and Infrastructure Consulting Intern",
+    "source": "vanshb03",
+    "id": "8eed4cea-fe2c-4d51-8148-9e99ba609ed9",
+    "date_posted": 1798044871,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798137642,
+    "url": "https://go.vansh.nyc/28S",
+    "locations": [
+      "Grand Rapids, MI"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Koniag Cyber Solutions",
+    "title": "Cybersecurity Intern",
+    "source": "vanshb03",
+    "id": "ec9e2ac4-9609-4894-a43f-999ed116b9bd",
+    "date_posted": 1798019952,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798130102,
+    "url": "https://go.vansh.nyc/28R",
+    "locations": [
+      "Columbus, IN"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Cummins",
+    "title": "Information Technology Intern",
+    "source": "vanshb03",
+    "id": "c680f089-4450-4175-9921-a96ab6c7cb81",
+    "date_posted": 1798070400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798128486,
+    "url": "https://go.vansh.nyc/28Q",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Evolve Technology",
+    "title": "Applied Scientist Intern, CV and Sensor Fusion",
+    "source": "vanshb03",
+    "id": "18f28883-6b2d-455c-ba0d-bedb163284a1",
+    "date_posted": 1798126276,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "S&P Global",
+    "id": "43b1a3e5-81e4-4a19-b8af-b8ebe4f083ef",
+    "title": "Client Analytics and Insights Intern - Client Analytics and Insights, Totem",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798128261,
+    "date_posted": 1798070400,
+    "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
+    "locations": [
+      "London, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/SP-Global",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "GSMA",
+    "id": "6e22fce7-1aab-443d-bd28-3843b4941234",
+    "title": "Research Associate Intern - 6G & AI Systems",
+    "active": true,
+    "terms": [
+      "Fall 2027"
+    ],
+    "date_updated": 1798127842,
+    "date_posted": 1798070400,
+    "url": "https://gsma.wd3.myworkdayjobs.com/External_Careers/job/London/Research-Associate---6G---AI-Systems_R-03437",
+    "locations": [
+      "London, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/GSMA",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Microsoft",
+    "id": "015c2257-09f3-4cd6-89dc-95d8e1572df8",
+    "title": "Research Intern - Robotics and Control",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798127667,
+    "date_posted": 1798127605,
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
+    "locations": [
+      "Cambridge, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/Microsoft",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Genentech",
+    "id": "49cef8db-eb43-4d6a-9cd4-42c264f37742",
+    "title": "Summer Intern - Functional Genomics, Automation",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798127484,
+    "date_posted": 1798070400,
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071",
+    "locations": [
+      "South SF"
+    ],
+    "company_url": "https://simplify.jobs/c/Genentech",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Evolve Technology",
+    "id": "8a941886-758f-4606-838c-624e65db1f94",
+    "title": "Applied Scientist Intern - CV & Sensor Fusion",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798126384,
+    "date_posted": 1798126276,
+    "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Evolve-Technology",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "source": "Simplify",
     "category": "Software",
     "company_name": "Summit Credit Union",
@@ -5232,7 +5491,7 @@
     "company_name": "PNC Financial Services",
     "id": "b6461bf5-c633-4ae8-9f43-d3867628531b",
     "title": "Technology Undergraduate Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -80597,7 +80856,7 @@
     "company_name": "The Aerospace Corporation",
     "id": "6a09d1f5-a983-4dd7-8ce6-f9d07492dd77",
     "title": "Software Systems Engineer and Acquisition Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -247851,7 +248110,7 @@
     "company_name": "Axos Bank",
     "id": "488ec965-4c26-435b-8fb0-f5d676d7cab0",
     "title": "Automation Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],
@@ -342180,7 +342439,7 @@
     "company_name": "United Parcel Service",
     "id": "1e734b13-8e70-47ad-8aa1-599b2c43392f",
     "title": "Business Analytics Intern - Americas Region",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
