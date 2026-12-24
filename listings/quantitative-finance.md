@@ -1,9 +1,10 @@
-# Quantitative Finance (173)
+# Quantitative Finance (174)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Point72](https://boards.greenhouse.io/point72/jobs/8999284002) | Quantitative Researcher Intern | London, UK, Paris, France, Hong Kong | Spring 2027, Summer 2027 | 2026-12-24 | 0 | simplify-2026 |
 | [Engelhart](https://job-boards.greenhouse.io/engelhart/jobs/8267059) | Quantitative Research Intern | Houston, TX | Summer 2027 | 2026-12-23 | 1 | simplify-2026 |
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) | Quantitative Research Intern | Houston, TX | N/A | 2026-12-23 | 1 | simplify-2026 |
 | [Engelhart](https://job-boards.greenhouse.io/engelhart/jobs/8511545) | Power & Gas Research Intern | Houston, TX | Winter 2027 | 2026-12-23 | 1 | simplify-2026 |

@@ -1,4 +1,4 @@
-# Product Management (262)
+# Product Management (263)
 
 [← back to index](../README.md)
 
@@ -9,6 +9,7 @@
 | [Adobe](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) | GTM AI Product Management Intern | San Jose, CA | Summer 2027 | 2026-12-23 | 1 | simplify-2026 |
 | [Henry Ford Health](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) | Product Operations Intern - Government Products | Remote in USA, Troy, MI | Summer 2027 | 2026-12-21 | 3 | simplify-2026 |
 | [SharkNinja](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Product Development Intern | Needham, MA | Summer 2027 | 2026-12-21 | 3 | simplify-2026 |
+| [Sunoco](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1) | IT Product Intern - Data and Analytics | Calgary, AB, Canada | Spring 2027 | 2026-12-21 | 3 | simplify-2026 |
 | [T-Mobile](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | Product Manager Intern - AI Consumer Services | Bellevue, WA | Summer 2027 | 2026-12-21 | 3 | simplify-2026 |
 | [Santander](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) | Digital Product Management Intern | Boston, MA | Summer 2027 | 2026-12-21 | 3 | simplify-2026 |
 | [Rubrik](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Product Management Intern - Identity Resilience | Palo Alto, CA | Summer 2027 | 2026-12-18 | 6 | simplify-2026 |

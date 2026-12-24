@@ -1,5 +1,460 @@
 [
   {
+    "date_updated": 1798148261,
+    "url": "https://go.vansh.nyc/297",
+    "locations": [
+      "Reston, VA"
+    ],
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": true,
+    "company_name": "Fannie Mae",
+    "title": "Cybersecurity Program Intern, Enterprise",
+    "source": "vanshb03",
+    "id": "c38105fc-a1f7-47d4-b73a-d82d701245a6",
+    "date_posted": 1798070400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798144868,
+    "url": "https://go.vansh.nyc/291",
+    "locations": [
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Pegasystems",
+    "title": "UI Engineering Intern",
+    "source": "vanshb03",
+    "id": "df2a4f69-36dd-40a2-9f34-5b579bddfa4d",
+    "date_posted": 1798005600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798144868,
+    "url": "https://go.vansh.nyc/292",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Pegasystems",
+    "title": "Software Engineering Intern, Customer Service and GenAI",
+    "source": "vanshb03",
+    "id": "9dcd726f-f054-4810-801e-6f8668029604",
+    "date_posted": 1798005600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798144868,
+    "url": "https://go.vansh.nyc/293",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Pegasystems",
+    "title": "Product Management Intern",
+    "source": "vanshb03",
+    "id": "68a897c1-89b7-4a3b-af96-176674487ad1",
+    "date_posted": 1798005600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798144868,
+    "url": "https://go.vansh.nyc/294",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Pegasystems",
+    "title": "Cloud Engineering Intern",
+    "source": "vanshb03",
+    "id": "86c9c298-8e85-4a4f-a09a-ab366ff4bbfe",
+    "date_posted": 1798005600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798144868,
+    "url": "https://go.vansh.nyc/295",
+    "locations": [
+      "Waltham, MA",
+      "Manchester, NH",
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Pegasystems",
+    "title": "Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "91fe0596-b083-4113-a494-419ce4a17f0a",
+    "date_posted": 1798046580,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798144868,
+    "url": "https://go.vansh.nyc/296",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Pegasystems",
+    "title": "UX Engineering Intern",
+    "source": "vanshb03",
+    "id": "407ad8f2-668e-43a2-a08c-c4866d7e677a",
+    "date_posted": 1798048080,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Lithium Americas",
+    "id": "6d682e74-3c9a-4aac-8cb5-70a65c841029",
+    "title": "Data Analyst Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798143133,
+    "date_posted": 1791763200,
+    "url": "https://lithiumamericas.wd108.myworkdayjobs.com/External_Careers_SG/job/Reno-Business-Office/Data-Analyst-Intern_JR100113",
+    "locations": [
+      "Reno, NV"
+    ],
+    "company_url": "https://simplify.jobs/c/Lithium-Americas",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "SOTI",
+    "id": "b17f92a4-c691-445c-a192-006917440423",
+    "title": "Software Developer Intern - Devops",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798143046,
+    "date_posted": 1798070400,
+    "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1",
+    "locations": [
+      "Mississauga, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/SOTI",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1798142918,
+    "url": "https://go.vansh.nyc/28X",
+    "locations": [
+      "Newark, NJ"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Public Service Enterprise Group",
+    "title": "IT Intern, EAPS Integration",
+    "source": "vanshb03",
+    "id": "0a8ebb13-11c4-453b-b419-ac9f2749fc43",
+    "date_posted": 1798141554,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Kaiser Permanente",
+    "id": "b4d9854f-0c40-4282-b0fd-61e56e85b0bc",
+    "title": "Data Analytics Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798142422,
+    "date_posted": 1798142242,
+    "url": "https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655",
+    "locations": [
+      "Tustin, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Kaiser-Permanente",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Public Service Enterprise Group",
+    "id": "af909ffe-a2dc-4cbd-af5d-f0bcd785d494",
+    "title": "IT Intern - EAPS Integration",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798141695,
+    "date_posted": 1798141554,
+    "url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors",
+    "locations": [
+      "Newark, NJ"
+    ],
+    "company_url": "https://simplify.jobs/c/Public-Service-Enterprise-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Brooklyn Public Library",
+    "id": "f4bfe68d-e544-4b5e-91bf-5904b5d5d873",
+    "title": "Web Applications Intern - Web Applications",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798141526,
+    "date_posted": 1797292800,
+    "url": "https://brooklynpubliclibrary.wd12.myworkdayjobs.com/BPL/job/Central-Library/SUNY-Summer-Intern--WebApps-_JR2026-438",
+    "locations": [
+      "Brooklyn, NY"
+    ],
+    "company_url": "https://simplify.jobs/c/Brooklyn-Public-Library",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Quant",
+    "company_name": "Point72",
+    "id": "0faab56f-dd55-4f60-adb7-19e64b54f097",
+    "title": "Quantitative Researcher Intern",
+    "active": true,
+    "terms": [
+      "Spring 2027",
+      "Summer 2027"
+    ],
+    "date_updated": 1798141321,
+    "date_posted": 1798134020,
+    "url": "https://boards.greenhouse.io/point72/jobs/8999284002",
+    "locations": [
+      "London, UK",
+      "Paris, France",
+      "Hong Kong"
+    ],
+    "company_url": "https://simplify.jobs/c/Point72",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Sunoco",
+    "id": "d856d05c-c0e9-4271-a0c0-9472fc951bfd",
+    "title": "Scheduling Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798141194,
+    "date_posted": 1797552000,
+    "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Newtown-Square-Pennsylvania/Intern---Scheduling_JR_2610003874-1",
+    "locations": [
+      "Newtown Square, PA"
+    ],
+    "company_url": "https://simplify.jobs/c/Sunoco",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Sunoco",
+    "id": "8b54273f-9bd2-4c20-b2a4-2eccd813d02e",
+    "title": "Data Analytics Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798141193,
+    "date_posted": 1797552000,
+    "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/Sunoco",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Product",
+    "company_name": "Sunoco",
+    "id": "5855ac55-eb2a-41a7-9ebb-b4eb9cc7d87f",
+    "title": "IT Product Intern - Data and Analytics",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798141141,
+    "date_posted": 1797811200,
+    "url": "https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Calgary-Alberta/IT-Product-Intern---Data-and-Analytics---May-2027--4-Month-Term-_JR101443-1",
+    "locations": [
+      "Calgary, AB, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Sunoco",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Hewlett Packard Enterprise",
+    "id": "2e5f7a63-9a33-4530-8ca9-6b5226cad2dd",
+    "title": "Technology Solutions Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798141141,
+    "date_posted": 1798070400,
+    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Lansing Board of Water & Light",
+    "id": "b114dbb3-8679-4c05-bee4-389317ac1e8b",
+    "title": "Geographical Information System Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798140252,
+    "date_posted": 1791331200,
+    "url": "https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--GIS_JR100506",
+    "locations": [
+      "Lansing, MI"
+    ],
+    "company_url": "https://simplify.jobs/c/Lansing-Board-Of-Water-And-Light",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1798139426,
     "url": "https://go.vansh.nyc/28T",
     "locations": [
@@ -288192,7 +288647,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -345193,7 +345648,7 @@
     "company_name": "Sun Life",
     "id": "a9482871-d257-4ca0-8f13-7420ba68250d",
     "title": "Associate Software Engineer",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
