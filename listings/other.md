@@ -7,6 +7,7 @@
 | [ByteDance](https://go.vansh.nyc/28L) | Software Engineer Project Intern, AI Agent Security | San Jose, CA |  | 2026-12-24 | 0 | vanshb03-2026, vanshb03-2027 |
 | [PCL Construction](https://go.vansh.nyc/28x) | Student AI Developer Intern | Edmonton, Canada |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [OceanX](https://go.vansh.nyc/28G) | Data & AI Intern | New York, NY |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Zions Bancorporation](https://go.vansh.nyc/28N) | Software Engineer Intern | Midvale, UT |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Kepler Communications Inc.](https://go.vansh.nyc/28w) | Guidance, Navigation and Control (GNC) Software Intern | Toronto, Canada |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Port Authority NY NJ](https://go.vansh.nyc/28q) | Roadside Tolling and Data Analytics Intern | New York, NY |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Wavestone](https://go.vansh.nyc/28y) | Undergraduate Cybersecurity Intern | Pittsburgh, PA |  | 2026-12-23 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -110,7 +111,6 @@
 | [Unanet](https://go.vansh.nyc/26g) | AI Builder Intern | Remote, United States |  | 2026-12-18 | 6 | vanshb03-2026, vanshb03-2027 |
 | [GoFundMe](https://go.vansh.nyc/24W) | Infrastructure Security Intern | San Francisco, CA |  | 2026-12-18 | 6 | vanshb03-2026, vanshb03-2027 |
 | [Teleflex](https://go.vansh.nyc/25V) | Software Engineering Intern | Morrisville, NC |  | 2026-12-18 | 6 | vanshb03-2026, vanshb03-2027 |
-| [Prosper Global](https://go.vansh.nyc/249) | Geospatial Analytics & Mapping Intern | Remote, United States |  | 2026-12-18 | 6 | vanshb03-2026, vanshb03-2027 |
 | [Applied Visions & Software Design Solutions](https://go.vansh.nyc/25U) | Embedded Systems Engineering Intern | Pittsburgh, PA |  | 2026-12-18 | 6 | vanshb03-2026, vanshb03-2027 |
 | [Pika](https://go.vansh.nyc/24l) | Growth Analytics Intern, Applied AI | Palo Alto, CA |  | 2026-12-18 | 6 | vanshb03-2026, vanshb03-2027 |
 | [Extant Aerospace](https://go.vansh.nyc/248) | Cybersecurity Intern | Melbourne, FL |  | 2026-12-18 | 6 | vanshb03-2026, vanshb03-2027 |
