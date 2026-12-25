@@ -1,9 +1,10 @@
-# Quantitative Finance (175)
+# Quantitative Finance (174)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [TowneBank](https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b3bdcc04-6a95-471d-ad17-4075c8cbe423) | Enterprise Stress Testing Intern | Suffolk, VA | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
 | [Point72](https://boards.greenhouse.io/point72/jobs/8999284002) | Quantitative Researcher Intern | London, UK, Paris, France, Hong Kong | Spring 2027, Summer 2027 | 2026-12-24 | 1 | simplify-2026 |
 | [Engelhart](https://job-boards.greenhouse.io/engelhart/jobs/8267059) | Quantitative Research Intern | Houston, TX | Summer 2027 | 2026-12-23 | 2 | simplify-2026 |
 | [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) | Quantitative Research Intern | Houston, TX | N/A | 2026-12-23 | 2 | simplify-2026 |
@@ -21,7 +22,6 @@
 | [Investment Company Institute](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6) | Statistical Research Intern | Washington, DC | Summer 2027 | 2026-12-14 | 11 | simplify-2026 |
 | [Scotiabank](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 11 | simplify-2026 |
 | [Point72](https://boards.greenhouse.io/point72/jobs/8985097002) | Macro Data Analyst Intern | London, UK | Summer 2027 | 2026-12-14 | 11 | simplify-2026 |
-| [Galaxy](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004) | Risk Intern | NYC | Summer 2027 | 2026-12-11 | 14 | simplify-2026 |
 | [Mackenzie Investments](https://careersen-mackenzieinvestments.icims.com/jobs/6756/job?mobile=true&needsRedirect=false) | Global Macro Research Analyst Intern | Ontario, Canada | Summer 2027 | 2026-12-10 | 15 | simplify-2026 |
 | [Validus Risk Management](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) | Macro Strategies Intern Co-op | Toronto, ON, Canada | Winter 2027 | 2026-12-08 | 17 | simplify-2026 |
 | [Kroll Bond Rating Agency](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) | Quantitative Modeling Intern | NYC | Summer 2027 | 2026-12-08 | 17 | simplify-2026 |
@@ -30,7 +30,6 @@
 | [Teza Technologies](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true) | Quantitative Research Intern | London, UK, Austin, TX, Yerevan, Armenia | Summer 2027 | 2026-12-04 | 21 | simplify-2026 |
 | [First Citizens BancShares](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us) | Model Risk/Validation Intern - Model Risk Management/Validation | Raleigh, NC | Summer 2027 | 2026-12-03 | 22 | simplify-2026 |
 | [The Hartford](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969) | Model & AI Risk Management Intern | Hartford, CT | Summer 2027 | 2026-12-01 | 24 | simplify-2026 |
-| [Vanguard](https://vanguard.wd5.myworkdayjobs.com/en-US/contractors_restricted/job/Malvern-PA/Investment-Management-Fintech-Strategies--IMFS--Internship_183331) | Investment Management Fintech Strategies Intern | Malvern, PA | N/A | 2026-12-01 | 24 | simplify-2026 |
 | [Washington Nationals](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72) | Major League Operations Intern | Washington, DC | Summer 2027 | 2026-11-30 | 25 | simplify-2026 |
 | [Dymon Asia Capital](https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010071201) | Quantitative Engineering & Data Internship - Systematic Futures | London, UK, Singapore | Summer 2027 | 2026-11-30 | 25 | simplify-2026 |
 | [Dymon Asia Capital](https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201) | Quantitative Research Intern - Systematic Futures | London, UK, Singapore | Summer 2027 | 2026-11-30 | 25 | simplify-2026 |
