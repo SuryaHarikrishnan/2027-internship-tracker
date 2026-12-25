@@ -1,9 +1,21 @@
-# Hardware Engineering (873)
+# Hardware Engineering (885)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Lockheed Martin](https://lockheedmartin.eightfold.ai/careers/job/996478257928) | Software Engineer Intern | Archbald, PA | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [Lockheed Martin](https://lockheedmartin.eightfold.ai/careers/job/996477783263) | Software Engineer Intern - Space | Huntsville, AL | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Drive Medical](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201600327972_17&requisitionId=9201600327972_17) | Firmware Intern 1 | Somerset, PA | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [Federal Signal](https://recruiting2.ultipro.com/FED1002FSC/JobBoard/d5675b81-d6f5-4226-9f8c-be296cda2308/OpportunityDetail?opportunityId=42216ce0-492f-404e-b4c8-f544ab838862) | Integration Technician Intern | University Park, IL | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [Lockheed Martin](https://lockheedmartin.eightfold.ai/careers/job/996478257452) | Systems Engineer Intern - Integration & Test, RMS Core | Moorestown, NJ | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [Lockheed Martin](https://lockheedmartin.eightfold.ai/careers/job/996477473620) | Research Engineer Intern - Technical, Advanced Technology Labs | Eagan, MN | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [Lockheed Martin](https://lockheedmartin.eightfold.ai/careers/job/996478561980) | Electrical Engineer Intern - Electronics, RMS Manufacturing | Orlando, FL | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Lockheed Martin](https://lockheedmartin.eightfold.ai/careers/job/996478698431) | FPGA Design or Verification Intern | Sunnyvale, CA | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [Oceaneering](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514) | C++ Software Intern | Austin, TX, Lafayette, LA | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Oceaneering](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988) | Software Engineer Intern | Hanover, MD | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [First Solar](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026088) | Development Engineer Intern | Perrysburg, OH | Spring 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Hidden Level](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1) | Embedded Software Engineer Intern | Syracuse, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
 | [Siemens](https://siemens.avature.net/en_US/externaljobs/JobDetail/531573) | Physical Design & Product Engineering Intern - EDA | Santa Clara, CA | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
 | [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110) | Hardware and Systems Developer Intern | Austin, TX | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
 | [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=142060) | Infrastructure Lab Technician Apprentice | Poughkeepsie, NY | N/A | 2026-12-25 | 0 | simplify-2026 |
