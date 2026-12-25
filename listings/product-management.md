@@ -1,9 +1,14 @@
-# Product Management (263)
+# Product Management (268)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128508) | Product Manager Co-op | Austin, TX, San Jose, CA, Durham, NC, Lowell, MA | Spring 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | Digital Product and Delivery Consultant Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509) | Product Manager Intern | Austin, TX, San Jose, CA, Durham, NC, Lowell, MA | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136426) | Product Management Intern | Yorktown Heights, NY | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [iA](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1) | Product Management Intern | Binghamton, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
 | [LG Energy Solution Vertech](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856277462_1&requisitionId=9201856277462_1) | Product Management Co-op | Westborough, MA | N/A | 2026-12-25 | 0 | simplify-2026 |
 | [Amazon](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | Technical Product Manager Intern | Vancouver, BC, Canada | Summer 2027 | 2026-12-24 | 1 | simplify-2026 |
 | [Consumers Credit Union](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) | Product Management Intern | Lake Forest, IL | Summer 2027 | 2026-12-24 | 1 | simplify-2026 |

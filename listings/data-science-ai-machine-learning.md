@@ -1,9 +1,38 @@
-# Data Science, AI & Machine Learning (1925)
+# Data Science, AI & Machine Learning (1954)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Siemens](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521) | Research Intern - Machine Learning for Power Systems | Remote in USA | Spring 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Siemens](https://siemens.avature.net/en_US/externaljobs/JobDetail/531763) | System Simulation and AI-driven Design Engineer Intern | Remote in USA, Princeton, NJ | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [Siemens](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) | Scientific ML for Fluid Dynamics Simulations Intern | Remote in USA, Princeton, NJ | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [Ipsos](https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335) | Research Analyst Co-op - Channel Performance | Toronto, ON, Canada | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [McLaren](https://mclaren.avature.net/careers/JobDetail/59976) | Data Engineering Industrial Placement Intern | Woking, UK | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Shape Corp](https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900) | Digital Transformation Engineer Intern | Grand Haven, MI | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Hendrickson](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106) | Machine Learning Co-op | Canton, OH | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Hendrickson](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001226973406) | Machine Learning Co-op - Spring 2027 | Canton, OH | Spring 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Hendrickson](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906) | Artificial Intelligence Engineering Intern Co-op | Woodridge, IL | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [Hendrickson](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001239970506) | Marketing Data Analytics Intern | Canton, OH | Spring 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [PennEngineering](https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406) | AI & Data Intern | Danboro, PA, United States | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725) | AI-Native Hardware-Software Co-design Research Intern | San Jose, CA, Yorktown Heights, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776) | Quantum Data Scientist Intern | Yorktown Heights, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824) | Data Engineer Intern - Data Services | Baton Rouge, LA | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138632) | AI Foundations Research Co-op | Yorktown Heights, NY | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307) | AI Foundations Research Intern - Software Engineer | Cambridge, MA, San Jose, CA, Yorktown Heights, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433) | Quantum Algorithms and Quantum Machine Learning Intern | Chicago, IL | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910) | Quantum Error Correction Theory Intern | Yorktown Heights, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423) | AI Native Systems Research Scientist Intern | Yorktown Heights, NY | Winter 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818) | Data Engineer Intern - AI & Analytics | Baton Rouge, LA | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827) | AI Foundations Research Intern - Research Scientist | Cambridge, MA, San Jose, CA, Yorktown Heights, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574) | Data Services Consultant Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) | AI & Automation Data Scientist Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431) | Quantum Data Analyst Intern | Cambridge, MA, San Jose, CA, Yorktown Heights, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628) | Data Engineer Intern - AI & Analytics | Monroe, LA | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798) | Quantum Performance and Demonstrations Intern | Cambridge, MA, San Jose, CA, Yorktown Heights, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434) | Research Intern - AI and Quantum Algorithms for Optimization | Yorktown Heights, NY | Winter 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Southern First Bank](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783) | Information Technology Intern | Greenville, SC | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [iA](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1) | Data Analyst Intern | Binghamton, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
 | [LG Energy Solution Vertech](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855928831_1&requisitionId=9201855928831_1) | Fleet Performance Co-op | Westborough, MA | N/A | 2026-12-25 | 0 | simplify-2026 |
 | [LG Energy Solution Vertech](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855999810_1&requisitionId=9201855999810_1) | Data Science Co-op | Westborough, MA | N/A | 2026-12-25 | 0 | simplify-2026 |
 | [LG Energy Solution Vertech](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201855906070_1&requisitionId=9201855906070_1) | BESS Analyst Co-op | Westborough, MA | N/A | 2026-12-25 | 0 | simplify-2026 |

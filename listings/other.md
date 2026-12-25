@@ -1,15 +1,28 @@
-# Other (2170)
+# Other (2185)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Siemens](https://go.vansh.nyc/29r) | Software Development Intern, Lifecycle Collaboration Software | Troy, MI, Livonia, MI |  | 2026-12-25 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Siemens](https://go.vansh.nyc/29o) | Software Development Intern, EDA | Burlington, MA |  | 2026-12-25 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Siemens](https://go.vansh.nyc/29p) | Physical Design & Product Engineering Intern, EDA | Santa Clara, CA |  | 2026-12-25 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Siemens](https://go.vansh.nyc/29m) | Infrastructure & Security Software Engineer Intern, Electronic Board Systems | Remote, United States |  | 2026-12-25 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Siemens](https://go.vansh.nyc/29l) | Software Development Intern, Simulation and Test Solutions | Remote, United States |  | 2026-12-25 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Siemens](https://go.vansh.nyc/29q) | AI Software Developer Intern, T&I | Mason, OH |  | 2026-12-25 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Siemens](https://go.vansh.nyc/29k) | Software Engineer Intern, Product Engineering Software | Costa Mesa, CA |  | 2026-12-25 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Siemens](https://go.vansh.nyc/29j) | Software Developer Intern, Lifecycle Collaboration Software | Mason, OH |  | 2026-12-25 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Siemens](https://go.vansh.nyc/29i) | Software Development Intern, LCS | Mason, OH |  | 2026-12-25 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Co-operators](https://go.vansh.nyc/29f) | Full-Stack Developer Co-op | Kitchener, Canada |  | 2026-12-25 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Phlux Technologies](https://go.vansh.nyc/29d) | Software Engineer Co-op | Pittsburgh, PA |  | 2026-12-25 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Evolv Technologies](https://go.vansh.nyc/298) | Applied Scientist Intern, CV & Sensor Fusion | Waltham, MA |  | 2026-12-24 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Public Service Enterprise Group](https://go.vansh.nyc/28X) | IT Intern, EAPS Integration | Newark, NJ |  | 2026-12-24 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Evolve Technology](https://go.vansh.nyc/28Q) | Applied Scientist Intern, CV and Sensor Fusion | Waltham, MA |  | 2026-12-24 | 1 | vanshb03-2026, vanshb03-2027 |
+| [ASICS](https://go.vansh.nyc/29A) | Sales AI and Analytics Intern | Irvine, CA |  | 2026-12-24 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Linde](https://go.vansh.nyc/29z) | Generative Artificial Intelligence & Machine Learning Intern | Tonawanda, NY |  | 2026-12-24 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Trinity](https://go.vansh.nyc/29y) | Information Risk Management Intern | Dallas, TX |  | 2026-12-24 | 1 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/28L) | Software Engineer Project Intern, AI Agent Security | San Jose, CA |  | 2026-12-24 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Dalio Family Office](https://go.vansh.nyc/29x) | Data & AI Intern | New York, NY |  | 2026-12-24 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Fannie Mae](https://go.vansh.nyc/297) | Cybersecurity Program Intern, Enterprise | Reston, VA |  | 2026-12-24 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Cummins](https://go.vansh.nyc/28R) | Information Technology Intern | Columbus, IN |  | 2026-12-24 | 1 | vanshb03-2026, vanshb03-2027 |
 | [PCL Construction](https://go.vansh.nyc/28x) | Student AI Developer Intern | Edmonton, Canada |  | 2026-12-23 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -873,6 +886,7 @@
 | [Microsoft](https://go.vansh.nyc/1BR) | Research Intern, Firmware Security | Redmond, WA |  | 2026-11-17 | 38 | vanshb03-2026, vanshb03-2027 |
 | [Falcomm](https://go.vansh.nyc/1BO) | Undergraduate AI/ML Software Engineer Intern, AI/CAD Integration | Atlanta, GA |  | 2026-11-17 | 38 | vanshb03-2026, vanshb03-2027 |
 | [Lumentum](https://go.vansh.nyc/1BA) | SW Developer Support Intern, Program Management Office | San Jose, CA |  | 2026-11-17 | 38 | vanshb03-2026, vanshb03-2027 |
+| [Nabors](https://go.vansh.nyc/29w) | AI Center of Excellence Intern | Houston, TX |  | 2026-11-17 | 38 | vanshb03-2026, vanshb03-2027 |
 | [Qualcomm](https://go.vansh.nyc/1Bt) | AI/Machine Learning Intern | Markham, Canada |  | 2026-11-17 | 38 | vanshb03-2026, vanshb03-2027 |
 | [Falcomm](https://go.vansh.nyc/1Bn) | AI/ML Software Engineer Undergraduate Intern, AI/CAD Integration | Atlanta, GA |  | 2026-11-17 | 38 | vanshb03-2026, vanshb03-2027 |
 | [Warp Sciences](https://go.vansh.nyc/1Br) | Member of Technical Staff Intern, Robotics Learning | South San Francisco, CA |  | 2026-11-17 | 38 | vanshb03-2026, vanshb03-2027 |
@@ -936,6 +950,7 @@
 | [Owl Cyber Defense](https://go.vansh.nyc/1zK) | Software Engineering Intern | Columbia, MD |  | 2026-11-13 | 42 | vanshb03-2026, vanshb03-2027 |
 | [Envita Solutions](https://go.vansh.nyc/1z7) | Software Engineering Intern, Applied AI | Indianapolis, IN |  | 2026-11-13 | 42 | vanshb03-2026, vanshb03-2027 |
 | [Envita Solutions](https://go.vansh.nyc/1z8) | Data Scientist Intern, Applied AI | Indianapolis, IN |  | 2026-11-13 | 42 | vanshb03-2026, vanshb03-2027 |
+| [Nabors](https://go.vansh.nyc/29v) | RigLINE Intern | Houston, TX |  | 2026-11-13 | 42 | vanshb03-2026, vanshb03-2027 |
 | [Samsung Semiconductor](https://go.vansh.nyc/1z0) | SSD Firmware Development Intern | San Jose, CA |  | 2026-11-13 | 42 | vanshb03-2026, vanshb03-2027 |
 | [Tapestry](https://go.vansh.nyc/1QE) | IT, Digital & Data Analytics Intern | New York, NY |  | 2026-11-13 | 42 | vanshb03-2026, vanshb03-2027 |
 | [Bloomberg Industry Group](https://go.vansh.nyc/1yW) | Engineering Intern | Arlington, VA |  | 2026-11-13 | 42 | vanshb03-2026, vanshb03-2027 |

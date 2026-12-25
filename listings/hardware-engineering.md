@@ -1,9 +1,25 @@
-# Hardware Engineering (859)
+# Hardware Engineering (873)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Siemens](https://siemens.avature.net/en_US/externaljobs/JobDetail/531573) | Physical Design & Product Engineering Intern - EDA | Santa Clara, CA | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110) | Hardware and Systems Developer Intern | Austin, TX | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=142060) | Infrastructure Lab Technician Apprentice | Poughkeepsie, NY | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788) | Power Firmware Developer Intern | Austin, TX, Rochester, MN | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Siemens](https://siemens.avature.net/en_US/externaljobs/JobDetail/519896) | Cross-Domain Manufacturing Systems Engineering Intern - T&I | Detroit, MI, Wilsonville, OR | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=140400) | Electronics Engineering Technician Apprentice - Thermal | Hopewell Junction, NY | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140) | Quantum Control Systems FPGA Developer Intern | Yorktown Heights, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130) | Quantum Hardware Test Engineer Intern | Poughkeepsie, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135) | Hardware Developer Intern - Supply Chain | Rochester, NY, Poughkeepsie, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129) | Research Intern - Superconducting Circuit Design for Quantum Computing | Yorktown Heights, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901) | Quantum Hardware EDA & Circuit Design Intern | Yorktown Heights, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134618) | Hardware Intern - Advanced Solder Processes | Yorktown Heights, NY | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094) | Hardware Developer Intern | Austin, TX | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=141710) | Printed Circuit Board Technician Apprentice | Austin, TX | N/A | 2026-12-25 | 0 | simplify-2026 |
+| [IBM](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416) | Microarchitecture / Software Intern - AI Accelerators Research | Yorktown Heights, NY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
+| [Association of Universities for Research in Astronomy](https://recruiting2.ultipro.com/SPA1004AURA/JobBoard/57b96f30-6a4b-42cc-8f73-d417a17b54e9/OpportunityDetail?opportunityId=8f854687-a620-4411-bc5e-f6f670f61af3) | Post Bachelors Intern - Nggong | Boulder, CO | Summer 2027, Fall 2027 | 2026-12-25 | 0 | simplify-2026 |
 | [Brady](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806) | Embedded Firmware Engineer Intern | Lexington, KY | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
 | [Brady](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242070400) | Firmware Engineer Intern | Milwaukee, WI | N/A | 2026-12-25 | 0 | simplify-2026 |
 | [Intuitive Machines](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295) | Flight Software Intern | Houston, TX | Summer 2027 | 2026-12-25 | 0 | simplify-2026 |
@@ -497,7 +513,6 @@
 | [Meta](https://www.metacareers.com/jobs/2105411693413958) | Research Scientist Intern - Robotics Hardware | Redmond, WA | N/A | 2026-10-19 | 67 | simplify-2026 |
 | [Inversion Space](https://job-boards.greenhouse.io/inversionspace/jobs/4745083005) | Vehicle Software Engineer Intern | Playa Vista, LA | Summer 2027 | 2026-10-19 | 67 | simplify-2026 |
 | [Keysight Technologies](https://jobs.keysight.com/jobs/54804?icims=1) | R&D Hardware Engineer Intern | Santa Clara, CA | N/A | 2026-10-19 | 67 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Eclipse Automation](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4201) | Hardware Design Co-op | Cambridge, ON, Canada | N/A | 2026-10-19 | 67 | simplify-2026 |
 | [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Roseville-California-United-States-of-America/ASIC-Intern_1214020) | ASIC Intern | Roseville, CA | Summer 2026 | 2026-10-19 | 67 | simplify-2026 |
 | [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Roseville-California-United-States-of-America/Hardware-Engineering-Design-Intern_1214168) | Hardware Engineering Design Intern | Roseville, CA | N/A | 2026-10-19 | 67 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Badger Meter](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Systems-Integration---Engineering-Intern_4641) | Systems Integration Engineer Intern | Milwaukee, WI | Summer 2027 | 2026-10-19 | 67 | simplify-2026 |
@@ -510,7 +525,6 @@
 | [Leonardo](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Luton---Cap-Green-300/Industrial-Placement-Hardware-Engineer_R0032911) | Hardware Engineer Intern | Luton, UK | N/A | 2026-10-18 | 68 | simplify-2026 |
 | [Leonardo](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Edinburgh/Software-Engineer-Graduate-Apprenticeship_R0034176) | Software Engineer Graduate Apprentice | Edinburgh, UK | N/A | 2026-10-18 | 68 | simplify-2026 |
 | [Leonardo](https://leonardocompany.wd3.myworkdayjobs.com/LeonardoCareerSite/job/GB---Luton---Cap-Green-300/Test-Engineering-Degree-Apprentice_R0034143) | Test Engineer Apprentice | Luton, UK | N/A | 2026-10-18 | 68 | simplify-2026 |
-| [Eclipse Automation](https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199) | Software Design Co-op - Nuclear | Cambridge, ON, Canada | N/A | 2026-10-17 | 69 | simplify-2026 |
 | [QuEra Computing](https://job-boards.greenhouse.io/queracomputinginc/jobs/5455950008) | QPU Build Co-op - Optics & Data Analysis | Boston, MA | N/A | 2026-10-17 | 69 | simplify-2026 |
 | [ADT](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022475) | Hardware Engineering & Connected Devices Intern | Boca Raton, FL | Summer 2027 | 2026-10-16 | 70 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [SiTime](https://job-boards.greenhouse.io/sitimecorporation/jobs/4452953009) | Validation Engineer Intern | Tempe, AZ | N/A | 2026-10-16 | 70 | simplify-2026 |
