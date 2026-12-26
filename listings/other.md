@@ -1,4 +1,4 @@
-# Other (2217)
+# Other (2216)
 
 [← back to index](../README.md)
 
@@ -729,7 +729,6 @@
 | [Apex Technology, Inc.](https://go.vansh.nyc/1Jg) | Flight Software Engineering Intern | Los Angeles, CA |  | 2026-11-25 | 31 | vanshb03-2026, vanshb03-2027 |
 | [Aptima Inc. (All Jobs)](https://go.vansh.nyc/1KA) | AI Engineer Intern | Woburn, MA |  | 2026-11-25 | 31 | vanshb03-2026, vanshb03-2027 |
 | [Illinois Policy](https://go.vansh.nyc/1Ky) | Analytics Intern | Chicago, IL |  | 2026-11-25 | 31 | vanshb03-2026, vanshb03-2027 |
-| [Roto](https://go.vansh.nyc/1Kx) | Creative Developer Intern | Dublin, OH |  | 2026-11-25 | 31 | vanshb03-2026, vanshb03-2027 |
 | [UMB](https://go.vansh.nyc/1L8) | IT Quantum Intern | Kansas City, MO |  | 2026-11-25 | 31 | vanshb03-2026, vanshb03-2027 |
 | [NVIDIA](https://go.vansh.nyc/1J0) | Software Engineering Intern, Simulation Technology | Santa Clara, CA |  | 2026-11-25 | 31 | vanshb03-2026, vanshb03-2027 |
 | [Capital Blue Cross](https://go.vansh.nyc/1Kw) | IT Business Engineering Intern | Harrisburg, PA |  | 2026-11-25 | 31 | vanshb03-2026, vanshb03-2027 |

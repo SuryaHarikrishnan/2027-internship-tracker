@@ -1,9 +1,10 @@
-# Product Management (285)
+# Product Management (287)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [American Society of Anesthesiologists](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) | Quality Summer Intern - Product Management | Schaumburg, IL | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
 | [Boats Group](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af) | Product Manager Intern | Miami, FL | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
 | [New York Power Authority](https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors) | Product Development Intern | White Plains, NY | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
 | [St. Louis CITY SC](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6) | Product Management Intern | St. Louis, MO | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
@@ -42,6 +43,7 @@
 | [Oscar Health](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | Technical Product Manager Intern | NYC | N/A | 2026-12-15 | 11 | simplify-2026 |
 | [Akamai Technologies](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | Product Management Intern | Remote in USA | Summer 2027 | 2026-12-15 | 11 | simplify-2026 |
 | [Carnival Corporation](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) | Ecommerce Product Intern | Fort Lauderdale, FL | Summer 2027 | 2026-12-15 | 11 | simplify-2026 |
+| [InterMetro Industries](https://www.paycomonline.net/v4/ats/web.php/portal/e1ea9276fe3a682dd15cd3d2402b9e5e/jobs/281173) | Product Management Intern | Wilkes-Barre, PA | N/A | 2026-12-15 | 11 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | Industrial Automation and Simulation Intern - Omniverse Product Management | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-15 | 11 | simplify-2026 |
 | [QTS](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713) | Associate Product Owner Intern | Duluth, GA | Summer 2027 | 2026-12-15 | 11 | simplify-2026 |
 | [Samsung](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) | Product Management Intern | Plano, TX | N/A | 2026-12-15 | 11 | simplify-2026 |
