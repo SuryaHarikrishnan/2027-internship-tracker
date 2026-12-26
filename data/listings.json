@@ -1,5 +1,1164 @@
 [
   {
+    "date_updated": 1798290567,
+    "url": "https://go.vansh.nyc/2aw",
+    "locations": [
+      "St. Louis, MO"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Hubbell",
+    "title": "Engineering Intern, Software",
+    "source": "vanshb03",
+    "id": "c0c06928-a603-4bb8-af7b-d66dbe24a240",
+    "date_posted": 1798281760,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2a6",
+    "locations": [
+      "Elk Grove Village, IL"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "SPX Technologies",
+    "title": "Software Engineer Intern, Generative AI",
+    "source": "vanshb03",
+    "id": "7309675c-a62f-416a-9e1c-29f93359e6f7",
+    "date_posted": 1798279904,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2a7",
+    "locations": [
+      "Canton, MI"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Yazaki",
+    "title": "Software Engineer Intern, EI Software",
+    "source": "vanshb03",
+    "id": "bf8367f9-066a-4861-a00d-6e87fb51d37e",
+    "date_posted": 1798279982,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2aa",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "MIT Lincoln Laboratory",
+    "title": "Student Technical Assistant Intern, Computational Scientist/Engineer",
+    "source": "vanshb03",
+    "id": "1c406889-a8d2-4287-8902-f116bb8eeeb3",
+    "date_posted": 1798280606,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2ab",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "MIT Lincoln Laboratory",
+    "title": "Research Program Intern, Embedded and AI Systems",
+    "source": "vanshb03",
+    "id": "a991398f-cb14-4fb5-a5a8-e894e3d2697a",
+    "date_posted": 1798280606,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2ac",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "MIT Lincoln Laboratory",
+    "title": "Research Program Intern, AI & Machine Learning Researcher",
+    "source": "vanshb03",
+    "id": "ddcb42ac-b71d-4780-a9f7-8f2b2e5b6e5c",
+    "date_posted": 1798280607,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2ad",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "MIT Lincoln Laboratory",
+    "title": "Research Program Intern, Air Traffic Control Systems",
+    "source": "vanshb03",
+    "id": "700b8536-bd7f-4c5a-a521-0cd1f337f079",
+    "date_posted": 1798280608,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2ae",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "MIT Lincoln Laboratory",
+    "title": "Research Program Intern, Homeland Sensors and Analytics",
+    "source": "vanshb03",
+    "id": "08227aec-7a80-4376-8bf6-e68e3e292281",
+    "date_posted": 1798280608,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2af",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "MIT Lincoln Laboratory",
+    "title": "Research Program Intern, AI and Geospatial Analysis for Natural Hazards",
+    "source": "vanshb03",
+    "id": "c0404aea-369a-4ff6-914f-c75171ee546a",
+    "date_posted": 1798280609,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2ag",
+    "locations": [
+      "Houston, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "TGS",
+    "title": "Data Science Intern, R&T",
+    "source": "vanshb03",
+    "id": "03a66c74-ca77-4c26-9764-64d30deddd8d",
+    "date_posted": 1798281042,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2ah",
+    "locations": [
+      "Hamilton, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Lincoln Electric",
+    "title": "Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "18ad4cca-2974-4e14-b7fc-2d3350cba80f",
+    "date_posted": 1798281127,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2am",
+    "locations": [
+      "Herndon, VA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Hubbell",
+    "title": "Engineering Intern, AI Software",
+    "source": "vanshb03",
+    "id": "e0d09b3b-90df-416c-9c77-8688e74140d4",
+    "date_posted": 1798281759,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2an",
+    "locations": [
+      "Alpharetta, GA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Landis+Gyr",
+    "title": "Software Engineering Intern, IoT & Device Data Analytics",
+    "source": "vanshb03",
+    "id": "74f55d0a-f889-46ca-8f25-1312e806dc57",
+    "date_posted": 1798282310,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2ap",
+    "locations": [
+      "Nisku, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Precision Drilling Corporation",
+    "title": "Rig Automation Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "4d7b7a58-09f5-4899-890e-71ac25832f29",
+    "date_posted": 1798282859,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798290507,
+    "url": "https://go.vansh.nyc/2at",
+    "locations": [
+      "St-Bruno-de-Montarville, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Alstom",
+    "title": "Data Science & AI Intern, Quality",
+    "source": "vanshb03",
+    "id": "6a180715-ef11-4e7b-8a09-525ef63833ad",
+    "date_posted": 1798284596,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "National Basketball Players Association",
+    "id": "f5a3a6a3-a38e-45b9-8cee-649f42dd8c54",
+    "title": "Data & Analytics Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798285048,
+    "date_posted": 1798284923,
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200917714848_157&requisitionId=9200917714848_157",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/National-Basketball-Players-Association",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "National Basketball Players Association",
+    "id": "39657b58-fe99-4fa0-b053-6084ded36032",
+    "title": "Player Operations, Research & Analytics Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798285047,
+    "date_posted": 1798284923,
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/National-Basketball-Players-Association",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Tepper Sports & Entertainment",
+    "id": "9b8ea075-d273-4358-a9da-0141462556a5",
+    "title": "Marketing Analytics Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798285019,
+    "date_posted": 1796878800,
+    "url": "https://jobs.dayforcehcm.com/en-US/cp87/CANDIDATEPORTAL/jobs/6083",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "company_url": "https://simplify.jobs/c/Tepper-Sports-Entertainment",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Product",
+    "company_name": "Boats Group",
+    "id": "411b742a-8168-4685-8e94-01c6537fc798",
+    "title": "Product Manager Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798285018,
+    "date_posted": 1798284904,
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af",
+    "locations": [
+      "Miami, FL"
+    ],
+    "company_url": "https://simplify.jobs/c/Boats-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "IPG Photonics",
+    "id": "bf8304dd-1a97-4938-bcb4-0001a8dc2d99",
+    "title": "Data Quality Analyst Co-op Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798285012,
+    "date_posted": 1798284899,
+    "url": "https://myjobs.adp.com/ipgjobs/cx/job-details?reqId=5001229433800",
+    "locations": [
+      "Marlborough, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/IPG-Photonics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Southwire",
+    "id": "c513d341-084a-4484-9411-7886fd1b4da2",
+    "title": "Senior Analyst Intern - Quality Data & Systems",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798285009,
+    "date_posted": 1798284896,
+    "url": "https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors",
+    "locations": [
+      "Carrollton, GA"
+    ],
+    "company_url": "https://simplify.jobs/c/Southwire",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Selective Insurance",
+    "id": "2173f5ad-75e2-44be-af34-96e2fa906857",
+    "title": "IT Data Engineering Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798285009,
+    "date_posted": 1797465600,
+    "url": "https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "company_url": "https://simplify.jobs/c/Selective-Insurance",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "The Imagine Group",
+    "id": "dcade39d-66fd-48c8-84cf-3afa0b9ee6ac",
+    "title": "Software Development Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798284994,
+    "date_posted": 1790902605,
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510538",
+    "locations": [
+      "Shakopee, MN"
+    ],
+    "company_url": "https://simplify.jobs/c/The-Imagine-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "QinetiQ",
+    "id": "a2887ddb-9efb-424a-a943-9506faa07984",
+    "title": "Data Scientist Year in Industry Placement Intern",
+    "active": true,
+    "terms": [
+      "Winter 2027"
+    ],
+    "date_updated": 1798284985,
+    "date_posted": 1798284824,
+    "url": "https://careers.qinetiq.com/job/Malvern-Data-Scientist-Year-in-Industry-Placement-Malvern-UKI-2027-Engl/1466766633/?ats=successfactors",
+    "locations": [
+      "Malvern, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/QinetiQ",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "QinetiQ",
+    "id": "94cd5d4b-bb52-48b3-8e20-ec5ec4c532e5",
+    "title": "Software Engineer Apprentice - Level 6",
+    "active": true,
+    "terms": [
+      "Winter 2027"
+    ],
+    "date_updated": 1798284982,
+    "date_posted": 1798284806,
+    "url": "https://careers.qinetiq.com/job/Malvern-Software-Engineering-Apprentice-(Level-6)-Malvern-UKI-2027-Engl/1466758433/?ats=successfactors",
+    "locations": [
+      "Malvern, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/QinetiQ",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "QinetiQ",
+    "id": "10566f06-509a-43be-8951-8ef2e66c9063",
+    "title": "Software Engineering Year In Industry Placement Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798284982,
+    "date_posted": 1798284805,
+    "url": "https://careers.qinetiq.com/job/Farnborough-Software-Engineering-Year-In-Industry-UKI-2027-Engl/1466750133/?ats=successfactors",
+    "locations": [
+      "Farnborough, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/QinetiQ",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "QinetiQ",
+    "id": "7bb8dc2f-4b71-44cf-9aad-2539459faeca",
+    "title": "Data Scientist Apprentice",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798284982,
+    "date_posted": 1798284806,
+    "url": "https://careers.qinetiq.com/job/Farnborough-Data-Scientist-Apprentice-Level-6-UKI-2027-Engl/1464555433/?ats=successfactors",
+    "locations": [
+      "Farnborough, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/QinetiQ",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "QinetiQ",
+    "id": "fa51f2e5-fb84-4bdc-b371-0b9bb6f3daa9",
+    "title": "Embedded Software Engineer Apprentice",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798284980,
+    "date_posted": 1798284804,
+    "url": "https://careers.qinetiq.com/job/Malvern-Embedded-Software-Engineering-Apprentice-(Level-6)-UKI-2027-Engl/1466755133/?ats=successfactors",
+    "locations": [
+      "Malvern, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/QinetiQ",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "QinetiQ",
+    "id": "d02dd548-8b2c-46b2-baf2-f48c204ad8fe",
+    "title": "Software Engineering Apprentice",
+    "active": true,
+    "terms": [
+      "Fall 2027"
+    ],
+    "date_updated": 1798284978,
+    "date_posted": 1798284802,
+    "url": "https://careers.qinetiq.com/job/Portsmouth-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1466767833/?ats=successfactors",
+    "locations": [
+      "Portsmouth, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/QinetiQ",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "QinetiQ",
+    "id": "6a7e0033-dc09-420f-bc19-c1e74b6a0723",
+    "title": "Software Engineering Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798284977,
+    "date_posted": 1798284801,
+    "url": "https://careers.qinetiq.com/job/Malvern-Sofware-Engineering-Year-In-Industry-Malvern-UKI-2027-Engl/1466759933/?ats=successfactors",
+    "locations": [
+      "Malvern, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/QinetiQ",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "QinetiQ",
+    "id": "9e471d80-50ae-400c-b74e-649abb288b97",
+    "title": "Software Engineering 6 Apprentice",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798284976,
+    "date_posted": 1798284801,
+    "url": "https://careers.qinetiq.com/job/Bristol-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1467742733/?ats=successfactors",
+    "locations": [
+      "Bristol, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/QinetiQ",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Palomar Products",
+    "id": "2fa30d7a-5631-45d1-95c3-e9738070f5c5",
+    "title": "Hardware Engineering Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798284962,
+    "date_posted": 1798284917,
+    "url": "https://palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite",
+    "locations": [
+      "Rancho Santa Margarita, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Palomar-Products",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "PADNOS",
+    "id": "0f19015c-8f57-4f24-beb0-be41ae1102ca",
+    "title": "Business Analyst Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798284962,
+    "date_posted": 1797829200,
+    "url": "https://jobs.dayforcehcm.com/en-US/padnos/candidateportal/jobs/8692",
+    "locations": [
+      "Livonia, MI"
+    ],
+    "company_url": "https://simplify.jobs/c/PADNOS",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Fund for Public Health in New York City",
+    "id": "8d0286ae-3202-409a-8245-54c543691b13",
+    "title": "Food Access Data Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798284962,
+    "date_posted": 1795150800,
+    "url": "https://jobs.dayforcehcm.com/en-US/fphny/candidateportal/jobs/3882",
+    "locations": [
+      "Brooklyn, NY"
+    ],
+    "company_url": "https://simplify.jobs/c/Fund-For-Public-Health-In-New-York-City",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Product",
+    "company_name": "New York Power Authority",
+    "id": "aafc5258-1592-4e1b-a6d4-ae3481ec87b7",
+    "title": "Product Development Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798284962,
+    "date_posted": 1798284873,
+    "url": "https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors",
+    "locations": [
+      "White Plains, NY"
+    ],
+    "company_url": "https://simplify.jobs/c/New-York-Power-Authority",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "New York Power Authority",
+    "id": "ce405d1e-9e11-468e-a6d3-858a37793088",
+    "title": "AI Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798284962,
+    "date_posted": 1798284873,
+    "url": "https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors",
+    "locations": [
+      "White Plains, NY"
+    ],
+    "company_url": "https://simplify.jobs/c/New-York-Power-Authority",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "New York Power Authority",
+    "id": "931d9cb0-5f4e-4b5c-bc00-ef8bf78ba514",
+    "title": "Data Management Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798284962,
+    "date_posted": 1798284873,
+    "url": "https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors",
+    "locations": [
+      "White Plains, NY"
+    ],
+    "company_url": "https://simplify.jobs/c/New-York-Power-Authority",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "Associate's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Schaeffler",
+    "id": "b26190e4-b095-45bd-890e-7493a1cdbb61",
+    "title": "Pricing Co-op",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798284845,
+    "date_posted": 1798284680,
+    "url": "https://jobs.schaeffler.com/job/Fort-Mill,-SC-Coop-Pricing-SC-29715/1449949833/?ats=successfactors",
+    "locations": [
+      "Fort Mill, SC"
+    ],
+    "company_url": "https://simplify.jobs/c/Schaeffler",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Quant",
+    "company_name": "The Energy Authority",
+    "id": "b6394650-d29b-4d36-8b53-c192fa965e31",
+    "title": "Energy Market Analytics Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798284809,
+    "date_posted": 1798284623,
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09dede8a-c0c9-4db8-a7e5-418d9ef9deb1&jobId=9202977653249_1&requisitionId=9202977653249_1",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "company_url": "https://simplify.jobs/c/The-Energy-Authority",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Alstom",
+    "id": "25f59fa0-8ad3-4cf8-80b2-118be1d6d178",
+    "title": "Data Science & AI Intern - Quality",
+    "active": true,
+    "terms": [
+      "Winter 2027"
+    ],
+    "date_updated": 1798284727,
+    "date_posted": 1798284596,
+    "url": "https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors",
+    "locations": [
+      "St-Bruno-de-Montarville, QC, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Alstom",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Alstom",
+    "id": "6e841fec-8079-4ac3-9589-f9387c141b58",
+    "title": "Methods and Tools Intern 1",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798284724,
+    "date_posted": 1798284593,
+    "url": "https://jobsearch.alstom.com/job/Saint-Bruno-Stagiaire-m%C3%A9thodes-et-outils-1-QC/1459891133/?ats=successfactors",
+    "locations": [
+      "St-Bruno-de-Montarville, QC, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Alstom",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "E-gineering",
+    "id": "4c77a3fb-a1b8-4002-930d-893f4cea9c6a",
+    "title": "Software Development Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798284682,
+    "date_posted": 1796101207,
+    "url": "https://job-boards.greenhouse.io/eginterns/jobs/8770427002",
+    "locations": [
+      "Indianapolis, IN"
+    ],
+    "company_url": "https://simplify.jobs/c/E-Gineering",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Voith",
+    "id": "89018b91-8d48-40f5-8085-f1342d17b002",
+    "title": "Software Development & Digital Transformation Intern",
+    "active": true,
+    "terms": [
+      "Winter 2027"
+    ],
+    "date_updated": 1798284673,
+    "date_posted": 1798284482,
+    "url": "https://jobs.voith.com/job/Hawkesbury,-Ontario-(CA)-Software-Development-&-Digital-Transformation-InternStudent-ON/1468359133/?ats=successfactors",
+    "locations": [
+      "Hawkesbury, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Voith",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Sargent & Lundy",
+    "id": "0c2d48c4-6980-4db5-8848-666f8c4d1ab9",
+    "title": "Software Engineer Intern - Summer 2027",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798284611,
+    "date_posted": 1797811200,
+    "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "company_url": "https://simplify.jobs/c/Sargent-And-Lundy",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Sargent & Lundy",
+    "id": "0012ebb4-21fc-46e5-b98a-7ebae1bf63ec",
+    "title": "AI & Automation Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798284611,
+    "date_posted": 1797811200,
+    "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "company_url": "https://simplify.jobs/c/Sargent-And-Lundy",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Sargent & Lundy",
+    "id": "8431fe5f-8ee9-4bf0-a0de-74ca87ce7057",
+    "title": "AI & Automation Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798284611,
+    "date_posted": 1797811200,
+    "url": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857",
+    "locations": [
+      "Wilmington, DE"
+    ],
+    "company_url": "https://simplify.jobs/c/Sargent-And-Lundy",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Millennial Software Solutions",
+    "id": "276c1579-81ee-45c6-86d8-b439950cde51",
+    "title": "Engineering Intern - Crucible Synthetic NEI",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798284611,
+    "date_posted": 1793673123,
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4634167",
+    "locations": [
+      "Chantilly, VA"
+    ],
+    "company_url": "https://simplify.jobs/c/Millennial-Software-Solutions",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Millennial Software Solutions",
+    "id": "fd833a92-3550-42fa-a1c5-9cc9d65be687",
+    "title": "Engineering Intern - Forge Automated Code Assessment",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798284611,
+    "date_posted": 1793673025,
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4634228",
+    "locations": [
+      "Chantilly, VA"
+    ],
+    "company_url": "https://simplify.jobs/c/Millennial-Software-Solutions",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "source": "Simplify",
     "category": "Software",
     "company_name": "Berkshire Hathaway Specialty Insurance",
@@ -206,7 +1365,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -1500,7 +2661,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -1604,7 +2767,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -1993,7 +3158,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2494,7 +3661,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2520,7 +3689,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2546,7 +3717,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -2860,7 +4033,9 @@
       "Master's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -4039,7 +5214,9 @@
     "sponsorship": "Other",
     "degrees": [],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -4224,7 +5401,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -4496,7 +5675,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -446903,7 +448084,7 @@
     "company_name": "NeoSigma",
     "id": "f472ec8a-728e-429e-ba5c-4e72d559732f",
     "title": "Member of Technical Staff Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Fall 2026"
     ],
@@ -458422,6 +459603,32 @@
       "Master's",
       "Associate's",
       "Certificate"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Product",
+    "company_name": "Copart",
+    "id": "4af74d82-21b0-4148-866e-dbf7bed833f7",
+    "title": "Technology Product Analyst Intern",
+    "active": false,
+    "terms": [
+      "Fall 2026"
+    ],
+    "date_updated": 1783462385,
+    "date_posted": 1783461958,
+    "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR109793",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/Copart",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's"
     ],
     "_sources": [
       "simplify-2026"
@@ -521252,30 +522459,6 @@
   },
   {
     "source": "Simplify",
-    "category": "Product",
-    "company_name": "Elsevier",
-    "id": "91e54ebb-5337-4a63-920b-2eac70413c47",
-    "title": "Acquisitions Editorial Assistant Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777627495,
-    "date_posted": 1777557989,
-    "url": "https://relx.wd3.myworkdayjobs.com/ElsevierJobs/job/United-Kingdom/Intern_R112302",
-    "locations": [
-      "Remote in UK"
-    ],
-    "company_url": "https://simplify.jobs/c/Elsevier",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "RTX",
     "id": "cd385d8f-6fdb-4050-a460-6ee6b6f2ecb8",
@@ -522151,218 +523334,6 @@
     "degrees": [
       "Bachelor's",
       "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Hardware",
-    "company_name": "Leidos",
-    "id": "1e32658d-8ea8-4ca4-8785-770ab8804015",
-    "title": "Doc Control / CAD Drafter Intern",
-    "active": false,
-    "terms": [
-      "N/A"
-    ],
-    "date_updated": 1777560301,
-    "date_posted": 1777558141,
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Oakbrook-Terrace-IL/Doc-Control---CAD-Drafter_R-00182143",
-    "locations": [
-      "Lombard, IL"
-    ],
-    "company_url": "https://simplify.jobs/c/Leidos",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Associate's",
-      "Certificate"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "SHI International ",
-    "id": "8cc4fab2-275b-41ea-824d-46dc0aa7dd96",
-    "title": "AI Transformation Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777559070,
-    "date_posted": 1777558078,
-    "url": "https://shi.wd12.myworkdayjobs.com/shicareers/job/London-United-Kingdom/AI-Transformation---Internship_JR2936",
-    "locations": [
-      "London, UK"
-    ],
-    "company_url": "https://simplify.jobs/c/SHI-International",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Globalization Partners",
-    "id": "717a84ac-0440-4a38-9d40-7fb0e61d327b",
-    "title": "AI - Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777559069,
-    "date_posted": 1777558156,
-    "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/7720641003",
-    "locations": [
-      "Remote in USA"
-    ],
-    "company_url": "https://simplify.jobs/c/Globalization-Partners",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Samsung",
-    "id": "36e0c8f1-c9a3-48e6-96bb-d9703df95f21",
-    "title": "AI Research Intern - Knowledge Graphs",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777559041,
-    "date_posted": 1777558103,
-    "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/Communications-House-Staines-Upon-Thames-United-Kingdom/AI-Research-Intern---Knowledge-Graphs_R116819",
-    "locations": [
-      "Staines-upon-Thames, UK"
-    ],
-    "company_url": "https://simplify.jobs/c/Samsung",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Master's",
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Samsung",
-    "id": "fc009865-651e-4548-b29e-ee267d5e19ae",
-    "title": "AI Research Intern - Agentic AI",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777558861,
-    "date_posted": 1777558103,
-    "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/Communications-House-Staines-Upon-Thames-United-Kingdom/AI-Research-Intern---Agentic-AI_R116815",
-    "locations": [
-      "Staines-upon-Thames, UK"
-    ],
-    "company_url": "https://simplify.jobs/c/Samsung",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Master's",
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Product",
-    "company_name": "Copart",
-    "id": "5912947c-cf90-4aa1-a763-fe43edb0b67f",
-    "title": "Technology Product Analyst Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777558346,
-    "date_posted": 1777557964,
-    "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR108764",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "company_url": "https://simplify.jobs/c/Copart",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Carnegie Mellon University",
-    "id": "7ed460f3-57ad-4fdc-bbf0-60dfc381cef8",
-    "title": "Rfcyber Lab Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777558141,
-    "date_posted": 1777558066,
-    "url": "https://cmu.wd5.myworkdayjobs.com/cmu/job/Pittsburgh-PA/RFCyber-Lab-Intern_2024483",
-    "locations": [
-      "Pittsburgh, PA"
-    ],
-    "company_url": "https://simplify.jobs/c/Carnegie-Mellon-University",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "University of Virginia",
-    "id": "0e5ee6f1-eac9-44f8-9c4e-be3868dffdc1",
-    "title": "Gaynor Research Assistant Intern",
-    "active": false,
-    "terms": [
-      "N/A"
-    ],
-    "date_updated": 1777558106,
-    "date_posted": 1777557665,
-    "url": "https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Gaynor-Research-Assistant-2026--Student-Wage-_R0082968",
-    "locations": [
-      "Charlottesville, VA"
-    ],
-    "company_url": "https://simplify.jobs/c/University-Of-Virginia",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
     ],
     "_sources": [
       "simplify-2026"

@@ -1,9 +1,11 @@
-# Product Management (283)
+# Product Management (285)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Boats Group](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af) | Product Manager Intern | Miami, FL | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
+| [New York Power Authority](https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors) | Product Development Intern | White Plains, NY | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
 | [St. Louis CITY SC](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6) | Product Management Intern | St. Louis, MO | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
 | [Autodesk](https://autodesk.eightfold.ai/careers/job/1443154162149) | Product Management Intern - Manufacturing | Toronto, ON, Canada | Winter 2027 | 2026-12-25 | 1 | simplify-2026 |
 | [BetaNXT](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105) | Product Management Intern | NYC | Summer 2027 | 2026-12-25 | 1 | simplify-2026 |

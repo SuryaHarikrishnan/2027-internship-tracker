@@ -1,10 +1,12 @@
-# Hardware Engineering (934)
+# Hardware Engineering (936)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
-| [Liebherr](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors) | Software Development Intern | Newport News, VA | Spring 2027 | 2026-12-26 | 0 | simplify-2026 |
+| [Palomar Products](https://palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite) | Hardware Engineering Intern | Rancho Santa Margarita, CA | N/A | 2026-12-26 | 0 | simplify-2026 |
+| [QinetiQ](https://careers.qinetiq.com/job/Malvern-Embedded-Software-Engineering-Apprentice-(Level-6)-UKI-2027-Engl/1466755133/?ats=successfactors) | Embedded Software Engineer Apprentice | Malvern, UK | N/A | 2026-12-26 | 0 | simplify-2026 |
+| [Liebherr](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors) | Software Development Intern | Newport News, VA | Spring 2027 | 2026-12-26 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Ayar Labs](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b1789e972004) | Photonics Design Intern - Multiphysics Design | San Jose, CA | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
 | [Ayar Labs](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b165bd2e12e1) | Semiconductor Laser Modeling and Characterization Intern | San Jose, CA | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
 | [Ayar Labs](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b16d4967169e) | Experimentalist Intern - Lasers and Opto-electronic System | San Jose, CA | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
@@ -34,7 +36,7 @@
 | [Landis+Gyr](https://careers.landisgyr.com/job/Pequot-Lakes-Intern-Hardware-Engineering-MN/1467334333/?ats=successfactors) | Hardware Engineer Intern | Pequot Lakes, MN | N/A | 2026-12-26 | 0 | simplify-2026 |
 | [Redwire](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a275b5d6153800) | Hardware Engineering Intern | Marlborough, MA | N/A | 2026-12-26 | 0 | simplify-2026 |
 | [Hubbell](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Test-Engineering-MO-63146/1421652500/?ats=successfactors) | Test Engineering Intern | St. Louis, MO | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
-| [Canadian National Railway](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors) | Onboard and Network Developer Intern | Canada | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
+| [Canadian National Railway](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors) | Onboard and Network Developer Intern | Canada | Summer 2027 | 2026-12-26 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [MIT Lincoln Laboratory](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Microelectronics-Intern-2027,-Advanced-Imager-Technology-(Group-08-87)-MA-02420/1434255100/?ats=successfactors) | Research Program Microelectronics Intern - Advanced Imager Technology Group | Lexington, MA | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
 | [MIT Lincoln Laboratory](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Quantum-Enabled-Computation-(Group-08-89)-MA-02420/1440162000/?ats=successfactors) | Summer Research Program Intern - Quantum-Enabled Computation Group | Lexington, MA | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
 | [MIT Lincoln Laboratory](https://careers.ll.mit.edu/job/Lexington-Printed%C2%A0Circuit%C2%A0Board-Designer-Co-Op-(6-month-term)-Group-07-76-MA-02420/1431440800/?ats=successfactors) | Printed Circuit Board Designer Co-op - Group | Lexington, MA | Spring 2027 | 2026-12-26 | 0 | simplify-2026 |
@@ -45,7 +47,7 @@
 | [Yazaki](https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors) | Electrical Engineer Intern - Electronic Hardware | Canton, MI | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
 | [Yazaki](https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors) | Electric Engineer Intern - Electronic Hardware | Canton, MI | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
 | [SPX Technologies](https://careers.spx.com/job/Fremont-Intern,-Hardware-Systems-Engineer-Cali-94538/1455503300/?ats=successfactors) | Hardware / Systems Engineer Intern | Fremont, CA | N/A | 2026-12-26 | 0 | simplify-2026 |
-| [SPX Technologies](https://careers.spx.com/job/Fremont-Intern,-Embedded-Software-Engineer-Cali-94538/1456504000/?ats=successfactors) | Embedded Software Engineer Intern | Fremont, CA | N/A | 2026-12-26 | 0 | simplify-2026 |
+| [SPX Technologies](https://careers.spx.com/job/Fremont-Intern,-Embedded-Software-Engineer-Cali-94538/1456504000/?ats=successfactors) | Embedded Software Engineer Intern | Fremont, CA | N/A | 2026-12-26 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Astera Labs](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) | Applications Engineer Intern - Custom Silicon | San Jose, CA | N/A | 2026-12-25 | 1 | simplify-2026 |
 | [Lockheed Martin](https://lockheedmartin.eightfold.ai/careers/job/996478257928) | Software Engineer Intern | Archbald, PA | N/A | 2026-12-25 | 1 | simplify-2026 |
 | [Lockheed Martin](https://lockheedmartin.eightfold.ai/careers/job/996477783263) | Software Engineer Intern - Space | Huntsville, AL | Summer 2027 | 2026-12-25 | 1 | simplify-2026 |
