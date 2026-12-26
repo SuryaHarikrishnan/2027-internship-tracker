@@ -1,9 +1,27 @@
-# Hardware Engineering (936)
+# Hardware Engineering (955)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173423968) | Preamp Validation Engineer Intern - Lab Validation & Characterization Engineering | Santa Clara, CA | N/A | 2026-12-26 | 0 | simplify-2026 |
+| [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173607734) | Embedded Software Sensor Algorithm Intern - Algorithm Dev Engineer | Santa Clara, CA | N/A | 2026-12-26 | 0 | simplify-2026 |
+| [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173661821) | ASIC Design Verification Intern - Mixed Verification Engineering | Coppell, TX | N/A | 2026-12-26 | 0 | simplify-2026 |
+| [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173723239) | Software Algorithm/Embedded Intern - Algorithm Developer Engineer | Santa Clara, CA | Spring 2027 | 2026-12-26 | 0 | simplify-2026 |
+| [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637171891598) | Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development | Carmel, IN | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
+| [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173723228) | Hardware and Software Design Intern - Lab Validation & Characterization Engineering | Santa Clara, CA | N/A | 2026-12-26 | 0 | simplify-2026 |
+| [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173723238) | Software Algorithm Embedded Intern - Algorithm Development Engineering | Santa Clara, CA | Spring 2027 | 2026-12-26 | 0 | simplify-2026 |
+| [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173723240) | Embedded Software Sensor Algorithm Intern - Algorithm Developer Engineer | Santa Clara, CA | N/A | 2026-12-26 | 0 | simplify-2026 |
+| [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173821376) | Product Validation Long Distance Ranging Intern - Validation & Characterization Engineering | Edinburgh, UK | N/A | 2026-12-26 | 0 | simplify-2026 |
+| [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173820266) | Product Validation AI Engineering Intern - Validation & Characterization Engineering | Edinburgh, UK | N/A | 2026-12-26 | 0 | simplify-2026 |
+| [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173820470) | Metasurface Spectrometer Proof of Concept Intern - Techno Character. & Modeling | Edinburgh, UK | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
+| [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173820798) | Summer Intern: TCAD Methodology for Avalanche Photodiode - Model & Simulation Engineering | Edinburgh, UK | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
+| [TetraMem](https://tetramem.clearcompany.com/careers/jobs/24e6e7ca-480f-1c3f-9155-9be186ad16d1/apply) | Hardware Analog Intern | San Jose, CA | Summer 2026 | 2026-12-26 | 0 | simplify-2026 |
+| [TetraMem](https://tetramem.clearcompany.com/careers/jobs/6e0366f9-460f-0ce8-5e12-11e93d13b466/apply) | Digital Hardware Intern | San Jose, CA | N/A | 2026-12-26 | 0 | simplify-2026 |
+| [Design Ready Controls](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a28989b879380b) | Test and Automation Intern | Brooklyn Park, MN | N/A | 2026-12-26 | 0 | simplify-2026 |
+| [Teradyne](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600/?ats=successfactors) | Mixed-Signal and Analog Circuit Design Engineer Intern | Agoura Hills, CA | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
+| [Teradyne](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300/?ats=successfactors) | Test Engineer Co-op | North Reading, MA | Spring 2027 | 2026-12-26 | 0 | simplify-2026 |
+| [Rocketdyne](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=92294051_371&requisitionId=92294051_371) | Electrical Engineer Intern | Mason, OH | Summer 2027 | 2026-12-26 | 0 | simplify-2026 |
 | [Palomar Products](https://palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite) | Hardware Engineering Intern | Rancho Santa Margarita, CA | N/A | 2026-12-26 | 0 | simplify-2026 |
 | [QinetiQ](https://careers.qinetiq.com/job/Malvern-Embedded-Software-Engineering-Apprentice-(Level-6)-UKI-2027-Engl/1466755133/?ats=successfactors) | Embedded Software Engineer Apprentice | Malvern, UK | N/A | 2026-12-26 | 0 | simplify-2026 |
 | [Liebherr](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors) | Software Development Intern | Newport News, VA | Spring 2027 | 2026-12-26 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -417,6 +435,7 @@
 | [Texas Instruments](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016349) | Analog Design Engineer Intern - High-speed/RF/mm-wave | Dallas, TX | N/A | 2026-11-13 | 43 | simplify-2026 |
 | [Samsung](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203058003) | SSD Firmware Development Intern | San Jose, CA | N/A | 2026-11-13 | 43 | simplify-2026 |
 | [Lightmatter](https://boards.greenhouse.io/lightmatter/jobs/5481668008) | Physical Design Intern | Boston, MA | Summer 2027 | 2026-11-13 | 43 | simplify-2026 |
+| [Watlow](https://jobs.dayforcehcm.com/en-US/watlow/WATLOWCAREERSITE/jobs/20020) | Product Development Co-op | St. Louis, MO | N/A | 2026-11-13 | 43 | simplify-2026 |
 | [Rambus](https://careers-rambus.icims.com/jobs/23125/job?mobile=true&needsRedirect=false) | Mixed-Signal Design Intern | San Jose, CA | N/A | 2026-11-13 | 43 | simplify-2026 |
 | [Rambus](https://careers-rambus.icims.com/jobs/23124/job?mobile=true&needsRedirect=false) | Mixed Signal EMIR Intern | Morrisville, NC | Summer 2026 | 2026-11-13 | 43 | simplify-2026 |
 | [Reliable Robotics](https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e/application?embed=true) | Hardware Test Engineer Intern | Mountain View, CA | Summer 2027 | 2026-11-13 | 43 | simplify-2026 |

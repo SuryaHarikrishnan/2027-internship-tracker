@@ -1,5 +1,2704 @@
 [
   {
+    "date_updated": 1798305100,
+    "url": "https://go.vansh.nyc/2aM",
+    "locations": [
+      "St. Charles, MO"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Arrow Senior Living",
+    "title": "Analytics Intern",
+    "source": "vanshb03",
+    "id": "19354c45-65a4-4b7d-a32f-a3240e04e104",
+    "date_posted": 1798304959,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798304884,
+    "url": "https://go.vansh.nyc/2aG",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "STMicroelectronics",
+    "title": "Software Algorithm Embedded Intern, Algorithm Development Engineering",
+    "source": "vanshb03",
+    "id": "56ae29bf-2272-446b-91e1-4237e6667719",
+    "date_posted": 1798301779,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798304884,
+    "url": "https://go.vansh.nyc/2aH",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "STMicroelectronics",
+    "title": "Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer",
+    "source": "vanshb03",
+    "id": "8985011c-6782-4154-8467-3eb5cee52f07",
+    "date_posted": 1798301779,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798304884,
+    "url": "https://go.vansh.nyc/2aI",
+    "locations": [
+      "Carmel, IN"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "STMicroelectronics",
+    "title": "Embedded Software Development Intern, Audio DSP Platform, Embedded Software Design & Development",
+    "source": "vanshb03",
+    "id": "52c412c2-e6c7-435e-b5e8-fba235b8e88e",
+    "date_posted": 1798301780,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798304884,
+    "url": "https://go.vansh.nyc/2aJ",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "STMicroelectronics",
+    "title": "Software Algorithm/Embedded Intern, Algorithm Developer Engineer",
+    "source": "vanshb03",
+    "id": "b30c2cec-c10a-475e-9634-8c6c432c3cac",
+    "date_posted": 1798301780,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798304884,
+    "url": "https://go.vansh.nyc/2aK",
+    "locations": [
+      "Coppell, TX"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "STMicroelectronics",
+    "title": "ASIC Design Verification Intern, Mixed Verification Engineering",
+    "source": "vanshb03",
+    "id": "8d93ef63-601f-43b4-81e4-285636e7a8d1",
+    "date_posted": 1798301781,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798304884,
+    "url": "https://go.vansh.nyc/2aL",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "STMicroelectronics",
+    "title": "Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer",
+    "source": "vanshb03",
+    "id": "06015a9f-fa13-440b-93f1-a6af2bcaa2f3",
+    "date_posted": 1798301782,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Simon-Kucher",
+    "id": "24628a89-896b-44a0-9b5e-9436ffe5e0b0",
+    "title": "Data Science Intern - Elevate",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798301947,
+    "date_posted": 1798301805,
+    "url": "https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Simon-Kucher",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "STMicroelectronics",
+    "id": "b4d79311-ed03-454f-a458-da55749ab23d",
+    "title": "Software Algorithm/Embedded Intern - Algorithm Developer Engineer",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798301917,
+    "date_posted": 1798301780,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723239",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "STMicroelectronics",
+    "id": "78267414-ac95-4c78-af8b-ec1f219aa52b",
+    "title": "Intern - Multiple Teams",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301912,
+    "date_posted": 1798301775,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173843234",
+    "locations": [
+      "Edinburgh, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "STMicroelectronics",
+    "id": "9c64aebd-a326-4bac-b4e8-820bfc555777",
+    "title": "Robot Arm Pick-and-Place Methodology Development Including Machine Vision / Triangulation Intern - Techno Character., Modeling",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798301911,
+    "date_posted": 1798301775,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820832",
+    "locations": [
+      "Edinburgh, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "STMicroelectronics",
+    "id": "60602bb9-4eea-4cf1-9eb1-3da18b539133",
+    "title": "ML&AI for Image Defect search and management Intern - Advanced R&D",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301910,
+    "date_posted": 1798301775,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173843235",
+    "locations": [
+      "Edinburgh, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "STMicroelectronics",
+    "id": "2babbd2f-5e9d-48da-9de4-4b809c957d9b",
+    "title": "Metasurface Spectrometer Proof of Concept Intern - Techno Character. & Modeling",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798301910,
+    "date_posted": 1798301775,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820470",
+    "locations": [
+      "Edinburgh, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "STMicroelectronics",
+    "id": "e8735cd2-aa81-4479-a6f3-fdb3ad0273bf",
+    "title": "Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798301881,
+    "date_posted": 1798301780,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598",
+    "locations": [
+      "Carmel, IN"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "STMicroelectronics",
+    "id": "d2b406d7-c835-4c01-8ae9-738d6decba17",
+    "title": "ASIC Design Verification Intern - Mixed Verification Engineering",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301881,
+    "date_posted": 1798301781,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173661821",
+    "locations": [
+      "Coppell, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "STMicroelectronics",
+    "id": "e1bd6861-bb16-4d5e-aa46-a524d5d93f67",
+    "title": "Hardware and Software Design Intern - Lab Validation & Characterization Engineering",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301881,
+    "date_posted": 1798301779,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723228",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "STMicroelectronics",
+    "id": "c21920ac-951f-44e8-a842-27c79e249905",
+    "title": "Summer Intern: TCAD Methodology for Avalanche Photodiode - Model & Simulation Engineering",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798301881,
+    "date_posted": 1798301775,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820798",
+    "locations": [
+      "Edinburgh, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "STMicroelectronics",
+    "id": "6f70bd3a-ee1e-415e-9fd1-68138ae8d963",
+    "title": "Product Validation AI Engineering Intern - Validation & Characterization Engineering",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301881,
+    "date_posted": 1798301776,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820266",
+    "locations": [
+      "Edinburgh, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "STMicroelectronics",
+    "id": "57af5353-f662-48c4-9a5c-1e55b355d2b5",
+    "title": "Software Algorithm Embedded Intern - Algorithm Development Engineering",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798301881,
+    "date_posted": 1798301779,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723238",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "STMicroelectronics",
+    "id": "54714a1d-24e8-47d7-82a7-63b3b5e919b3",
+    "title": "Preamp Validation Engineer Intern - Lab Validation & Characterization Engineering",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301881,
+    "date_posted": 1798301783,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173423968",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "STMicroelectronics",
+    "id": "baa920fc-50b6-4acc-9eb7-1e83b7bd730c",
+    "title": "Product Validation Long Distance Ranging Intern - Validation & Characterization Engineering",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301881,
+    "date_posted": 1798301777,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173821376",
+    "locations": [
+      "Edinburgh, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "STMicroelectronics",
+    "id": "6ed2545f-62a5-4d65-ad02-dd9d9bb7825f",
+    "title": "Embedded Software Sensor Algorithm Intern - Algorithm Developer Engineer",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301881,
+    "date_posted": 1798301779,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723240",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "STMicroelectronics",
+    "id": "1dd95005-bf5a-45d4-b770-ad207b979af6",
+    "title": "Embedded Software Sensor Algorithm Intern - Algorithm Dev Engineer",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301881,
+    "date_posted": 1798301782,
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173607734",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/STMicroelectronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "TetraMem",
+    "id": "e79783b5-19a9-4935-b835-4aef393a7651",
+    "title": "Hardware Analog Intern",
+    "active": true,
+    "terms": [
+      "Summer 2026"
+    ],
+    "date_updated": 1798301769,
+    "date_posted": 1798301661,
+    "url": "https://tetramem.clearcompany.com/careers/jobs/24e6e7ca-480f-1c3f-9155-9be186ad16d1/apply",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/TetraMem",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "TetraMem",
+    "id": "82804aca-84da-42dc-86a6-41c0d60e3344",
+    "title": "Digital Hardware Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301759,
+    "date_posted": 1798301659,
+    "url": "https://tetramem.clearcompany.com/careers/jobs/6e0366f9-460f-0ce8-5e12-11e93d13b466/apply",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/TetraMem",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Linde",
+    "id": "2a45e24d-f12b-456a-923f-6f1df0063031",
+    "title": "Generative Artificial Intelligence & Machine Learning Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301578,
+    "date_posted": 1798301520,
+    "url": "https://linde.csod.com/ux/ats/careersite/22/requisition/35599/application?c=linde",
+    "locations": [
+      "Tonawanda, NY"
+    ],
+    "company_url": "https://simplify.jobs/c/Linde",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "City of Lawrence, Kansas",
+    "id": "13238274-b311-4d6f-a2d1-a3a3342ee7c6",
+    "title": "Homeless Solutions Data and Performance Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301386,
+    "date_posted": 1796886000,
+    "url": "https://jobs.dayforcehcm.com/en-US/cityoflawrence/CANDIDATEPORTAL/jobs/4865",
+    "locations": [
+      "Lawrence, KS"
+    ],
+    "company_url": "https://simplify.jobs/c/LawrenceKS",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Americo Financial Life and Annuity",
+    "id": "43e033bf-59e6-4489-bdee-b67a792d4840",
+    "title": "Software Development Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798301177,
+    "date_posted": 1798301004,
+    "url": "https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply",
+    "locations": [
+      "Kansas City, MO"
+    ],
+    "company_url": "https://simplify.jobs/c/Americo-Financial-Life-And-Annuity",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "RevSpring",
+    "id": "f3f679da-3ab2-4632-b60f-7abe72949dff",
+    "title": "Software Co-op",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301161,
+    "date_posted": 1798301012,
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526",
+    "locations": [
+      "Boston, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/RevSpring",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Minnesota Twins",
+    "id": "e3c1f457-3d4f-4019-893a-d6c909f7efd3",
+    "title": "Biomechanics Fellow",
+    "active": true,
+    "terms": [
+      "Winter 2027"
+    ],
+    "date_updated": 1798301009,
+    "date_posted": 1798300939,
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08b729b3e018b72dc67f6007f&id=8a78839fa2397dff01a25672f8590a20",
+    "locations": [
+      "Fort Myers, FL"
+    ],
+    "company_url": "https://simplify.jobs/c/Minnesota-Twins",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "NorthPoint Development",
+    "id": "a80253a1-b48f-444f-8738-ec15667b4902",
+    "title": "Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798301004,
+    "date_posted": 1798300905,
+    "url": "https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply",
+    "locations": [
+      "Kansas City, MO"
+    ],
+    "company_url": "https://simplify.jobs/c/NorthPoint-Development",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Watlow",
+    "id": "2436a9bc-c87c-47b3-a3e7-79f38d89f206",
+    "title": "Product Development Co-op",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798300862,
+    "date_posted": 1794553200,
+    "url": "https://jobs.dayforcehcm.com/en-US/watlow/WATLOWCAREERSITE/jobs/20020",
+    "locations": [
+      "St. Louis, MO"
+    ],
+    "company_url": "https://simplify.jobs/c/Watlow",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "City of College Station",
+    "id": "c72e7d54-163c-428f-b09d-4d6867232ed8",
+    "title": "GIS Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798300801,
+    "date_posted": 1796882400,
+    "url": "https://www.governmentjobs.com/careers/cstx/jobs/5576276-0",
+    "locations": [
+      "College Station, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/City-Of-College-Station",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Henkel",
+    "id": "a3dee8ab-1450-4e20-91e2-a1a252159655",
+    "title": "Pricing and Analytics Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798300704,
+    "date_posted": 1798300606,
+    "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel",
+    "locations": [
+      "Rocky Hill, CT"
+    ],
+    "company_url": "https://simplify.jobs/c/Henkel",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Linde",
+    "id": "621c3be6-e6b8-497c-bab6-0eae69a80a6a",
+    "title": "AI/Digital Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798300674,
+    "date_posted": 1798300566,
+    "url": "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde",
+    "locations": [
+      "Tonawanda, NY"
+    ],
+    "company_url": "https://simplify.jobs/c/Linde",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Henkel",
+    "id": "95cf631b-72ea-4db1-b23b-750d4b2c9208",
+    "title": "Business Analytics Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798300621,
+    "date_posted": 1798300599,
+    "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel",
+    "locations": [
+      "Culver City, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Henkel",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "MBA"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Henkel",
+    "id": "99e0eb62-6ebc-4ab0-b64b-25c8386bcb69",
+    "title": "R&D Consumer Technology & Insights Intern - Summer 2027",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798300621,
+    "date_posted": 1798300600,
+    "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel",
+    "locations": [
+      "Darien, CT"
+    ],
+    "company_url": "https://simplify.jobs/c/Henkel",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Greystar Worldwide",
+    "id": "bd516886-5b53-42ad-9c59-b4a473b1ab77",
+    "title": "Analytics Engineering Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798300486,
+    "date_posted": 1789516800,
+    "url": "https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Texas-Remote-Texas-TX/Analytics-Engineering-Intern_R0201258",
+    "locations": [
+      "Texas",
+      "South Carolina",
+      "Georgia",
+      "Michigan"
+    ],
+    "company_url": "https://simplify.jobs/c/Greystar",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Chartway Credit Union",
+    "id": "6c70d32f-af0f-4a1f-8734-89e635d52207",
+    "title": "Core Developer Intern - Core Developer",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798300481,
+    "date_posted": 1798300403,
+    "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway",
+    "locations": [
+      "Virginia Beach, VA"
+    ],
+    "company_url": "https://simplify.jobs/c/Chartway-Credit-Union",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Chartway Credit Union",
+    "id": "e39b65c6-89d7-4783-9f46-13c1a257cdf4",
+    "title": "Data Engineering Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798300480,
+    "date_posted": 1798300402,
+    "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway",
+    "locations": [
+      "Virginia Beach, VA"
+    ],
+    "company_url": "https://simplify.jobs/c/Chartway-Credit-Union",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "State of Iowa",
+    "id": "98d22a7f-3327-448f-97eb-c8122d194e22",
+    "title": "Data Analytics and Visualization Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798300464,
+    "date_posted": 1796191200,
+    "url": "https://www.governmentjobs.com/careers/iowa/jobs/5567242-0",
+    "locations": [
+      "Des Moines, IA"
+    ],
+    "company_url": "https://simplify.jobs/c/State-Of-Iowa",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Greystar Worldwide",
+    "id": "c31bb72a-184d-48a9-86ad-819027fb943b",
+    "title": "Data Engineering Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798300441,
+    "date_posted": 1789344000,
+    "url": "https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240",
+    "locations": [
+      "Michigan"
+    ],
+    "company_url": "https://simplify.jobs/c/Greystar",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "StataCorp",
+    "id": "4cdfbe43-88c5-4149-aec4-879f4a1411fe",
+    "title": "Statistics Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798300310,
+    "date_posted": 1798300215,
+    "url": "https://stata.clearcompany.com/careers/jobs/9cf06e6c-aac1-5416-38fc-fce92ae5cee0/apply",
+    "locations": [
+      "College Station, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/StataCorp",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "StataCorp",
+    "id": "e4f17f6b-1c8a-49a5-8d86-2431b620e198",
+    "title": "Econometrics Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798300309,
+    "date_posted": 1798300215,
+    "url": "https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply",
+    "locations": [
+      "College Station, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/StataCorp",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "University of New Mexico",
+    "id": "75524125-4e1b-4573-9449-8267a80d5230",
+    "title": "Student Research Data Assistant Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798300284,
+    "date_posted": 1798300150,
+    "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38627/application?c=unm",
+    "locations": [
+      "Albuquerque, NM"
+    ],
+    "company_url": "https://simplify.jobs/c/University-Of-New-Mexico",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "University of New Mexico",
+    "id": "717dcd5f-d8e4-446e-a4e8-3e41a447dcac",
+    "title": "Student Technical Specialist Intern",
+    "active": true,
+    "terms": [
+      "Winter 2027"
+    ],
+    "date_updated": 1798300281,
+    "date_posted": 1798300147,
+    "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38787/application?c=unm",
+    "locations": [
+      "Albuquerque, NM"
+    ],
+    "company_url": "https://simplify.jobs/c/University-Of-New-Mexico",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "University of New Mexico",
+    "id": "1c978b77-f3ba-4e96-ab7b-6b736e437755",
+    "title": "Student GIS Analyst Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798300280,
+    "date_posted": 1798300147,
+    "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38773/application?c=unm",
+    "locations": [
+      "Albuquerque, NM"
+    ],
+    "company_url": "https://simplify.jobs/c/University-Of-New-Mexico",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Allen Institute",
+    "id": "178bbde3-d9d1-45d3-94ad-d23198485a0b",
+    "title": "ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798300115,
+    "date_posted": 1798300063,
+    "url": "https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "company_url": "https://simplify.jobs/c/Allen-Institute",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Trench Group",
+    "id": "53b0de24-04d3-4f12-b174-3672c4168b83",
+    "title": "Artificial Intelligence & Machine Learning Intern - Applied Sciences",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798300113,
+    "date_posted": 1798300002,
+    "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench",
+    "locations": [
+      "Scarborough, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Trench-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Trench Group",
+    "id": "8f6f604c-9c9d-447b-9a3d-1c13756085a8",
+    "title": "AI & ML Developer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798300081,
+    "date_posted": 1798300005,
+    "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench",
+    "locations": [
+      "Scarborough, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Trench-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Trench Group",
+    "id": "7df27851-3b1a-4557-b71e-21abbef02c9d",
+    "title": "AI & Robotics Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798300081,
+    "date_posted": 1798300003,
+    "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench",
+    "locations": [
+      "Scarborough, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Trench-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Trench Group",
+    "id": "01d78269-a848-4b15-aa87-bc0e688cfe18",
+    "title": "AI & ML Intern",
+    "active": true,
+    "terms": [
+      "Winter 2027"
+    ],
+    "date_updated": 1798300081,
+    "date_posted": 1798300002,
+    "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench",
+    "locations": [
+      "Scarborough, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Trench-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "FEG Investment Advisors",
+    "id": "05bd61b2-3c68-43d0-a455-4a65e8f56c9a",
+    "title": "Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798299774,
+    "date_posted": 1798299686,
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c666139348016635c302d84cc9&id=8a7885a8a1f5f45301a2330ca75402ea",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "company_url": "https://simplify.jobs/c/FEG-Investment-Advisors",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "VSE Aviation",
+    "id": "5bf48af2-54e8-4c91-89ec-461dc8b549b3",
+    "title": "Data Management and Governance Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798299599,
+    "date_posted": 1797811200,
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7fad41e489f0e4db4546880755bb9e49/jobs/104263",
+    "locations": [
+      "Miramar, FL"
+    ],
+    "company_url": "https://simplify.jobs/c/VSE-Aviation",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Midwest Heritage",
+    "id": "41d94cee-3cf8-4c44-a764-d32cecc67f0d",
+    "title": "Financial Data Analyst Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798299551,
+    "date_posted": 1797984000,
+    "url": "https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755",
+    "locations": [
+      "West Des Moines, IA"
+    ],
+    "company_url": "https://simplify.jobs/c/Midwest-Heritage",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Brim Financial",
+    "id": "77158c7e-6ff1-4623-b43b-2242ef742be6",
+    "title": "Engineer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798299426,
+    "date_posted": 1798299354,
+    "url": "https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply",
+    "locations": [
+      "Remote in Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Brim-Financial",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "MedPro Group",
+    "id": "14697fb3-3b9f-431e-84c8-fca0714cd942",
+    "title": "Application Developer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798299192,
+    "date_posted": 1798299013,
+    "url": "https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou",
+    "locations": [
+      "Fort Wayne, IN"
+    ],
+    "company_url": "https://simplify.jobs/c/MedPro-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Elmington",
+    "id": "3d6e6039-b2fb-4b86-8e86-dcce6efb1324",
+    "title": "Data Analytics Intern - Business Intelligence",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798299030,
+    "date_posted": 1798298945,
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "company_url": "https://simplify.jobs/c/Elmington",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Barge Design Solutions",
+    "id": "dc8dfc1c-db1d-47c3-aec9-25529c427c1f",
+    "title": "Digital Data and Analytics Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798299001,
+    "date_posted": 1798298916,
+    "url": "https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "company_url": "https://simplify.jobs/c/Barge-Design-Solutions",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Design Ready Controls",
+    "id": "b38fbf11-ee49-4c82-9378-8580cb7b7989",
+    "title": "Software Developer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798299001,
+    "date_posted": 1798298919,
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715",
+    "locations": [
+      "Brooklyn Park, MN"
+    ],
+    "company_url": "https://simplify.jobs/c/Design-Ready-Controls",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Design Ready Controls",
+    "id": "1b9284e4-9f6c-41ef-882e-3ee37b6e468e",
+    "title": "Test and Automation Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798299001,
+    "date_posted": 1798298920,
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a28989b879380b",
+    "locations": [
+      "Brooklyn Park, MN"
+    ],
+    "company_url": "https://simplify.jobs/c/Design-Ready-Controls",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Teradyne",
+    "id": "4999daf9-7582-4a5a-8c2c-2c7f0932b910",
+    "title": "AI Engineer Intern",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798298677,
+    "date_posted": 1798298559,
+    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors",
+    "locations": [
+      "North Reading, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Teradyne",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Teradyne",
+    "id": "b56954c0-ebf9-45f5-90db-1c7dab8c0022",
+    "title": "Mixed-Signal and Analog Circuit Design Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798298676,
+    "date_posted": 1798298558,
+    "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600/?ats=successfactors",
+    "locations": [
+      "Agoura Hills, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Teradyne",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Teradyne",
+    "id": "08a54d3a-122d-45bc-bf9d-703ada8252fc",
+    "title": "Test Engineer Co-op",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798298659,
+    "date_posted": 1798298488,
+    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300/?ats=successfactors",
+    "locations": [
+      "North Reading, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Teradyne",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Electronic Theatre Controls (ETC)",
+    "id": "eb9cd931-69f3-4147-a039-4c1289ac8eb3",
+    "title": "Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798298518,
+    "date_posted": 1798298449,
+    "url": "https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply",
+    "locations": [
+      "Middleton, WI"
+    ],
+    "company_url": "https://simplify.jobs/c/Electronic-Theatre-Controls-ETC",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "ce06524e-1c02-43e8-8165-5e6c543dff71",
+    "title": "Radar/Sensor Reasoning Models Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798298376,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "794cfb34-15ab-46d5-8453-107cc622cb6e",
+    "title": "Multimodal Tracking and Imaging Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298376,
+    "date_posted": 1798298263,
+    "url": "https://merl.clearcompany.com/careers/jobs/1cf7cd2d-0b32-d0a1-3965-55aeeef98905/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "a0030e83-7a11-4708-b071-1865deeeb3b6",
+    "title": "Multi-Modal Sensing and Understanding Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298375,
+    "date_posted": 1798298265,
+    "url": "https://merl.clearcompany.com/careers/jobs/5b5a8899-71d5-adab-fbe4-0ef527e247f9/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "daff0712-7fe4-45f0-8c23-5399b8297e4b",
+    "title": "Physical AI for Dexterous, Contact-Rich Humanoid Manipulation Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298374,
+    "date_posted": 1798298263,
+    "url": "https://merl.clearcompany.com/careers/jobs/3772111d-be87-1494-0baf-8035fef8d0f9/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "bd50c6d4-473d-49ef-a4de-ae27d7d51b37",
+    "title": "Multimodal Embodied AI Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298373,
+    "date_posted": 1798298265,
+    "url": "https://merl.clearcompany.com/careers/jobs/4a823b25-a8e4-e763-b6c1-6d364b132f24/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "ab1f9489-40f0-4d7b-8253-10b3a94abde8",
+    "title": "Generative Modeling, Inference, and Uncertainty Quantification Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298373,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/f33d6cb4-e076-84d2-b826-453ad708cbcd/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "a5eabfa4-2e97-4dc7-b499-8a9c43cfda7c",
+    "title": "3D Object Detection and Recognition Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298373,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/1afdc5b2-2971-da4d-c092-267fa50dce8e/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "c5a82807-b6a1-4cb1-8152-a11379433d33",
+    "title": "3D Reconstruction of Dynamic Scenes Intern - 3D Reconstruction of Dynamic Scenes",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298373,
+    "date_posted": 1798298263,
+    "url": "https://merl.clearcompany.com/careers/jobs/499f95a9-5312-3b4a-c925-bc740285eadd/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "a8ba07ac-babf-47f7-823d-6ca2d905815b",
+    "title": "Anomaly Localization for Industrial Inspection Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298373,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/8a5a17ba-e5d8-c75a-018c-127369b6a9ed/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "6298b9d4-55f2-4462-913c-cb61ff5a159b",
+    "title": "Research Intern - Time Series Foundation Models",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298373,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/80ae6e18-794e-84f3-561f-876b68fe48f7/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "3b618df1-5833-4352-a46b-0b62c5551a6b",
+    "title": "Humanoid Dexterous Manipulation Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298373,
+    "date_posted": 1798298263,
+    "url": "https://merl.clearcompany.com/careers/jobs/48fa3fba-25a6-91c1-9988-3ee91c040ce2/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "3aeecb63-672a-4f64-98eb-0dfab5c7fc18",
+    "title": "Neural Spatial Audio Processing Intern",
+    "active": true,
+    "terms": [
+      "Winter 2027"
+    ],
+    "date_updated": 1798298373,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/9923d124-595e-12fb-1beb-c553ed993857/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "07399a42-10fa-4e64-9d20-1eef4f5b3dd1",
+    "title": "Neuromorphic Computing for Future AI Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298373,
+    "date_posted": 1798298263,
+    "url": "https://merl.clearcompany.com/careers/jobs/8850695f-c510-e592-9f89-88dc9896f798/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "1fa913b8-86a0-46f4-b8d5-f5559b5daa5a",
+    "title": "Audio Research Intern - Multiple Teams",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298373,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/8b60e0da-438a-580f-0975-4bb5524bdbcf/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "0ee5f075-ddd6-4d92-8544-899c37061964",
+    "title": "Vision-Language-Action Policies for Real-World Robotic Manipulation Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298373,
+    "date_posted": 1798298263,
+    "url": "https://merl.clearcompany.com/careers/jobs/48928e43-df96-6099-1f1d-18ef820a8e0a/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "051ab383-1e61-49d6-b38e-187789c4587a",
+    "title": "Embodied AI & Humanoid Robotics Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298373,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "936fb01b-cf70-4944-8fb3-1980c078452f",
+    "title": "Multimodal Algorithmic Reasoning Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298372,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/f9569200-1b1b-fae1-dd3d-beab1b4ec3f9/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "c8237e76-1298-46d3-a5c1-951febc43147",
+    "title": "Multi-modal sensor fusion for predictive maintenance Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298372,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/e4fc5513-ad86-50d2-1e59-6d1521319b0f/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "c0085760-8fd0-4ad7-88b5-dbfc19e40b0e",
+    "title": "Physical AI Reasoning Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298372,
+    "date_posted": 1798298263,
+    "url": "https://merl.clearcompany.com/careers/jobs/6318615a-25da-f43d-5231-0222d2f4a456/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "a19bb92f-fae9-40c2-b3f9-fab09eb7b538",
+    "title": "Human-Robot Interaction Based on Multimodal Scene Understanding Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027",
+      "Fall 2027",
+      "Winter 2028"
+    ],
+    "date_updated": 1798298372,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/92b0962a-d0f2-d244-ccd2-494c790b7185/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "56d542e9-3969-416f-9918-55531a0e2a74",
+    "title": "Multimodal Instruction and Video Synthesis Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298372,
+    "date_posted": 1798298263,
+    "url": "https://merl.clearcompany.com/careers/jobs/c4c1fe73-ed0f-8409-3ec8-73b2b54b63be/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "4b8adb58-222c-4916-ae95-001250a54981",
+    "title": "Sound Event and Anomaly Detection Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298372,
+    "date_posted": 1798298263,
+    "url": "https://merl.clearcompany.com/careers/jobs/c3e9a440-7ccf-ec5b-f4b3-ccc91838152b/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "396631a9-404a-4499-a283-89c32d60f340",
+    "title": "Optical sensing for airflow reconstruction Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298372,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/e3a567de-f8af-1812-eff9-e062804ee92c/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "38ac8b0b-0caa-4a85-b4ef-96f93782dc42",
+    "title": "Data-Driven Estimation and Control for Spatiotemporal Dynamics Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298372,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/8ee0515f-30c3-2dc9-a26e-72e6966451e5/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "561083a0-627b-4b55-be47-a2048f4051d2",
+    "title": "Scientific Machine Learning for PDE Surrogate Modeling Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298372,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/9806ab8c-3b04-4073-0708-0f44031d5c5e/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "154ef165-890c-4132-a043-bafe271182da",
+    "title": "Embodied Multi-Agent Cooperation Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298372,
+    "date_posted": 1798298263,
+    "url": "https://merl.clearcompany.com/careers/jobs/ecf84154-27c2-5e85-2619-24ac7a5093db/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "11064aaf-d312-450f-9934-f808e258e72a",
+    "title": "Research Intern - AI-Aided Fluid Modeling and Engineering Design",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298372,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/a2ed2f14-0568-977d-c95c-24fbd4c8b348/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "0d08aa40-84e4-4e6b-9d82-e9984d22b8ad",
+    "title": "Robotic Disassembly Intern - Robotic Disassembly",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298372,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/bff24001-5489-2b5f-fff3-87abfad75207/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "8c851205-80e5-4895-9c1a-aa4f88ce030c",
+    "title": "Robotic Disassembly Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298372,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/fbb68320-9404-02cb-bbfd-1179523e2346/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "ef38fa68-f189-4264-9d83-1b5c764ebd78",
+    "title": "Robotic Manipulation and Control of Deformable Objects Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298371,
+    "date_posted": 1798298263,
+    "url": "https://merl.clearcompany.com/careers/jobs/3a2b21a9-a921-0ff4-8473-3c4eac1615d4/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "ce685c9d-1402-4217-ab09-221031d781b9",
+    "title": "Training Efficient Vision + Language Reasoning Models Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298371,
+    "date_posted": 1798298264,
+    "url": "https://merl.clearcompany.com/careers/jobs/0c4fe71f-8ceb-9bd7-1eb9-ed2c8a2552d1/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Mitsubishi Electric Research Laboratories",
+    "id": "59a5ca97-d434-408c-ab98-09b6fe98683c",
+    "title": "Robot Learning Research Intern - Human-Guided Robot Learning and Collaborative Interactions",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298371,
+    "date_posted": 1798298263,
+    "url": "https://merl.clearcompany.com/careers/jobs/f6dd2a52-d147-50e0-c8ba-a94763926d7c/apply",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Mitsubishi-Electric-Research-Laboratories",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "SLB",
+    "id": "ab1941a7-5cc9-452c-9b0e-0aee75d0eb67",
+    "title": "Student Intern - Human Resources",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798298281,
+    "date_posted": 1798298174,
+    "url": "https://slb.eightfold.ai/careers/job/563499734370972",
+    "locations": [
+      "Houston, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/SLB",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Rocketdyne",
+    "id": "57250d46-2a38-4f39-8fe5-5bcfc70c6872",
+    "title": "Electrical Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798297964,
+    "date_posted": 1798297880,
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=92294051_371&requisitionId=92294051_371",
+    "locations": [
+      "Mason, OH"
+    ],
+    "company_url": "https://simplify.jobs/c/Rocketdyne",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Farm Bureau Financial Services",
+    "id": "251257db-7a44-4ed1-bfdb-3e6bc1d867e4",
+    "title": "Information Technology Intern - Data Management",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798297929,
+    "date_posted": 1798297748,
+    "url": "https://fbfs.csod.com/ux/ats/careersite/1/requisition/6827/application?c=fbfs",
+    "locations": [
+      "West Des Moines, IA"
+    ],
+    "company_url": "https://simplify.jobs/c/Farm-Bureau-Financial-Services",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Farm Bureau Financial Services",
+    "id": "06cfcb75-8d84-425d-9396-ab2017e8bebb",
+    "title": "Information Technology Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798297921,
+    "date_posted": 1798297748,
+    "url": "https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs",
+    "locations": [
+      "West Des Moines, IA"
+    ],
+    "company_url": "https://simplify.jobs/c/Farm-Bureau-Financial-Services",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "State of Michigan",
+    "id": "3a8fc16d-2163-45d3-8220-62d6e326bce0",
+    "title": "Evaluation Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798297921,
+    "date_posted": 1782705600,
+    "url": "https://www.governmentjobs.com/careers/michigan/jobs/5392048-0",
+    "locations": [
+      "Lansing, MI"
+    ],
+    "company_url": "https://simplify.jobs/c/State-Of-Michigan",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Edible Brands",
+    "id": "673414e7-4852-4d73-8fd1-46f617815f4e",
+    "title": "Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798297867,
+    "date_posted": 1798297604,
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66",
+    "locations": [
+      "Sandy Springs, GA"
+    ],
+    "company_url": "https://simplify.jobs/c/Edible-Brands",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Edible Brands",
+    "id": "05d6ace7-7f40-4284-a08b-e1b751859d73",
+    "title": "Data Analytics Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798297867,
+    "date_posted": 1798297611,
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768639550_60&requisitionId=9205768639550_60",
+    "locations": [
+      "Sandy Springs, GA"
+    ],
+    "company_url": "https://simplify.jobs/c/Edible-Brands",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Greater New York Mutual Insurance Company",
+    "id": "7f451731-b414-4201-b1ca-2933512435fa",
+    "title": "Data Science Intern - Summer 2027",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798297561,
+    "date_posted": 1791504000,
+    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/d25120971391831ba4315c705aa7abf1/jobs/424575",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/Greater-New-York-Mutual-Insurance-Company",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Interfor",
+    "id": "bc5b52b5-d403-4ca5-8c15-26cbba3266bd",
+    "title": "GIS Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798297561,
+    "date_posted": 1798297486,
+    "url": "https://interfor.csod.com/ux/ats/careersite/5/requisition/10758/application?c=interfor",
+    "locations": [
+      "Castlegar, BC, Canada",
+      "Grand Forks, BC, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Interfor",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1798290567,
     "url": "https://go.vansh.nyc/2aw",
     "locations": [
@@ -8826,27 +11525,6 @@
     "source": "vanshb03",
     "id": "180e449f-2c65-4724-bbbb-6c4f82bfad9a",
     "date_posted": 1798087118,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1798224009,
-    "url": "https://go.vansh.nyc/29z",
-    "locations": [
-      "Tonawanda, NY"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Linde",
-    "title": "Generative Artificial Intelligence & Machine Learning Intern",
-    "source": "vanshb03",
-    "id": "9ae72fb7-9d76-4e18-a0af-65d616b9b42e",
-    "date_posted": 1798090532,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -211574,27 +214252,6 @@
   },
   {
     "date_updated": 1793028574,
-    "url": "https://go.vansh.nyc/Qi",
-    "locations": [
-      "Kansas City, MO"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Americo Financial Life and Annuity",
-    "title": "Software Development Intern",
-    "source": "vanshb03",
-    "id": "b9f402bf-4197-47ce-81c1-eb2a8797cbca",
-    "date_posted": 1792763329,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793028574,
     "url": "https://go.vansh.nyc/Qj",
     "locations": [
       "Middleton, WI"
@@ -300983,7 +303640,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],

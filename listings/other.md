@@ -1,9 +1,16 @@
-# Other (2212)
+# Other (2217)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Arrow Senior Living](https://go.vansh.nyc/2aM) | Analytics Intern | St. Charles, MO |  | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [STMicroelectronics](https://go.vansh.nyc/2aL) | Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer | Santa Clara, CA |  | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [STMicroelectronics](https://go.vansh.nyc/2aK) | ASIC Design Verification Intern, Mixed Verification Engineering | Coppell, TX |  | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [STMicroelectronics](https://go.vansh.nyc/2aI) | Embedded Software Development Intern, Audio DSP Platform, Embedded Software Design & Development | Carmel, IN |  | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [STMicroelectronics](https://go.vansh.nyc/2aJ) | Software Algorithm/Embedded Intern, Algorithm Developer Engineer | Santa Clara, CA |  | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [STMicroelectronics](https://go.vansh.nyc/2aG) | Software Algorithm Embedded Intern, Algorithm Development Engineering | Santa Clara, CA |  | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
+| [STMicroelectronics](https://go.vansh.nyc/2aH) | Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer | Santa Clara, CA |  | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Alstom](https://go.vansh.nyc/2at) | Data Science & AI Intern, Quality | St-Bruno-de-Montarville, Canada |  | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Precision Drilling Corporation](https://go.vansh.nyc/2ap) | Rig Automation Software Engineer Intern | Nisku, Canada |  | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Landis+Gyr](https://go.vansh.nyc/2an) | Software Engineering Intern, IoT & Device Data Analytics | Alpharetta, GA |  | 2026-12-26 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -52,7 +59,6 @@
 | [Summit Credit Union](https://go.vansh.nyc/29D) | Information Secruity Internship | Cottage Grove, WI |  | 2026-12-24 | 2 | vanshb03-2026, vanshb03-2027 |
 | [ASICS](https://go.vansh.nyc/29A) | Sales AI and Analytics Intern | Irvine, CA |  | 2026-12-24 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Chartway Federal Credit Union](https://go.vansh.nyc/29X) | Core Developer Intern | Virginia Beach, VA |  | 2026-12-24 | 2 | vanshb03-2026, vanshb03-2027 |
-| [Linde](https://go.vansh.nyc/29z) | Generative Artificial Intelligence & Machine Learning Intern | Tonawanda, NY |  | 2026-12-24 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Trinity](https://go.vansh.nyc/29y) | Information Risk Management Intern | Dallas, TX |  | 2026-12-24 | 2 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/28L) | Software Engineer Project Intern, AI Agent Security | San Jose, CA |  | 2026-12-24 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Dalio Family Office](https://go.vansh.nyc/29x) | Data & AI Intern | New York, NY |  | 2026-12-24 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -1684,7 +1690,6 @@
 | [Delta Dental Of Missouri](https://go.vansh.nyc/BT) | Data Science Intern | Fenton, MO |  | 2026-10-23 | 64 | vanshb03-2026, vanshb03-2027 |
 | [ETC](https://go.vansh.nyc/Qj) | Software Engineer Intern | Middleton, WI |  | 2026-10-23 | 64 | vanshb03-2026, vanshb03-2027 |
 | [Americo Financial Life and Annuity](https://go.vansh.nyc/Qh) | Artificial Intelligence Intern | Kansas City, MO |  | 2026-10-23 | 64 | vanshb03-2026, vanshb03-2027 |
-| [Americo Financial Life and Annuity](https://go.vansh.nyc/Qi) | Software Development Intern | Kansas City, MO |  | 2026-10-23 | 64 | vanshb03-2026, vanshb03-2027 |
 | [TELUS Digital](https://go.vansh.nyc/hb) | Software Engineering Co-op | Vancouver, Canada |  | 2026-10-23 | 64 | vanshb03-2026, vanshb03-2027 |
 | [CVS Health](https://go.vansh.nyc/gu) | Software Engineering Intern, Data & Intelligence | New York, NY |  | 2026-10-23 | 64 | vanshb03-2026, vanshb03-2027 |
 | [Rivian and Volkswagen Group Technologies](https://go.vansh.nyc/gv) | Software Engineering Intern, Applications | Vancouver, Canada |  | 2026-10-23 | 64 | vanshb03-2026, vanshb03-2027 |
