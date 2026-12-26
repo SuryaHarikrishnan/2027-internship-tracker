@@ -1,4 +1,4 @@
-# Quantitative Finance (178)
+# Quantitative Finance (179)
 
 [← back to index](../README.md)
 
@@ -22,6 +22,7 @@
 | [Man Group](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) | Systematic Quant Researcher Intern | London, UK | Winter 2027 | 2026-12-17 | 9 | simplify-2026 |
 | [Jain Global](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684) | Commodities Quantitative Research Extern Intern | London, UK, Houston, TX | N/A | 2026-12-17 | 9 | simplify-2026 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326) | Summer Markets Data Analyst Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-16 | 10 | simplify-2026 |
+| [CDPQ](https://cdpq.wd10.myworkdayjobs.com/CDPQ-recrutement-universitaire/job/Montreal/Bassin-de-stages---Finance-quantitative--ds-septembre-2027-_R05235) | Quantitative Finance Intern | Montreal, QC, Canada | Fall 2027 | 2026-12-15 | 11 | simplify-2026 |
 | [Investment Company Institute](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6) | Statistical Research Intern | Washington, DC | Summer 2027 | 2026-12-14 | 12 | simplify-2026 |
 | [Scotiabank](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 12 | simplify-2026 |
 | [Point72](https://boards.greenhouse.io/point72/jobs/8985097002) | Macro Data Analyst Intern | London, UK | Summer 2027 | 2026-12-14 | 12 | simplify-2026 |
