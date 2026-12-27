@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (2177)
+# Data Science, AI & Machine Learning (2176)
 
 [← back to index](../README.md)
 
@@ -1693,7 +1693,6 @@
 | [Q2](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/XMLNAME-2027-Summer-Internship---Data-Science_REQ-12799) | Data Science Intern | Cary, NC | Summer 2027 | 2026-09-29 | 89 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Bedrock Robotics](https://jobs.ashbyhq.com/bedrock-robotics/77759050-75f5-45ed-a3a8-35b665daaadc/application?embed=true) | Simulation Engineer Intern - Neural Rendering | SF | N/A | 2026-09-28 | 90 | simplify-2026 |
 | [Waymo](https://careers.withwaymo.com/jobs?gh_jid=8237997) | Machine Learning Research Intern - Planning/Prediction | Mountain View, CA | Summer 2027 | 2026-09-28 | 90 | simplify-2026 |
-| [Lyft](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) | Applied Scientist Intern | SF | Summer 2027 | 2026-09-28 | 90 | simplify-2026 |
 | [Medpace](https://careers.medpace.com/jobs/13026?icims=1) | Junior Business Intelligence Engineer Intern | Cincinnati, OH | N/A | 2026-09-28 | 90 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Keysight Technologies](https://jobs.keysight.com/jobs/54637?icims=1) | Process AI Automation Intern | Austin, TX | Winter 2026 | 2026-09-28 | 90 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [UL Solutions](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10629) | Data Science Intern | Northbrook, IL, Chicago, IL | Summer 2027 | 2026-09-28 | 90 | simplify-2026, vanshb03-2026, vanshb03-2027 |
