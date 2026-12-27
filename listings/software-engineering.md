@@ -1,4 +1,4 @@
-# Software Engineering (1417)
+# Software Engineering (1412)
 
 [← back to index](../README.md)
 
@@ -52,9 +52,9 @@
 | [MIT Lincoln Laboratory](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors) | Summer Research Program Intern - Air Traffic Control Systems, Group | Lexington, MA | Summer 2027 | 2026-12-26 | 1 | simplify-2026 |
 | [MIT Lincoln Laboratory](https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors) | Student-Applied AI Engineer Co-op - Group | Lexington, MA | N/A | 2026-12-26 | 1 | simplify-2026 |
 | [Purdue University](https://careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700/?ats=successfactors) | Undergraduate Realtime Simulation Programmer Intern | West Lafayette, IN | Summer 2027 | 2026-12-26 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [ENGIE](https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors) | Application Integration Intern | Houston, TX | Winter 2027 | 2026-12-26 | 1 | simplify-2026 |
+| [ENGIE](https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors) | Application Integration Intern | Houston, TX | Winter 2027 | 2026-12-26 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [ENGIE](https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors) | Application Development Intern - Grid Scale Renewables GIS | Houston, TX | Spring 2027 | 2026-12-26 | 1 | simplify-2026 |
-| [ENGIE](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors) | AI Governance & Agent Development Intern | Houston, TX | Spring 2027 | 2026-12-26 | 1 | simplify-2026 |
+| [ENGIE](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors) | AI Governance & Agent Development Intern | Houston, TX | Spring 2027 | 2026-12-26 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Miller Industries, LLC](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12) | Design Automation Development Intern | Fenton, MI | Summer 2027 | 2026-12-26 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Yazaki](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379130155/?ats=successfactors) | Software Engineer Intern - EI Software | Canton, MI | Summer 2027 | 2026-12-26 | 1 | simplify-2026 |
 | [SPX Technologies](https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors) | Software Engineer Generative AI Intern | Elk Grove Village, IL | Summer 2027 | 2026-12-26 | 1 | simplify-2026 |
@@ -1004,7 +1004,6 @@
 | [KLA Corporation](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1) | Software Engineering Intern - C++ - Unix | Milpitas, CA | Winter 2026 | 2026-09-22 | 96 | simplify-2026 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325) | Software Engineering Intern - C++ - Unix | Milpitas, CA | Winter 2026 | 2026-09-22 | 96 | simplify-2026 |
 | [Charter Manufacturing](https://chartermfg.wd5.myworkdayjobs.com/Charter_Careers/job/Charter-Manufacturing-Company-Inc---Mequon-WI/Digital-Integration-Intern--Year-Round-_R08129) | Digital Integration Intern | Mequon, WI | Summer 2027 | 2026-09-22 | 96 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Tyler Technologies](https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false) | Software Development Intern - Summer 2027 | Yarmouth, ME, Orono, ME, Falmouth, ME | Summer 2027 | 2026-09-21 | 97 | simplify-2026 |
 | [Tyler Technologies](https://jobs.jobvite.com/tylertech/job/oMAPAfwv?nl=1&nl=1&fr=false) | Software Development Intern - Summer 2027 | Plano, TX | Summer 2027 | 2026-09-21 | 97 | simplify-2026 |
 | [Macy's](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92293) | Summer Internship - Technology | Johns Creek, GA | Summer 2027 | 2026-09-21 | 97 | simplify-2026 |
 | [Lazard](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6606) | AI Engineer Intern | NYC | Summer 2027 | 2026-09-21 | 97 | simplify-2026 |
@@ -1417,7 +1416,3 @@
 | [Squarepoint Capital](https://boards.greenhouse.io/embed/job_app?token=7905463) | Software Developer Intern | Montreal, QC, Canada | Fall 2026 | 2026-05-07 | 234 | simplify-2026 |
 | [Salesforce](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771) | Software Engineer Intern | Palo Alto, CA, Seattle, WA, Indianapolis, IN, SF, NYC, Bellevue, WA, Atlanta, GA, Burlington, MA | Summer 2027 | 2026-05-07 | 234 | simplify-2026 |
 | [Mechanize](https://www.mechanize.work/apply/software-engineer/?role=intern) | Software Engineer Intern | SF | Summer 2026 | 2026-05-04 | 237 | simplify-2026 |
-| [Atomic Semi](https://jobs.ashbyhq.com/atomicsemi/867c67f7-20b5-4726-b9da-85a760d3851e) | Infrastructure Software Engineering Intern | San Francisco, CA, Austin, TX | Fall 2026 | 2026-05-01 | 240 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Rainmaker](https://jobs.lever.co/make-rain/b45f954e-19df-45b1-8748-c8ae442a2e8b) | Software Engineering Intern | El Segundo, CA | Summer 2026 | 2026-05-01 | 240 | simplify-2026 |
-| [Axiomatic AI](https://job-boards.eu.greenhouse.io/axiomaticai/jobs/4848128101) | Software Engineering Internship – Platform/DevOps | Boston, MA | Summer 2026 | 2026-05-01 | 240 | simplify-2026 |
-| [Axiomatic AI](https://job-boards.eu.greenhouse.io/axiomaticai/jobs/4848121101) | Software Engineering Internship – AI/Agentic Systems | Boston, MA | Summer 2026 | 2026-05-01 | 240 | simplify-2026 |
