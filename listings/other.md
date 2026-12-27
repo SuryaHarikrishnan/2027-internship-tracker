@@ -1,9 +1,11 @@
-# Other (2222)
+# Other (2223)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [CLEAR](https://go.vansh.nyc/2b7) | Conversational AI & Member Experience Intern | New York, NY |  | 2026-12-27 | 0 | vanshb03-2026, vanshb03-2027 |
+| [CrowdStrike](https://go.vansh.nyc/2b5) | Threat Intelligence Launch Intern | Arlington, VA |  | 2026-12-27 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Arrow Senior Living](https://go.vansh.nyc/2aM) | Analytics Intern | St. Charles, MO |  | 2026-12-26 | 1 | vanshb03-2026, vanshb03-2027 |
 | [STMicroelectronics](https://go.vansh.nyc/2aL) | Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer | Santa Clara, CA |  | 2026-12-26 | 1 | vanshb03-2026, vanshb03-2027 |
 | [STMicroelectronics](https://go.vansh.nyc/2aK) | ASIC Design Verification Intern, Mixed Verification Engineering | Coppell, TX |  | 2026-12-26 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -43,6 +45,7 @@
 | [Autodesk](https://go.vansh.nyc/29H) | Software Developer Intern | Toronto, Canada |  | 2026-12-25 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Autodesk](https://go.vansh.nyc/29G) | Software Developer Intern, Time Tracking | Montreal, Canada |  | 2026-12-25 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Autodesk](https://go.vansh.nyc/29F) | Cloud Developer Intern, Time Tracking | Montreal, Canada |  | 2026-12-25 | 2 | vanshb03-2026, vanshb03-2027 |
+| [Ventrilo.ai](https://go.vansh.nyc/2b2) | Software Engineer Intern | Palo Alto, CA |  | 2026-12-25 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Siemens](https://go.vansh.nyc/29r) | Software Development Intern, Lifecycle Collaboration Software | Troy, MI, Livonia, MI |  | 2026-12-25 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Siemens](https://go.vansh.nyc/29o) | Software Development Intern, EDA | Burlington, MA |  | 2026-12-25 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Siemens](https://go.vansh.nyc/29p) | Physical Design & Product Engineering Intern, EDA | Santa Clara, CA |  | 2026-12-25 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -1608,8 +1611,6 @@
 | [Qualcomm](https://go.vansh.nyc/Yi) | Camera Design Engineering Intern | Vancouver, Canada |  | 2026-10-28 | 60 | vanshb03-2026, vanshb03-2027 |
 | [Qualcomm](https://go.vansh.nyc/Yh) | Deep Learning Research Intern, Interim Engineering Systems | Markham, Canada |  | 2026-10-28 | 60 | vanshb03-2026, vanshb03-2027 |
 | [GardaWorld](https://go.vansh.nyc/Zc) | Software Engineer Intern, C# | Wayzata, MN |  | 2026-10-28 | 60 | vanshb03-2026, vanshb03-2027 |
-| [Beli](https://go.vansh.nyc/11U) | Data Science Intern | New York, NY |  | 2026-10-28 | 60 | vanshb03-2026, vanshb03-2027 |
-| [Beli](https://go.vansh.nyc/11T) | Software Engineer Intern | New York, NY |  | 2026-10-28 | 60 | vanshb03-2026, vanshb03-2027 |
 | [Astera Labs](https://go.vansh.nyc/1Qv) | Engineering Ops Technology Intern | San Jose, CA |  | 2026-10-28 | 60 | vanshb03-2026, vanshb03-2027 |
 | [Astera Labs](https://go.vansh.nyc/1uY) | Cybersecurity Engineer Intern | San Jose, CA |  | 2026-10-28 | 60 | vanshb03-2026, vanshb03-2027 |
 | [L3Harris Technologies](https://go.vansh.nyc/XU) | Information Security Systems Engineer Intern | Salt Lake City, UT |  | 2026-10-28 | 60 | vanshb03-2026, vanshb03-2027 |

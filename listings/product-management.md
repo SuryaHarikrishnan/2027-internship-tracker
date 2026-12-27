@@ -1,9 +1,11 @@
-# Product Management (287)
+# Product Management (288)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [CLEAR](https://job-boards.greenhouse.io/clear/jobs/8507148) | Product Intern - Travel | NYC | Summer 2027 | 2026-12-27 | 0 | simplify-2026 |
+| [CLEAR](https://job-boards.greenhouse.io/clear/jobs/8507034) | Product Intern | NYC | Summer 2027 | 2026-12-27 | 0 | simplify-2026 |
 | [American Society of Anesthesiologists](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) | Quality Summer Intern - Product Management | Schaumburg, IL | Summer 2027 | 2026-12-26 | 1 | simplify-2026 |
 | [Boats Group](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af) | Product Manager Intern | Miami, FL | Summer 2027 | 2026-12-26 | 1 | simplify-2026 |
 | [New York Power Authority](https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors) | Product Development Intern | White Plains, NY | Summer 2027 | 2026-12-26 | 1 | simplify-2026 |
@@ -95,7 +97,6 @@
 | [Lennox International](https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false) | Product Management Intern | Richardson, TX | N/A | 2026-12-01 | 26 | simplify-2026 |
 | [Philips](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---Upstream-Marketing-MBA-Intern---San-Diego--CA---Summer-2027_592933) | Upstream Marketing MBA Intern | San Diego, CA | Summer 2027 | 2026-11-30 | 27 | simplify-2026 |
 | [Intercept](https://intercept.bamboohr.com/careers/48/) | Product Co-op | Toronto, ON, Canada | Summer 2027 | 2026-11-27 | 30 | simplify-2026 |
-| [Bank of Montreal](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2) | Product Associate Co-op Intern | Toronto, ON, Canada | Summer 2027 | 2026-11-27 | 30 | simplify-2026 |
 | [Total Quality Logistics](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19765) | Product Management Intern | Cincinnati, OH | Summer 2027 | 2026-11-25 | 32 | simplify-2026 |
 | [Total Quality Logistics](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19757) | AI Product Intern | Cincinnati, OH | Summer 2027 | 2026-11-25 | 32 | simplify-2026 |
 | [OpenSesame](https://boards.greenhouse.io/opensesame/jobs/8418204) | Product Intern | Remote in USA | Summer 2027 | 2026-11-25 | 32 | simplify-2026 |

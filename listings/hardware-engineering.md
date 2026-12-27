@@ -1,9 +1,11 @@
-# Hardware Engineering (956)
+# Hardware Engineering (959)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Data Device Corporation](https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply) | Software Engineer Intern - Software | Poway, CA | N/A | 2026-12-27 | 0 | simplify-2026 |
+| [Data Device Corporation](https://ddc.clearcompany.com/careers/jobs/9cc1f42f-941c-f2a1-20fd-3407864051a9/apply) | Electrical Engineer Intern | Poway, CA | N/A | 2026-12-27 | 0 | simplify-2026 |
 | [Brewer Science](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91) | Electro-Mechanical Systems Intern | Strafford, MO | N/A | 2026-12-26 | 1 | simplify-2026 |
 | [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173423968) | Preamp Validation Engineer Intern - Lab Validation & Characterization Engineering | Santa Clara, CA | N/A | 2026-12-26 | 1 | simplify-2026 |
 | [STMicroelectronics](https://stmicroelectronics.eightfold.ai/careers/job/563637173607734) | Embedded Software Sensor Algorithm Intern - Algorithm Dev Engineer | Santa Clara, CA | N/A | 2026-12-26 | 1 | simplify-2026 |
@@ -403,6 +405,7 @@
 | [Samsung Research America](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8949357002) | Memory Subsystem Intern - SoC Architecture | Mountain View, CA | Spring 2027 | 2026-11-19 | 38 | simplify-2026 |
 | [V2X](https://careers.gov2x.com/jobs/63954?icims=1&lang=en-us) | Electrical Engineer Production Support Intern | Indianapolis, IN | Summer 2027 | 2026-11-19 | 38 | simplify-2026 |
 | [L3Harris Technologies](https://jobs.l3harris.com/job/Rochester-Associate,-Optical-Engineer-NY-14606/1422807100/?ats=successfactors) | Associate Optical Engineer Intern | Rochester, NY | N/A | 2026-11-19 | 38 | simplify-2026 |
+| [Eridu AI](https://ats.rippling.com/eridu-ai/jobs/681e2e82-20b9-4145-b235-38196a64097f) | ASIC Architecture Intern | Saratoga, CA | N/A | 2026-11-19 | 38 | simplify-2026 |
 | [Hewlett Packard Enterprise](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Electrical-Engineer-Intern_1213420) | Electrical Engineer Intern | Chippewa Falls, WI | N/A | 2026-11-19 | 38 | simplify-2026 |
 | [MBDA](https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Stevenage/Software-Work-Experience---Stevenage-2027_R40714) | Software Work Experience Intern | Stevenage, UK | Spring 2027, Spring 2027, Summer 2027 | 2026-11-19 | 38 | simplify-2026 |
 | [Acuity](https://careers.acuityinc.com/job/Decatur-Intern-Electrical-Engineer-GA-30035/1451786900/?ats=successfactors) | Electrical Engineer Intern | Decatur, GA | Summer 2026 | 2026-11-18 | 39 | simplify-2026 |
