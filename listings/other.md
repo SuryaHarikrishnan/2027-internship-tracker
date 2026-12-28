@@ -1,18 +1,38 @@
-# Other (2222)
+# Other (2243)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Boehringer Ingelheim](https://go.vansh.nyc/2bN) | IT Advanced Applications Co-op, AI | Athens, GA |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Maximus](https://go.vansh.nyc/2bK) | Software Engineer Intern, Digital Solutions | Princeton, NJ |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Keurig Dr Pepper](https://go.vansh.nyc/2bJ) | Maintenance Excellence Data Analyst/Industrial Engineer Co-op, Engineering/Technology | Essex Junction, VT |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Keurig Dr Pepper](https://go.vansh.nyc/2bI) | Mobile App Development Co-op, Information Technology | Burlington, MA |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Keurig Dr Pepper](https://go.vansh.nyc/2bG) | Quality Data Analytics Co-op, Research and Development | Frisco, TX |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Keurig Dr Pepper](https://go.vansh.nyc/2bH) | Platform Integrations/eCommerce Co-op, Engineering/Technology | Burlington, MA |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Keurig Dr Pepper](https://go.vansh.nyc/2bF) | Quality Data Analytics Intern, Research and Development | Frisco, TX |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Port Authority NY NJ](https://go.vansh.nyc/2bz) | Technology & Data Analytics Intern | New York, NY |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Trans Mountain](https://go.vansh.nyc/2bx) | IT Enablement & Innovation Intern | Calgary, Canada |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Ingersoll Rand](https://go.vansh.nyc/2bB) | AI SAP Intern, Center of Excellence | Davidson, NC |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [ARC Resources](https://go.vansh.nyc/2bv) | Data Services Co-op | Calgary, Canada |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [ARC Resources](https://go.vansh.nyc/2bu) | Information Management Intern | Calgary, Canada |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [ARC Resources](https://go.vansh.nyc/2bt) | Enablement and Reporting Intern | Calgary, Canada |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [RDV Corporation](https://go.vansh.nyc/2bO) | IT Data Analyst Intern | Grand Rapids, MI |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Codal](https://go.vansh.nyc/2c4) | Full Stack Software Engineer Intern | Chicago, IL |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Midland Scientific](https://go.vansh.nyc/2c3) | Agentic AI Developer Intern | LaVista, NE |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [CoxHealth](https://go.vansh.nyc/2bS) | IT Software Engineer Intern | Springfield, MO |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Trinzic](https://go.vansh.nyc/2bT) | Software Application Developer Intern, Total Operational Weather Readiness-Satellites (TOWR-S) | Remote, United States, Silver Spring, MD |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Trinzic](https://go.vansh.nyc/2bC) | Software Application Developer Intern | Remote, United States, Silver Spring, MD |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Trinzic](https://go.vansh.nyc/2bD) | Software Application Developer Intern, GOES-R Series Satellites, Total Operational Weather Readiness-Satellites (TOWR-S) | Remote, United States, Silver Spring, MD |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
 | [CareSource](https://go.vansh.nyc/2bs) | IT Encounter Modernization and Automation Intern | Remote, United States |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
 | [KBR Wyle Services](https://go.vansh.nyc/2br) | Software Application Developer Intern for GOES-R Series Satellites | Remote, United States, Silver Spring, MD |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Blackstone](https://go.vansh.nyc/2bq) | Investment Data Science Analyst Intern | New York, NY |  | 2026-12-28 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Sargent & Lundy](https://go.vansh.nyc/2bn) | Cyber Security Intern | Chicago, IL |  | 2026-12-27 | 1 | vanshb03-2026, vanshb03-2027 |
 | [CLEAR](https://go.vansh.nyc/2b7) | Conversational AI & Member Experience Intern | New York, NY |  | 2026-12-27 | 1 | vanshb03-2026, vanshb03-2027 |
 | [CrowdStrike](https://go.vansh.nyc/2b5) | Threat Intelligence Launch Intern | Arlington, VA |  | 2026-12-27 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Lennar](https://go.vansh.nyc/2c2) | Data Engineering Intern | Miami, FL |  | 2026-12-26 | 2 | vanshb03-2026, vanshb03-2027 |
 | [MiTek](https://go.vansh.nyc/2bj) | Software Engineering Intern, Production | Chesterfield, MO |  | 2026-12-26 | 2 | vanshb03-2026, vanshb03-2027 |
 | [MiTek](https://go.vansh.nyc/2bi) | Software Engineering Intern, Structure | Greenwood Village, CO |  | 2026-12-26 | 2 | vanshb03-2026, vanshb03-2027 |
-| [Arrow Senior Living](https://go.vansh.nyc/2aM) | Analytics Intern | St. Charles, MO |  | 2026-12-26 | 2 | vanshb03-2026, vanshb03-2027 |
 | [STMicroelectronics](https://go.vansh.nyc/2aL) | Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer | Santa Clara, CA |  | 2026-12-26 | 2 | vanshb03-2026, vanshb03-2027 |
 | [STMicroelectronics](https://go.vansh.nyc/2aK) | ASIC Design Verification Intern, Mixed Verification Engineering | Coppell, TX |  | 2026-12-26 | 2 | vanshb03-2026, vanshb03-2027 |
 | [STMicroelectronics](https://go.vansh.nyc/2aI) | Embedded Software Development Intern, Audio DSP Platform, Embedded Software Design & Development | Carmel, IN |  | 2026-12-26 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -418,6 +438,7 @@
 | [Lockheed Martin](https://go.vansh.nyc/1WM) | AI Intern, IT Health Digital Solutions | Fort Worth, TX, Orlando, FL, Owego, NY, Littleton, CO, Middlebury, CT, Arlington, VA |  | 2026-12-10 | 18 | vanshb03-2026, vanshb03-2027 |
 | [DFX5](https://go.vansh.nyc/1Wx) | AI Engineer Intern | Toronto, Canada |  | 2026-12-10 | 18 | vanshb03-2026, vanshb03-2027 |
 | [DFX5](https://go.vansh.nyc/1Wu) | AWS Developer Intern | Toronto, Canada |  | 2026-12-10 | 18 | vanshb03-2026, vanshb03-2027 |
+| [Cypherpunk](https://go.vansh.nyc/2bW) | Software Engineer Intern | New York, NY |  | 2026-12-10 | 18 | vanshb03-2026, vanshb03-2027 |
 | [Paccar](https://go.vansh.nyc/1Z3) | Vehicle Software and Diagnostics Engineer Intern | Mount Vernon, WA |  | 2026-12-10 | 18 | vanshb03-2026, vanshb03-2027 |
 | [Adobe](https://go.vansh.nyc/1XW) | Design Engineer Intern | San Francisco, CA, San Jose, CA |  | 2026-12-10 | 18 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Information Technology](https://go.vansh.nyc/1XM) | Data Analytics Associate Intern | Chantilly, VA |  | 2026-12-10 | 18 | vanshb03-2026, vanshb03-2027 |
