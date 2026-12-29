@@ -4,6 +4,7 @@
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Just Born](https://justborn.csod.com/ux/ats/careersite/1/requisition/373/application?c=justborn) | Innovation Intern - Summer 2027 | Bethlehem, PA | Summer 2027 | 2026-12-29 | 0 | simplify-2026 |
 | [Progress Rail](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475) | Product Management Intern - Student Support | La Grange, IL | N/A | 2026-12-29 | 0 | simplify-2026 |
 | [Apex Tool Group](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors) | Product Management Intern | Hunt Valley, Cockeysville, MD | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420) | Product Management MBA Intern - Gaming, Content Creation, And PC AI | United States | Summer 2027 | 2026-12-28 | 1 | simplify-2026 |
@@ -223,7 +224,6 @@
 | [Keenfinity](https://jobs.smartrecruiters.com/Keenfinity/744000151396749) | Product Development Co-op | Fairport, NY | Winter 2026 | 2026-09-23 | 97 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7686394581777631541/detail) | Product Management Project Intern - Global Payment | San Jose, CA | Summer 2027 | 2026-09-22 | 98 | simplify-2026 |
 | [AutoZone](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155427) | Ecommerce Intern | Memphis, TN | Summer 2027 | 2026-09-21 | 99 | simplify-2026 |
-| [Qualcomm](https://qualcomm.eightfold.ai/careers/job/446720741706) | Product Management Intern | Seattle, WA, Louisville, KY, Austin, TX, Irvine, CA, Raleigh, NC, Santa Clara, CA, Bridgewater, NJ, Boxborough, MA, NYC, Chandler, AZ, Boulder, CO, San Diego, CA | Summer 2027 | 2026-09-18 | 102 | simplify-2026 |
 | [Tradeweb](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301926) | Emerging Markets Internship | NYC | Summer 2027 | 2026-09-17 | 103 | simplify-2026 |
 | [Watts Water](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Product-Specialist-Intern-2027_10017586) | Product Specialist Intern | Fort Worth, TX | Summer 2027 | 2026-09-17 | 103 | simplify-2026 |
 | [Cheiron](https://jobs.ashbyhq.com/cheiron/e193c411-f175-480e-a341-72e7131e009a/application?embed=true) | Technical Product Management Intern | Los Altos, CA | Winter 2026 | 2026-09-16 | 104 | simplify-2026 |

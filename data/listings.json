@@ -1,5 +1,605 @@
 [
   {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "CareSource",
+    "id": "bb4ef25b-c750-4105-b31a-d7fdde364ed7",
+    "title": "2027 Summer Internship - Quality and Performance Outcomes",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798575672,
+    "date_posted": 1798575488,
+    "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177",
+    "locations": [
+      "Remote in USA"
+    ],
+    "company_url": "https://simplify.jobs/c/Care-Source",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Sharp Electronics",
+    "id": "3aff9e7e-9ff3-4aa0-acfa-72564da20a3d",
+    "title": "AI & Automation Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798575348,
+    "date_posted": 1798570962,
+    "url": "https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009",
+    "locations": [
+      "Montvale, NJ"
+    ],
+    "company_url": "https://simplify.jobs/c/Sharp-Electronics",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "SAIC",
+    "id": "7bb7897f-8b6d-4a77-a6e3-8317c8fe9469",
+    "title": "Junior Embedded Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798575303,
+    "date_posted": 1798575160,
+    "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251",
+    "locations": [
+      "Panama City Beach, FL"
+    ],
+    "company_url": "https://simplify.jobs/c/SAIC",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1798575243,
+    "url": "https://go.vansh.nyc/bj",
+    "locations": [
+      "Fort Collins, CO"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Generac",
+    "title": "Micro-Grid Systems Engineering Intern",
+    "source": "vanshb03",
+    "id": "1ed46c67-7fbf-4de8-9eed-16ff814391fb",
+    "date_posted": 1792441354,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798575019,
+    "url": "https://go.vansh.nyc/2cD",
+    "locations": [
+      "Edmonton, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "PCL Construction",
+    "title": "Software Developer Intern",
+    "source": "vanshb03",
+    "id": "97d87ef8-dc7a-40dd-88d4-2a221d1fc0ac",
+    "date_posted": 1798574887,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798575019,
+    "url": "https://go.vansh.nyc/2cE",
+    "locations": [
+      "Edmonton, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "PCL Construction",
+    "title": "Data Science Intern",
+    "source": "vanshb03",
+    "id": "8f0c0a80-021f-4848-b009-d35a98aa0b2d",
+    "date_posted": 1798574887,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Product",
+    "company_name": "Just Born",
+    "id": "64db36c1-1e77-4738-a54d-b5e96ae0cf1a",
+    "title": "Innovation Intern - Summer 2027",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798574960,
+    "date_posted": 1798574813,
+    "url": "https://justborn.csod.com/ux/ats/careersite/1/requisition/373/application?c=justborn",
+    "locations": [
+      "Bethlehem, PA"
+    ],
+    "company_url": "https://simplify.jobs/c/Just-Born",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1798574865,
+    "url": "https://go.vansh.nyc/2cC",
+    "locations": [
+      "Boulder, CO",
+      "San Diego, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Qualcomm",
+    "title": "Machine Learning / AI Engineer Intern, Government Technologies",
+    "source": "vanshb03",
+    "id": "5cfdc7b3-52d3-4d74-8f92-117b79cf4087",
+    "date_posted": 1798572441,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Quant",
+    "company_name": "Engineers Gate",
+    "id": "135d6293-d970-4e9e-bb35-ed5aac313396",
+    "title": "Quantitative Researcher Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798574582,
+    "date_posted": 1798564285,
+    "url": "https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/EngineersGate",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Parsons",
+    "id": "35f337f5-6a4f-4b02-bee9-181ec7e6cad6",
+    "title": "Electro-Optical Systems / Computer Vision Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798573681,
+    "date_posted": 1798502400,
+    "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936",
+    "locations": [
+      "Westminster, CO"
+    ],
+    "company_url": "https://simplify.jobs/c/Parsons",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798573541,
+    "url": "https://go.vansh.nyc/2cA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Tenex",
+    "title": "Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "9a1df3e9-4cb6-42c0-b5b9-f7e195a8e5c9",
+    "date_posted": 1763754416,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798573401,
+    "url": "https://go.vansh.nyc/2cy",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Altis",
+    "title": "Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "0d00ea27-a37c-44fe-8212-c0bd4eadfb41",
+    "date_posted": 1798502400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Lindy",
+    "id": "acbe39ab-ea76-4493-b73d-7be9af5b75d5",
+    "title": "Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798573377,
+    "date_posted": 1782952982,
+    "url": "https://careers.lindy.ai/jobs/656963-software-engineer-internship?ats=teamtailor",
+    "locations": [
+      "SF"
+    ],
+    "company_url": "https://simplify.jobs/c/Lindy",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Forj Medical",
+    "id": "9567fee1-cb2b-4cff-91ac-d3ee1c81463d",
+    "title": "Software Engineer Intern - Summer 2027",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798573357,
+    "date_posted": 1798527600,
+    "url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073",
+    "locations": [
+      "Vadnais Heights, MN"
+    ],
+    "company_url": "https://simplify.jobs/c/Forj-Medical",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Forj Medical",
+    "id": "6e181a01-1756-416e-94be-95dd8b21867a",
+    "title": "Design Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798573357,
+    "date_posted": 1798527600,
+    "url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085",
+    "locations": [
+      "St Paul, MN"
+    ],
+    "company_url": "https://simplify.jobs/c/Forj-Medical",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "DCA Design International",
+    "id": "6e0cac13-1eaf-40ef-82a9-b45826a02db4",
+    "title": "Software Student Placement Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798573199,
+    "date_posted": 1789772400,
+    "url": "https://careers.dca-design.com/jobs/6441352-software-student-placement?ats=teamtailor",
+    "locations": [
+      "Warwick, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/DCA-Design-International",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "DCA Design International",
+    "id": "aecaf3ce-5548-4dc8-ad78-d78fb575aa72",
+    "title": "Electronics Intern",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798573188,
+    "date_posted": 1797897600,
+    "url": "https://careers.dca-design.com/jobs/6441278-electronics-student-placement?ats=teamtailor",
+    "locations": [
+      "Warwick, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/DCA-Design-International",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "VSolvit",
+    "id": "db32c7ad-07e0-4c74-9d75-a009fe484199",
+    "title": "Automation Trainee",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798573172,
+    "date_posted": 1798572993,
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9207766219014_26&requisitionId=9207766219014_26",
+    "locations": [
+      "Illinois"
+    ],
+    "company_url": "https://simplify.jobs/c/VSolvit",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Nordic Semiconductor",
+    "id": "be9a714e-0c2e-48e5-9ddf-2893365d11ee",
+    "title": "Wi-Fi SoC Software Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798573000,
+    "date_posted": 1796733590,
+    "url": "https://careers.nordicsemi.com/jobs/8854498-summer-internship-2027-wi-fi-soc-software-uk?ats=teamtailor",
+    "locations": [
+      "Bristol, UK"
+    ],
+    "company_url": "https://simplify.jobs/c/Nordic-Semiconductor",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Qualcomm",
+    "id": "3e673fbd-e6e1-461e-9ba1-e1164cb220a0",
+    "title": "Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798572641,
+    "date_posted": 1798572441,
+    "url": "https://qualcomm.eightfold.ai/careers/job/446723037891",
+    "locations": [
+      "Boulder, CO",
+      "San Diego, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/Qualcomm",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Redwire",
+    "id": "e72b938f-9bf8-43ac-9e12-e1a5701b62bf",
+    "title": "Simulation Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798571465,
+    "date_posted": 1798571252,
+    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59",
+    "locations": [
+      "Denver, CO"
+    ],
+    "company_url": "https://simplify.jobs/c/Redwire",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Turner & Townsend",
+    "id": "8241b067-79f7-4f6d-a19b-ed40bae307ef",
+    "title": "Digital Intern Co-op",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798571456,
+    "date_posted": 1798567869,
+    "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Turner-And-Townsend",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Altis",
+    "id": "867d0a5a-5935-4f9c-9626-27c43c6ccee0",
+    "title": "Software Engineering Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798571382,
+    "date_posted": 1798502400,
+    "url": "https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/Altis",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1798569619,
+    "url": "https://go.vansh.nyc/2cw",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Turner & Townsend",
+    "title": "Digital Co-op",
+    "source": "vanshb03",
+    "id": "a08c65d7-e494-424b-b3bc-849d228c823f",
+    "date_posted": 1798567869,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798565870,
+    "url": "https://go.vansh.nyc/2cv",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "GlobalFoundries",
+    "title": "Design Engineer Intern, CPU IP Engineering",
+    "source": "vanshb03",
+    "id": "64e214c7-b04e-4917-8972-51a0151aaf1d",
+    "date_posted": 1798502400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1798562250,
     "url": "https://go.vansh.nyc/2cs",
     "locations": [
@@ -4720,7 +5320,7 @@
     "company_name": "CareSource",
     "id": "2dd321ff-215f-444e-8318-c743bd542c39",
     "title": "2027 Summer Internship - IT Encounter modernization and Automation",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -5653,7 +6253,7 @@
     "company_name": "OceanFirst Bank",
     "id": "3f1d3a06-f8ec-4c2f-b81c-56f6f9d01fda",
     "title": "Data and Engineering Intern - Data and Engineering",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -5679,7 +6279,7 @@
     "company_name": "OceanFirst Bank",
     "id": "edfed8bc-68b4-4981-afb9-29803a3a0e05",
     "title": "Department Intern - Data and Engineering",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -13014,7 +13614,7 @@
     "company_name": "Huntington Ingalls Industries",
     "id": "7a8218a0-fbab-4439-b975-c175a89c281b",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -14334,7 +14934,7 @@
     "company_name": "Sephora",
     "id": "18fc0209-e9e6-4e36-9afa-fc72861bca01",
     "title": "Applied AI & Automation Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -41552,7 +42152,7 @@
     "company_name": "Qualcomm",
     "id": "a335488f-54df-4a0f-a3ac-7a72e440c351",
     "title": "Product Management Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -47184,7 +47784,7 @@
     "company_name": "Trinzic",
     "id": "c2f11597-8cb3-4f9f-b2b1-8e11abb6e73b",
     "title": "Planetary Sampling Automation Development Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -63480,7 +64080,7 @@
     "company_name": "Southwest Power Pool",
     "id": "d5b80281-eb08-4994-b198-c12799af19d8",
     "title": "IT Corporate Applications Internship - Programmer/Developer",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -90539,7 +91139,7 @@
     "company_name": "Micron Technology",
     "id": "0dcd7b9d-3561-44b4-bdb4-212b537d935e",
     "title": "Mask Technology Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -122481,7 +123081,7 @@
     "company_name": "Resultant",
     "id": "a6bd5c4e-4a73-4fd6-834b-7dd15f929806",
     "title": "Data & Analytics Consultant Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -141438,7 +142038,7 @@
     "company_name": "Camping World",
     "id": "2d609f21-b04d-4102-a341-b7fc2585a162",
     "title": "Data Analyst Intern - AI & Machine Learning Focus",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -180358,7 +180958,7 @@
     "company_name": "Parsons",
     "id": "627ccd4d-bfee-4232-9b77-c75320e6631e",
     "title": "AI/ML Engineer Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -183353,7 +183953,7 @@
     "company_name": "CareSource",
     "id": "85296cc2-e177-4e6b-a942-962f6643c9b5",
     "title": "Data Science Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -238041,7 +238641,7 @@
     "company_name": "FedEx Freight",
     "id": "96fc7fa6-89ca-4a3f-afef-27ed0b8d6355",
     "title": "Data Scientist Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -244379,7 +244979,7 @@
     "company_name": "National Laboratory of the Rockies",
     "id": "573523df-dacc-49d5-a255-5d60ebce8d2e",
     "title": "Graduate Intern - Marine Hydrokinetic Data Curation",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -249365,27 +249965,6 @@
     "source": "vanshb03",
     "id": "c80adfa7-7b0a-4ef6-9984-b28540e9dc6f",
     "date_posted": 1792443379,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1792442374,
-    "url": "https://go.vansh.nyc/bj",
-    "locations": [
-      "Fort Collins, CO"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Generac",
-    "title": "Micro-Grid Systems Engineering Intern",
-    "source": "vanshb03",
-    "id": "1ed46c67-7fbf-4de8-9eed-16ff814391fb",
-    "date_posted": 1792441354,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -254625,7 +255204,7 @@
     "company_name": "SRC, Inc",
     "id": "29cb69e1-61dd-4a95-a333-e458db367d5e",
     "title": "Engineering Technician Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -263860,7 +264439,7 @@
     "company_name": "General Dynamics Information Technology",
     "id": "477479e1-4853-4810-823b-f0882a016745",
     "title": "Technical Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2026"
     ],
@@ -310853,7 +311432,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -387900,7 +388479,7 @@
     "company_name": "Booz Allen",
     "id": "097e5358-9e45-41e0-86bc-5289976e1828",
     "title": "Systems Engineer Intern - Summer Games",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -388209,7 +388788,7 @@
     "company_name": "CACI",
     "id": "8cffee28-2230-47bb-8ff3-27613cb55779",
     "title": "Embedded Software Engineer Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -392970,7 +393549,7 @@
     "company_name": "Arch Capital Group",
     "id": "483a6e7d-49d9-4b1b-823b-1c0e3be6b318",
     "title": "Data and Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -397641,7 +398220,7 @@
     "company_name": "Philips",
     "id": "bcea96d4-d109-4a9e-84e7-1f444b1f2e7b",
     "title": "Data AI/ML Engineer Intern - Image Guided Therapy Devices - Software R&D",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
