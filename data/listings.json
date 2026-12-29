@@ -1,5 +1,398 @@
 [
   {
+    "date_updated": 1798562250,
+    "url": "https://go.vansh.nyc/2cs",
+    "locations": [
+      "Guelph, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Co-operators",
+    "title": "Systems Developer Intern, Digital Technology",
+    "source": "vanshb03",
+    "id": "c386dc48-7029-43f1-8d20-3334baef4572",
+    "date_posted": 1798560007,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798562250,
+    "url": "https://go.vansh.nyc/2ct",
+    "locations": [
+      "Cambridge, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "RidgeTech Automation",
+    "title": "Integrated Software Co-op",
+    "source": "vanshb03",
+    "id": "b75a731f-886a-42ef-ba0d-748bbc3ff308",
+    "date_posted": 1798561226,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "RidgeTech Automation",
+    "id": "0e171132-404c-4a1b-806e-b874af12883d",
+    "title": "Integrated Software Co-op",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798561324,
+    "date_posted": 1798561226,
+    "url": "https://ridgetech.bamboohr.com/careers/112/",
+    "locations": [
+      "Cambridge, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/RidgeTech-Automation",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Quant",
+    "company_name": "Bank of Montreal",
+    "id": "9bd873c4-3de3-42d6-af09-03b44856e20b",
+    "title": "Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798560934,
+    "date_posted": 1798502400,
+    "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/BMO",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1798560419,
+    "url": "https://go.vansh.nyc/2cq",
+    "locations": [
+      "Ann Arbor, MI"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Woven by Toyota",
+    "title": "Software Engineer Intern, Tooling",
+    "source": "vanshb03",
+    "id": "e4b5208c-760b-4ab0-a8d5-ead9e7cfd312",
+    "date_posted": 1798559608,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798560419,
+    "url": "https://go.vansh.nyc/2cr",
+    "locations": [
+      "Palo Alto, CA",
+      "Ann Arbor, MI"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Woven by Toyota",
+    "title": "Software Engineer Intern, Embedded",
+    "source": "vanshb03",
+    "id": "de3034f9-f2fb-4940-b4ab-5e437689132e",
+    "date_posted": 1798559609,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Co-operators",
+    "id": "1e993f9f-2a29-4da5-b06d-169d65788686",
+    "title": "Systems Developer Intern - Digital Technology",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798560199,
+    "date_posted": 1798560007,
+    "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb",
+    "locations": [
+      "Guelph, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Co-Operators",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "Woven",
+    "id": "7119f020-9012-41a5-b092-03ec352bcda9",
+    "title": "Software Engineer Intern - Embedded",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798559669,
+    "date_posted": 1798559609,
+    "url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply",
+    "locations": [
+      "Palo Alto, CA",
+      "Ann Arbor, MI"
+    ],
+    "company_url": "https://simplify.jobs/c/Woven-Planet",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Woven",
+    "id": "03967ffc-ce70-443d-8843-811a97dc3320",
+    "title": "Software Engineer Intern - Tooling",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798559668,
+    "date_posted": 1798559608,
+    "url": "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply",
+    "locations": [
+      "Ann Arbor, MI"
+    ],
+    "company_url": "https://simplify.jobs/c/Woven-Planet",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Jack Henry",
+    "id": "bd5b03cb-9c5e-44be-88d9-cb1a8be7d0c7",
+    "title": "AI Platform Support Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798559327,
+    "date_posted": 1798559165,
+    "url": "https://jackhenry.avature.net/careers/JobDetail/17712",
+    "locations": [
+      "Allen, TX",
+      "Springfield, MO"
+    ],
+    "company_url": "https://simplify.jobs/c/Jack-Henry",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "GlobalFoundries",
+    "id": "ae393586-ec51-4396-bd7d-27bc404e67d8",
+    "title": "Design Engineer Intern - CPU IP Engineering",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798559281,
+    "date_posted": 1798502400,
+    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "company_url": "https://simplify.jobs/c/GlobalFoundries",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "OMERS",
+    "id": "894f221e-a7ea-471e-b56d-ce7e7443a064",
+    "title": "Full-Stack Developer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798557354,
+    "date_posted": 1798502400,
+    "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/OMERS",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "OMERS",
+    "id": "5f602584-d56b-4f5a-bf1e-1b0cf743fe12",
+    "title": "Investment Data Operations Analyst Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798557343,
+    "date_posted": 1798502400,
+    "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/OMERS",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "OMERS",
+    "id": "9c46b879-b61e-4b36-94b4-82b6a0264b6d",
+    "title": "Data Analyst Intern - Capital Market Finance",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798557342,
+    "date_posted": 1798502400,
+    "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/OMERS",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "OMERS",
+    "id": "267b6d57-262f-4e36-9224-635acbfde1c2",
+    "title": "Data Engineering Student Intern - Analytics & AI, 8 Months",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798557329,
+    "date_posted": 1798502400,
+    "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/OMERS",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "OMERS",
+    "id": "18dd238b-b5f1-4931-8d37-a3b2b199375d",
+    "title": "Software Engineer Co-op",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798557328,
+    "date_posted": 1798502400,
+    "url": "https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Software-Engineer--Summer-2027--4-Months-_JR-8655",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/OMERS",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1798549781,
     "url": "https://go.vansh.nyc/2co",
     "locations": [
@@ -3569,7 +3962,7 @@
     "company_name": "Port Authority NY NJ",
     "id": "b3aff151-a90d-410d-a496-f52ffed1d4e0",
     "title": "Revenue & Recovery Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -15902,7 +16295,7 @@
     "company_name": "Klein Tools",
     "id": "bb3e311b-dcae-4eeb-b622-647a89359ada",
     "title": "Product Management Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -17714,7 +18107,7 @@
     "company_name": "First Solar",
     "id": "71fcdfc7-af5c-4275-a649-9b39ff1be14c",
     "title": "Data Science Intern - Device Characterization",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -22741,7 +23134,7 @@
     "company_name": "Sunoco",
     "id": "5855ac55-eb2a-41a7-9ebb-b4eb9cc7d87f",
     "title": "IT Product Intern - Data and Analytics",
-    "active": true,
+    "active": false,
     "terms": [
       "Spring 2027"
     ],
@@ -22793,7 +23186,7 @@
     "company_name": "Lansing Board of Water & Light",
     "id": "b114dbb3-8679-4c05-bee4-389317ac1e8b",
     "title": "Geographical Information System Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -29527,7 +29920,7 @@
     "company_name": "Riddell",
     "id": "59c4b898-94cb-4d8f-8ca6-dd9e1052d6e7",
     "title": "AI and Automation Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -45256,7 +45649,7 @@
     "company_name": "CareSource",
     "id": "77e6d126-6390-4314-bfaf-1b5bbba76a0e",
     "title": "AI Healthcare Operations Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -196013,7 +196406,7 @@
     "company_name": "Cambridge Consultants",
     "id": "e3ae1f29-f23a-465d-a951-c9db5cf56cb2",
     "title": "Electronics Systems Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027",
       "Fall 2027"
@@ -295690,7 +296083,7 @@
     "company_name": "ICF International",
     "id": "05c9b1e2-1f2b-4278-a44f-e94d1a919981",
     "title": "AI Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -310460,7 +310853,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -434098,7 +434491,7 @@
     "company_name": "Luminance",
     "id": "1befbdf8-c7d1-4c45-8adc-8870dcde0ff4",
     "title": "AI Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
