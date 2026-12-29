@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (2225)
+# Data Science, AI & Machine Learning (2221)
 
 [← back to index](../README.md)
 
@@ -318,7 +318,6 @@
 | [Penta Group](https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a/apply) | Media Intelligence Intern | Remote in USA | N/A | 2026-12-23 | 6 | simplify-2026 |
 | [INTERA](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187) | Environmental Science Intern - Data Management & Technology | Richland, WA | Summer 2027 | 2026-12-23 | 6 | simplify-2026 |
 | [Amii](https://amii.bamboohr.com/careers/263/) | Machine Learning Resident | Calgary, AB, Canada | N/A | 2026-12-23 | 6 | simplify-2026 |
-| [Port Authority NY NJ](https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false) | Roadside Tolling and Data Analytics Intern | NYC | Summer 2027 | 2026-12-23 | 6 | simplify-2026 |
 | [NetApp](https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors) | AI Intern | San Jose, CA | N/A | 2026-12-23 | 6 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [CTP](https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern) | Analytics Intern | United States | Spring 2027 | 2026-12-23 | 6 | simplify-2026 |
 | [Samsung Research America](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) | Research Intern - Agentic Browser Research Engineer | Mountain View, CA | Summer 2027 | 2026-12-23 | 6 | simplify-2026 |
@@ -387,7 +386,6 @@
 | [Acuity](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) | Data & Business Analyst Intern | Atlanta, GA | N/A | 2026-12-21 | 8 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Carlsberg Britvic](https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Supply-Chain-Industrial-Placement/1467701733/?ats=successfactors) | Supply Chain Intern | Hemel Hempstead, UK | Summer 2027 | 2026-12-21 | 8 | simplify-2026 |
 | [Western Midstream](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) | Operations Intern | Longmont, CO | N/A | 2026-12-21 | 8 | simplify-2026 |
-| [Entergy](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) | Student Intern - Data Scientist/Engineering | New Orleans, LA | Summer 2027 | 2026-12-21 | 8 | simplify-2026 |
 | [Corbion](https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors) | Data Lab Intern | Lenexa, KS | Summer 2027 | 2026-12-21 | 8 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Echo Neurotechnologies](https://job-boards.greenhouse.io/echo/jobs/4552580009) | Machine Learning Intern | SF | N/A | 2026-12-21 | 8 | simplify-2026 |
 | [Motional](https://motional.com/open-positions/?gh_jid=8241034003#/8241034003) | Research Engineer Intern - Infrastructure, ML Evaluation | Boston, MA, Pittsburgh, PA | N/A | 2026-12-21 | 8 | simplify-2026 |
@@ -453,7 +451,6 @@
 | [Novonesis](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212) | Student Worker Intern - Data Pipeline Operations | Franklinton, NC | Winter 2027 | 2026-12-18 | 11 | simplify-2026 |
 | [Sunoco](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Newtown-Square-Pennsylvania/Intern---Scheduling_JR_2610003874-1) | Scheduling Intern | Newtown Square, PA | N/A | 2026-12-18 | 11 | simplify-2026 |
 | [Sunoco](https://energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1) | Data Analytics Intern | Dallas, TX | N/A | 2026-12-18 | 11 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Santander](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833) | Data & Analytics Intern | Boston, MA | Summer 2027 | 2026-12-18 | 11 | simplify-2026 |
 | [Great American Insurance Company](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015) | Technical Analyst Intern - Summer 2027 | Cincinnati, OH | Summer 2027 | 2026-12-18 | 11 | simplify-2026 |
 | [Kontoor Brands](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | Summer 2027 | 2026-12-18 | 11 | simplify-2026 |
 | [EPRI](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) | Data Science Student Employee Intern - Multiple Teams | Charlotte, NC | N/A | 2026-12-18 | 11 | simplify-2026 |
@@ -686,7 +683,6 @@
 | [Port Authority NY NJ](https://jobs.jobvite.com/panynj/job/o34cBfwE?nl=1&nl=1&fr=false) | Summer Intern - Regional Planning | NYC | Summer 2027 | 2026-12-10 | 19 | simplify-2026 |
 | [Nokia](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688) | Quantum Information Research Intern | New Providence, NJ | Summer 2027 | 2026-12-10 | 19 | simplify-2026 |
 | [City of College Station](https://www.governmentjobs.com/careers/cstx/jobs/5576276-0) | GIS Intern | College Station, TX | N/A | 2026-12-10 | 19 | simplify-2026 |
-| [Landmark Credit Union](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382) | Data Analytics Intern | Brookfield, WI | Summer 2027 | 2026-12-10 | 19 | simplify-2026 |
 | [Tepper Sports & Entertainment](https://jobs.dayforcehcm.com/en-US/cp87/CANDIDATEPORTAL/jobs/6083) | Marketing Analytics Intern | Charlotte, NC | N/A | 2026-12-10 | 19 | simplify-2026 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557132215) | Research Intern - Quantum Error Correction | Redmond, WA | N/A | 2026-12-10 | 19 | simplify-2026 |
 | [Standard Aero](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) | Data Analyst Intern | Winnipeg, MB, Canada | Summer 2027 | 2026-12-10 | 19 | simplify-2026 |

@@ -4,10 +4,12 @@
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Magma Space](https://go.vansh.nyc/2co) | Embedded Software Engineering Intern | Washington, DC |  | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Oshkosh](https://go.vansh.nyc/2ck) | Digital Technology Intern, Application Development | Roy, UT |  | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Port Authority NY NJ](https://go.vansh.nyc/2cg) | Customer Service & Data Analytics Intern, E-ZPass | New York, NY |  | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Cologix](https://go.vansh.nyc/2ce) | Software Development Intern, Data Center AI | Columbus, OH |  | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Bitdeer](https://go.vansh.nyc/2cd) | Research Engineer Intern, Model Efficiency | Austin, TX |  | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Xpansiv](https://go.vansh.nyc/2cn) | DevOps Intern | New York, NY |  | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Mobius Logic](https://go.vansh.nyc/2c8) | Computational Research & Autonomous Systems Intern | Remote, United States |  | 2026-12-28 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Boehringer Ingelheim](https://go.vansh.nyc/2bN) | IT Advanced Applications Co-op, AI | Athens, GA |  | 2026-12-28 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Maximus](https://go.vansh.nyc/2bK) | Software Engineer Intern, Digital Solutions | Princeton, NJ |  | 2026-12-28 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -521,6 +523,7 @@
 | [KPMG](https://go.vansh.nyc/1TV) | Cyber Security Intern, Risk Services | Montreal, Canada |  | 2026-12-07 | 22 | vanshb03-2026, vanshb03-2027 |
 | [Internships](https://go.vansh.nyc/1Vi) | Software Development Intern | Indianapolis, IN |  | 2026-12-07 | 22 | vanshb03-2026, vanshb03-2027 |
 | [ProArch](https://go.vansh.nyc/1TK) | Cybersecurity Intern, Security Consulting | Rochester, NY |  | 2026-12-07 | 22 | vanshb03-2026, vanshb03-2027 |
+| [Cboe Global Markets](https://go.vansh.nyc/2cm) | Data Analyst Co-op, Equities Execution Consulting | Toronto, Canada |  | 2026-12-07 | 22 | vanshb03-2026, vanshb03-2027 |
 | [Schneider Electric](https://go.vansh.nyc/1VL) | Security Analyst Co-op | Andover, MA |  | 2026-12-07 | 22 | vanshb03-2026, vanshb03-2027 |
 | [Ally Financial](https://go.vansh.nyc/1UN) | Technology Intern, Software Engineering | Detroit, MI, Charlotte, NC |  | 2026-12-07 | 22 | vanshb03-2026, vanshb03-2027 |
 | [Cooper Standard](https://go.vansh.nyc/1UH) | AI & Digital Tools Intern, Fluids Product Development | Northville, MI |  | 2026-12-07 | 22 | vanshb03-2026, vanshb03-2027 |
@@ -1645,7 +1648,6 @@
 | [Paccar](https://go.vansh.nyc/11R) | Data Engineer Intern | United States |  | 2026-10-28 | 62 | vanshb03-2026, vanshb03-2027 |
 | [Sephora](https://go.vansh.nyc/11Q) | AI & Distribution Analytics Intern | United States |  | 2026-10-28 | 62 | vanshb03-2026, vanshb03-2027 |
 | [Lockheed Martin](https://go.vansh.nyc/Xr) | Software Engineer Intern | Sunnyvale, CA |  | 2026-10-28 | 62 | vanshb03-2026, vanshb03-2027 |
-| [Certa](https://go.vansh.nyc/Xa) | Frontend Engineer Intern | San Francisco, CA |  | 2026-10-28 | 62 | vanshb03-2026, vanshb03-2027 |
 | [Solarity](https://go.vansh.nyc/Zh) | Software Engineer Intern | Sioux Falls, SD |  | 2026-10-28 | 62 | vanshb03-2026, vanshb03-2027 |
 | [Berkshire Hathaway Energy](https://go.vansh.nyc/XM) | Intern, Data Systems | Bridgeport, WV |  | 2026-10-28 | 62 | vanshb03-2026, vanshb03-2027 |
 | [Micron Technology](https://go.vansh.nyc/XX) | Embedded Software Engineering Intern | Boise, ID |  | 2026-10-28 | 62 | vanshb03-2026, vanshb03-2027 |
@@ -1863,7 +1865,6 @@
 | [Tower Research Capital](https://go.vansh.nyc/9U) | Machine Learning Intern | Montreal, QC |  | 2026-10-15 | 75 | vanshb03-2026, vanshb03-2027 |
 | [Susquehanna International Group](https://go.vansh.nyc/a5) | Business Analytics AI Co-op | Remote (US) |  | 2026-10-15 | 75 | vanshb03-2026, vanshb03-2027 |
 | [Susquehanna International Group](https://go.vansh.nyc/a6) | Technical Business Analyst Co-op | Remote (US) |  | 2026-10-15 | 75 | vanshb03-2026, vanshb03-2027 |
-| [American Family Insurance Group](https://go.vansh.nyc/CE) | Enterprise Data Intern, Enablement, Service & Support | Madison, WI |  | 2026-10-15 | 75 | vanshb03-2026, vanshb03-2027 |
 | [Lawrence Livermore National Laboratory (LLNL)](https://go.vansh.nyc/gj) | Power Systems Undergraduate Intern, Cyber and Critical Infrastructure | Livermore, CA |  | 2026-10-15 | 75 | vanshb03-2026, vanshb03-2027 |
 | [TikTok](https://go.vansh.nyc/CA) | Machine Learning Engineer Intern, E-Commerce Recommendation/Search Alliance | Seattle, WA |  | 2026-10-14 | 76 | vanshb03-2026, vanshb03-2027 |
 | [TikTok](https://go.vansh.nyc/Cz) | Machine Learning Engineer Intern, E-Commerce Recommendation Video | Seattle, WA |  | 2026-10-14 | 76 | vanshb03-2026, vanshb03-2027 |
@@ -1963,7 +1964,6 @@
 | [General Dynamics Mission Systems](https://go.vansh.nyc/1nV) | Software Engineer Intern, CWL | Manassas, VA |  | 2026-10-05 | 85 | vanshb03-2026, vanshb03-2027 |
 | [American Enterprise Institute](https://go.vansh.nyc/1nU) | Data Analyst and Education Policy Intern | Washington, DC |  | 2026-10-05 | 85 | vanshb03-2026, vanshb03-2027 |
 | [Center for AI Safety (CAIS)](https://go.vansh.nyc/1mP) | Research Engineer Intern | San Francisco, CA |  | 2026-10-05 | 85 | vanshb03-2026, vanshb03-2027 |
-| [First Solar (US)](https://go.vansh.nyc/H7) | Data Science Intern, Device Characterization | Perrysburg, OH |  | 2026-10-05 | 85 | vanshb03-2026, vanshb03-2027 |
 | [Juniper Networks](https://go.vansh.nyc/H6) | Infrastructure Deployment Automation Intern | Bloomington, MN |  | 2026-10-05 | 85 | vanshb03-2026, vanshb03-2027 |
 | [Ernst & Young](https://go.vansh.nyc/EO) | Tax Intern, Other Tax, Americas Tax Technology Group | Nashville, TN, Dallas, TX, Chicago, IL, Atlanta, GA |  | 2026-10-05 | 85 | vanshb03-2026, vanshb03-2027 |
 | [National Laboratory of the Rockies](https://go.vansh.nyc/1nS) | Undergraduate/Graduate Cyber Security Research Intern, 5G | Golden, CO |  | 2026-10-05 | 85 | vanshb03-2026, vanshb03-2027 |

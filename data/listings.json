@@ -1,5 +1,131 @@
 [
   {
+    "date_updated": 1798549781,
+    "url": "https://go.vansh.nyc/2co",
+    "locations": [
+      "Washington, DC"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Magma Space",
+    "title": "Embedded Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "6aecdebb-97b2-495f-be0b-e2662ace1189",
+    "date_posted": 1798549647,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798542993,
+    "url": "https://go.vansh.nyc/H7",
+    "locations": [
+      "Perrysburg, OH"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "First Solar (US)",
+    "title": "Data Science Intern, Device Characterization",
+    "source": "vanshb03",
+    "id": "6719b25e-db4c-45c7-855c-6ae6fc053018",
+    "date_posted": 1791229192,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798531958,
+    "url": "https://go.vansh.nyc/Xa",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Certa",
+    "title": "Frontend Engineer Intern",
+    "source": "vanshb03",
+    "id": "01fc6607-f112-4bf3-9323-6878fc2ef682",
+    "date_posted": 1793168940,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798524430,
+    "url": "https://go.vansh.nyc/2cn",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Xpansiv",
+    "title": "DevOps Intern",
+    "source": "vanshb03",
+    "id": "fdfe14c1-7230-423d-81d5-af70fa54f53e",
+    "date_posted": 1798502400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798520704,
+    "url": "https://go.vansh.nyc/2cm",
+    "locations": [
+      "Toronto, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Cboe Global Markets",
+    "title": "Data Analyst Co-op, Equities Execution Consulting",
+    "source": "vanshb03",
+    "id": "74870bf7-d97c-452f-97d1-fb4389b8f195",
+    "date_posted": 1796601600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798517635,
+    "url": "https://go.vansh.nyc/CE",
+    "locations": [
+      "Madison, WI"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "American Family Insurance Group",
+    "title": "Enterprise Data Intern, Enablement, Service & Support",
+    "source": "vanshb03",
+    "id": "94796479-566f-4af7-8058-24083c440210",
+    "date_posted": 1792022400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1798514074,
     "url": "https://go.vansh.nyc/1c9",
     "locations": [
@@ -24509,7 +24635,7 @@
     "company_name": "Port Authority NY NJ",
     "id": "4ef5dfb0-d8f5-42fd-ad59-9dc26d895627",
     "title": "Roadside Tolling and Data Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -30210,7 +30336,7 @@
     "company_name": "Entergy",
     "id": "b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
     "title": "Student Intern - Data Scientist/Engineering",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -30604,7 +30730,7 @@
     "company_name": "T-Mobile",
     "id": "810c4f8e-2727-42d9-b1fb-03ab5145bb95",
     "title": "Product Manager Intern - AI Consumer Services",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -33448,7 +33574,7 @@
     "company_name": "Santander",
     "id": "2c6af738-52c0-4ce6-9e9e-2fa011000f02",
     "title": "Data & Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -33474,7 +33600,7 @@
     "company_name": "Santander",
     "id": "446b8bc9-2a7b-4fe2-b4b5-8157c7116538",
     "title": "Digital Product Management & Transformation Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -54072,7 +54198,7 @@
     "company_name": "Landmark Credit Union",
     "id": "c1f2a906-b157-4430-a8b2-6f744c7e5059",
     "title": "Data Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -69286,7 +69412,7 @@
     "company_name": "Scout AI",
     "id": "b0252b6d-778d-4cdb-97fd-2e8ea69a9596",
     "title": "Embedded Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -211127,27 +211253,6 @@
     ]
   },
   {
-    "date_updated": 1793171118,
-    "url": "https://go.vansh.nyc/Xa",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Certa",
-    "title": "Frontend Engineer Intern",
-    "source": "vanshb03",
-    "id": "01fc6607-f112-4bf3-9323-6878fc2ef682",
-    "date_posted": 1793168940,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "Software",
     "company_name": "Wabtec",
@@ -211298,7 +211403,7 @@
     "company_name": "Certa",
     "id": "f7843e36-e0e4-4531-866f-60aa4149321f",
     "title": "Frontend Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -223465,27 +223570,6 @@
   },
   {
     "date_updated": 1793016276,
-    "url": "https://go.vansh.nyc/H7",
-    "locations": [
-      "Perrysburg, OH"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "First Solar (US)",
-    "title": "Data Science Intern, Device Characterization",
-    "source": "vanshb03",
-    "id": "6719b25e-db4c-45c7-855c-6ae6fc053018",
-    "date_posted": 1791229192,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Spring",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793016276,
     "url": "https://go.vansh.nyc/Ha",
     "locations": [
       "Toronto, Canada"
@@ -224663,27 +224747,6 @@
     "source": "vanshb03",
     "id": "9029d577-f817-463d-b23f-9a1f58283b0e",
     "date_posted": 1792018295,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793013503,
-    "url": "https://go.vansh.nyc/CE",
-    "locations": [
-      "Madison, WI"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "American Family Insurance Group",
-    "title": "Enterprise Data Intern, Enablement, Service & Support",
-    "source": "vanshb03",
-    "id": "94796479-566f-4af7-8058-24083c440210",
-    "date_posted": 1792022400,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -310397,7 +310460,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -367454,7 +367517,7 @@
     "company_name": "Sun Life",
     "id": "a9482871-d257-4ca0-8f13-7420ba68250d",
     "title": "Associate Software Engineer",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
