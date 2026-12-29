@@ -1,9 +1,13 @@
-# Other (2246)
+# Other (2248)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Oshkosh](https://go.vansh.nyc/2ck) | Digital Technology Intern, Application Development | Roy, UT |  | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Port Authority NY NJ](https://go.vansh.nyc/2cg) | Customer Service & Data Analytics Intern, E-ZPass | New York, NY |  | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Cologix](https://go.vansh.nyc/2ce) | Software Development Intern, Data Center AI | Columbus, OH |  | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Bitdeer](https://go.vansh.nyc/2cd) | Research Engineer Intern, Model Efficiency | Austin, TX |  | 2026-12-29 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Mobius Logic](https://go.vansh.nyc/2c8) | Computational Research & Autonomous Systems Intern | Remote, United States |  | 2026-12-28 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Boehringer Ingelheim](https://go.vansh.nyc/2bN) | IT Advanced Applications Co-op, AI | Athens, GA |  | 2026-12-28 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Maximus](https://go.vansh.nyc/2bK) | Software Engineer Intern, Digital Solutions | Princeton, NJ |  | 2026-12-28 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -1329,7 +1333,6 @@
 | [FOX](https://go.vansh.nyc/1Rj) | Technology Intern | New York, NY |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
 | [Ingredion](https://go.vansh.nyc/1do) | Global Supply Chain Data Science Intern | Westchester, IL |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
 | [Regeneron Pharmaceuticals](https://go.vansh.nyc/1dq) | Data Analytics & Digital Tools Co-op (IOPS) | Rensselaer, NY |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
-| [DriveTime](https://go.vansh.nyc/1cr) | Software Engineering Intern | Tempe, AZ |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
 | [DriveTime](https://go.vansh.nyc/1ct) | Data Science Intern | Tempe, AZ, Dallas, TX |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
 | [Graco](https://go.vansh.nyc/1cx) | AI Intern | Dayton, MN |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
 | [Momentive](https://go.vansh.nyc/1cF) | Data Science Intern, Enterprise Reporting & Analytics | Niskayuna, NY |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
@@ -1347,7 +1350,6 @@
 | [NJM Insurance Group](https://go.vansh.nyc/1d9) | IT QA Automation Intern | Trenton, NJ |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
 | [Q2](https://go.vansh.nyc/1de) | Machine Learning Engineer Intern | Austin, TX |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
 | [Rockwell Automation](https://go.vansh.nyc/1di) | Embedded Software Engineer Co-op | Milwaukee, WI, Mayfield Heights, OH |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
-| [CNA Insurance](https://go.vansh.nyc/1c9) | Software Engineering Intern, Technology | Chicago, IL |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
 | [CAI](https://go.vansh.nyc/1ce) | GIS Software Developer Intern | United States |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
 | [C.H. Robinson](https://go.vansh.nyc/1cg) | Software Engineering Intern | Eden Prairie, MN |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
 | [Cambridge Investment Research](https://go.vansh.nyc/1ch) | Software Engineering Intern | Fairfield, IA, West Des Moines, IA, Phoenix, AZ |  | 2026-11-03 | 56 | vanshb03-2026, vanshb03-2027 |
