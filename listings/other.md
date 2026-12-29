@@ -1,4 +1,4 @@
-# Other (2258)
+# Other (2253)
 
 [← back to index](../README.md)
 
@@ -324,7 +324,6 @@
 | [Lands' End](https://go.vansh.nyc/21u) | IT Security and AI Intern | Dodgeville, WI |  | 2026-12-15 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Corcept Therapeutics](https://go.vansh.nyc/21A) | Data Science & Engineering Intern, Market Planning & Operations | Redwood City, CA |  | 2026-12-15 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Corcept Therapeutics](https://go.vansh.nyc/22v) | Biostatistics Intern | Redwood City, CA |  | 2026-12-15 | 14 | vanshb03-2026, vanshb03-2027 |
-| [Shield](https://go.vansh.nyc/21D) | Software Engineer Co-op, Hardware Test | Seattle, WA |  | 2026-12-15 | 14 | vanshb03-2026, vanshb03-2027 |
 | [Woven by Toyota](https://go.vansh.nyc/21t) | Machine Learning Platform Engineer Intern | Palo Alto, CA |  | 2026-12-15 | 14 | vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Mission Systems, Inc.](https://go.vansh.nyc/21r) | Software Engineer Intern | Dedham, MA |  | 2026-12-15 | 14 | vanshb03-2026, vanshb03-2027 |
 | [ATSG](https://go.vansh.nyc/21s) | Enterprise Data Analytics Intern, ATG | Wilmington, OH |  | 2026-12-15 | 14 | vanshb03-2026, vanshb03-2027 |
@@ -1524,7 +1523,6 @@
 | [ByteDance](https://go.vansh.nyc/17L) | Backend Development Engineer Intern, Infrastructure Platform Delivery | San Jose, CA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/17M) | Software Development Engineer Intern, Network Automation | San Jose, CA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/15G) | Multi-Cloud CDN Scheduling Platform Engineer Intern, CDN Platform | San Jose, CA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
-| [ByteDance](https://go.vansh.nyc/15E) | Student Researcher Intern, Seed Model - AI Foundation Models Infrastructure | Seattle, WA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/140) | Student Researcher Intern, Seed Model - AI Foundation Model Infrastructure | San Jose, CA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/141) | Student Researcher Intern, Seed Model - Speech | San Jose, CA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/142) | Student Researcher Intern, Seed Model - LLM | San Jose, CA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
@@ -1533,7 +1531,6 @@
 | [ByteDance](https://go.vansh.nyc/145) | Site Reliability Engineer Intern, Data Infra | Seattle, WA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/146) | Software Engineer Intern, Traffic Infrastructure | San Jose, CA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/147) | Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern, AML-Ark-US | Seattle, WA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
-| [ByteDance](https://go.vansh.nyc/148) | Student Researcher Intern, Seed Model - Infra - Compiler | San Jose, CA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/149) | Agent Evaluation & Evolution Machine Learning Engineer Intern, AML-Ark-US | Seattle, WA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/14a) | Software Engineer Project Intern, Developer Infrastructure | San Jose, CA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
 | [ByteDance](https://go.vansh.nyc/14b) | Multi-Cloud CDN Data Platform Engineer Intern, Global Engineering CDN | San Jose, CA |  | 2026-11-01 | 58 | vanshb03-2026, vanshb03-2027 |
@@ -1699,7 +1696,6 @@
 | [Cohesity](https://go.vansh.nyc/Tc) | Software Engineering Intern | Santa Clara, CA |  | 2026-10-26 | 64 | vanshb03-2026, vanshb03-2027 |
 | [Toyota Research Institute](https://go.vansh.nyc/Th) | Robotics Intern, Trustworthy Learning under Uncertainty | Los Altos, CA |  | 2026-10-26 | 64 | vanshb03-2026, vanshb03-2027 |
 | [Booz Allen Hamilton](https://go.vansh.nyc/1R3) | Software Developer Intern, Games | Albuquerque, NM |  | 2026-10-26 | 64 | vanshb03-2026, vanshb03-2027 |
-| [Highmark Health](https://go.vansh.nyc/SS) | Enterprise Architecture Software Engineer & Architect Intern | Pittsburgh, PA |  | 2026-10-26 | 64 | vanshb03-2026, vanshb03-2027 |
 | [Hewlett Packard (HP)](https://go.vansh.nyc/SM) | Software Intern | Spring, TX, Fort Collins, CO, Austin, TX |  | 2026-10-26 | 64 | vanshb03-2026, vanshb03-2027 |
 | [Highmark Health](https://go.vansh.nyc/1R2) | Enterprise Data Warehouse Systems enGen Undergraduate Intern | Pittsburgh, PA |  | 2026-10-26 | 64 | vanshb03-2026, vanshb03-2027 |
 | [Cadence](https://go.vansh.nyc/Sz) | CST Application Engineer Intern, Silicon | San Jose, CA |  | 2026-10-26 | 64 | vanshb03-2026, vanshb03-2027 |
@@ -1742,7 +1738,6 @@
 | [Amazon](https://go.vansh.nyc/gJ) | Software Engineer Intern, AWS Database | United States |  | 2026-10-23 | 67 | vanshb03-2026, vanshb03-2027 |
 | [Rivian and Volkswagen Group Technologies](https://go.vansh.nyc/1R7) | Software Engineer Intern, Connected Systems | Vancouver, Canada |  | 2026-10-23 | 67 | vanshb03-2026, vanshb03-2027 |
 | [MITRE](https://go.vansh.nyc/gU) | Autonomous Systems Intern | McLean, VA |  | 2026-10-23 | 67 | vanshb03-2026, vanshb03-2027 |
-| [Aptiv](https://go.vansh.nyc/hZ) | Cloud Software Engineer Intern | Kanata, Canada, Ottawa, Canada |  | 2026-10-23 | 67 | vanshb03-2026, vanshb03-2027 |
 | [Aptiv](https://go.vansh.nyc/i0) | Engineering Intern | Kanata, Canada, Ottawa, Canada |  | 2026-10-23 | 67 | vanshb03-2026, vanshb03-2027 |
 | [SOTI](https://go.vansh.nyc/hh) | Associate Product Manager Intern | Mississauga, Canada |  | 2026-10-23 | 67 | vanshb03-2026, vanshb03-2027 |
 | [GlobalFoundries](https://go.vansh.nyc/hl) | Tapeout Engineer Intern, Tapeout Operations | Essex Junction, VT |  | 2026-10-23 | 67 | vanshb03-2026, vanshb03-2027 |

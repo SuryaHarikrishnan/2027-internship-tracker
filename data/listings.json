@@ -1,5 +1,111 @@
 [
   {
+    "date_updated": 1798582365,
+    "url": "https://go.vansh.nyc/hZ",
+    "locations": [
+      "Kanata, Canada",
+      "Ottawa, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Aptiv",
+    "title": "Cloud Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "620479e0-2a5b-4657-bb31-6b8fec445b99",
+    "date_posted": 1792713600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798582365,
+    "url": "https://go.vansh.nyc/15E",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "ByteDance",
+    "title": "Student Researcher Intern, Seed Model - AI Foundation Models Infrastructure",
+    "source": "vanshb03",
+    "id": "d7e4c0a1-43f7-4347-9839-ecedb1bb542c",
+    "date_posted": 1793519707,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798580573,
+    "url": "https://go.vansh.nyc/148",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "ByteDance",
+    "title": "Student Researcher Intern, Seed Model - Infra - Compiler",
+    "source": "vanshb03",
+    "id": "e0ce5722-41f6-40fc-99e2-905613b6c120",
+    "date_posted": 1793519707,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798580573,
+    "url": "https://go.vansh.nyc/21D",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Shield",
+    "title": "Software Engineer Co-op, Hardware Test",
+    "source": "vanshb03",
+    "id": "5f84649e-3d0c-4aee-910f-37dc0f2c0cbf",
+    "date_posted": 1797354782,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798577053,
+    "url": "https://go.vansh.nyc/SS",
+    "locations": [
+      "Pittsburgh, PA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Highmark Health",
+    "title": "Enterprise Architecture Software Engineer & Architect Intern",
+    "source": "vanshb03",
+    "id": "b2827845-a836-4c64-801b-69d60a3ecccc",
+    "date_posted": 1793038924,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "CareSource",
@@ -46,7 +152,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -70,7 +178,9 @@
     "sponsorship": "Other",
     "degrees": [],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -17635,7 +17745,7 @@
     "company_name": "SMS group",
     "id": "4dc33c9f-d92b-4ade-b719-15d5aa325e31",
     "title": "Software Developer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -45757,7 +45867,7 @@
     "company_name": "Amtrak",
     "id": "5e1f07d2-7613-4242-90ca-dde27158dde3",
     "title": "System Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -48728,27 +48838,6 @@
     "source": "vanshb03",
     "id": "4400afa9-3007-49d2-997a-925af1e1b284",
     "date_posted": 1793667987,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1797366902,
-    "url": "https://go.vansh.nyc/21D",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Shield",
-    "title": "Software Engineer Co-op, Hardware Test",
-    "source": "vanshb03",
-    "id": "5f84649e-3d0c-4aee-910f-37dc0f2c0cbf",
-    "date_posted": 1797354782,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -56953,7 +57042,7 @@
     "company_name": "Invenergy",
     "id": "6ebfbc0e-b927-485a-a78e-033f9f5e92bf",
     "title": "Applied AI Intern - Enterprise Analytics & AI",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -80423,7 +80512,9 @@
       "Bachelor's"
     ],
     "_sources": [
-      "simplify-2026"
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -151089,7 +151180,7 @@
     "company_name": "TikTok",
     "id": "7be3b067-334e-4e71-9af4-fa7933195bdb",
     "title": "Software Engineer Intern - TikTok Search",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -194171,27 +194262,6 @@
     ]
   },
   {
-    "date_updated": 1793522814,
-    "url": "https://go.vansh.nyc/15E",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "ByteDance",
-    "title": "Student Researcher Intern, Seed Model - AI Foundation Models Infrastructure",
-    "source": "vanshb03",
-    "id": "d7e4c0a1-43f7-4347-9839-ecedb1bb542c",
-    "date_posted": 1793519707,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Winter",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "date_updated": 1793519969,
     "url": "https://go.vansh.nyc/6A",
     "locations": [
@@ -194560,27 +194630,6 @@
     "title": "Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern, AML-Ark-US",
     "source": "vanshb03",
     "id": "d604b8ba-5a04-4635-8adb-6d26cb65c23b",
-    "date_posted": 1793519707,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793519782,
-    "url": "https://go.vansh.nyc/148",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "ByteDance",
-    "title": "Student Researcher Intern, Seed Model - Infra - Compiler",
-    "source": "vanshb03",
-    "id": "e0ce5722-41f6-40fc-99e2-905613b6c120",
     "date_posted": 1793519707,
     "company_url": "",
     "is_visible": true,
@@ -220828,27 +220877,6 @@
     ]
   },
   {
-    "date_updated": 1793039764,
-    "url": "https://go.vansh.nyc/SS",
-    "locations": [
-      "Pittsburgh, PA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Highmark Health",
-    "title": "Enterprise Architecture Software Engineer & Architect Intern",
-    "source": "vanshb03",
-    "id": "b2827845-a836-4c64-801b-69d60a3ecccc",
-    "date_posted": 1793038924,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "date_updated": 1793034559,
     "url": "https://go.vansh.nyc/SO",
     "locations": [
@@ -228593,28 +228621,6 @@
     "source": "vanshb03",
     "id": "a4b047bb-6d77-4e4e-84fe-6a1bf2ff0137",
     "date_posted": 1792626262,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1792903493,
-    "url": "https://go.vansh.nyc/hZ",
-    "locations": [
-      "Kanata, Canada",
-      "Ottawa, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Aptiv",
-    "title": "Cloud Software Engineer Intern",
-    "source": "vanshb03",
-    "id": "620479e0-2a5b-4657-bb31-6b8fec445b99",
-    "date_posted": 1792713600,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -370963,7 +370969,7 @@
     "company_name": "ByteDance",
     "id": "5033a3e5-8ceb-4617-8848-e12baa6486b4",
     "title": "Infrastructure Intern - AI Foundation Models Infrastructure - Seed Infra",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],

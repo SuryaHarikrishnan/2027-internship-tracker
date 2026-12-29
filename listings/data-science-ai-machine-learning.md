@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (2218)
+# Data Science, AI & Machine Learning (2217)
 
 [← back to index](../README.md)
 
@@ -818,7 +818,7 @@
 | [Bloom Energy](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Data-Science-Intern--Edge-AI---Model-Optimization--MS-PhD-_JR-25614) | Data Science Intern - Edge AI / Model Optimization - Master's/PhD | San Jose, CA | N/A | 2026-12-04 | 25 | simplify-2026 |
 | [General Motors](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048) | AI Acceleration Engineering Intern | Warren, MI | Summer 2027 | 2026-12-04 | 25 | simplify-2026 |
 | [Code Metal](https://jobs.ashbyhq.com/code-metal/11142e81-d4ef-47cd-a1e7-70e650c68fad/application?embed=true) | Research Intern - Formal Methods | Boston, MA, SF | N/A | 2026-12-04 | 25 | simplify-2026 |
-| [First Financial Bank](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461) | Advanced Analytics & Product Delivery Intern | Cincinnati, OH | Summer 2027 | 2026-12-04 | 25 | simplify-2026 |
+| [First Financial Bank](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461) | Advanced Analytics & Product Delivery Intern | Cincinnati, OH | Summer 2027 | 2026-12-04 | 25 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Jones Lang LaSalle](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413) | Data Analytics Intern | Atlanta, GA | Summer 2027 | 2026-12-04 | 25 | simplify-2026 |
 | [Bloom Nutrition](https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429) | Influencer Marketing Data Analyst Intern | Austin, TX | Winter 2027 | 2026-12-04 | 25 | simplify-2026 |
 | [Entrust](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-Kingdom---London-Onfido/Applied-Science-Intern---London--UK_R004525) | Applied Science Intern | London, UK | N/A | 2026-12-04 | 25 | simplify-2026 |
@@ -2071,7 +2071,6 @@
 | [TikTok](https://lifeattiktok.com/search/7668533140146817333) | Data Engineer Intern - Ads Targeting | San Jose, CA | Summer 2027 | 2026-08-05 | 146 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7670330161462364421/detail) | Student Researcher Intern - AI Foundation Models Infrastructure - Seed Infra | Seattle, WA | N/A | 2026-08-05 | 146 | simplify-2026 |
 | [ByteDance](https://jobs.bytedance.com/en/position/7670329439609850165/detail) | Student Researcher - AI Foundation Models Infrastructure - Seed Infra | Seattle, WA | N/A | 2026-08-05 | 146 | simplify-2026 |
-| [ByteDance](https://jobs.bytedance.com/en/position/7670314064148810037/detail) | Infrastructure Intern - AI Foundation Models Infrastructure - Seed Infra | San Jose, CA | N/A | 2026-08-05 | 146 | simplify-2026 |
 | [John Deere](https://johndeere.eightfold.ai/careers/job/137481458189) | Data Science and Analytics Part-Time Student - Data and Analytics | Austin, TX | N/A | 2026-08-05 | 146 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7669683639101884725) | Data Science Intern - TikTok Product | San Jose, CA | Summer 2027 | 2026-08-05 | 146 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7670120579999385861) | AI Infrastructure Engineer Intern - Algorithm Infrastructure | San Jose, CA | Fall 2026 | 2026-08-05 | 146 | simplify-2026 |

@@ -4,7 +4,7 @@
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
-| [SAIC](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251) | Junior Embedded Software Engineer Intern | Panama City Beach, FL | N/A | 2026-12-29 | 0 | simplify-2026 |
+| [SAIC](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251) | Junior Embedded Software Engineer Intern | Panama City Beach, FL | N/A | 2026-12-29 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Redwire](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59) | Simulation Software Engineer Intern | Denver, CO | Summer 2027 | 2026-12-29 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Woven](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply) | Software Engineer Intern - Embedded | Palo Alto, CA, Ann Arbor, MI | N/A | 2026-12-29 | 0 | simplify-2026 |
 | [Redwire](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f) | Software Engineer Intern | Centennial, CO | Summer 2027 | 2026-12-29 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
