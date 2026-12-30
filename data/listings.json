@@ -1,5 +1,436 @@
 [
   {
+    "date_updated": 1798591007,
+    "url": "https://go.vansh.nyc/2cT",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Takeda",
+    "title": "AI/ML for Drug Discovery Intern",
+    "source": "vanshb03",
+    "id": "42fc7d65-de37-42d6-9ffe-84e9c1e2d5d6",
+    "date_posted": 1798502400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798589402,
+    "url": "https://go.vansh.nyc/2cP",
+    "locations": [
+      "Minster, OH"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Precision Strip",
+    "title": "Software Developer Intern",
+    "source": "vanshb03",
+    "id": "3be93ed0-93ac-49a8-a0d6-ee7259161e3a",
+    "date_posted": 1798527600,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798589402,
+    "url": "https://go.vansh.nyc/2cQ",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Glydways",
+    "title": "Autonomy Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "807abfb1-bc90-4289-818a-b523937b4ada",
+    "date_posted": 1798587134,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798589259,
+    "url": "https://go.vansh.nyc/2cL",
+    "locations": [
+      "Seattle, WA",
+      "San Francisco, CA",
+      "Bellevue, WA"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Salesforce",
+    "title": "Product Management Intern, Enterprise Security",
+    "source": "vanshb03",
+    "id": "c9d38624-3978-4213-8a1c-50613dfb4623",
+    "date_posted": 1798502400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798589259,
+    "url": "https://go.vansh.nyc/2cO",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Qualitest",
+    "title": "Enablement Intern, AI Center of Excellence",
+    "source": "vanshb03",
+    "id": "70720e65-6673-4a4d-a8f1-da415d8ae917",
+    "date_posted": 1798588202,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Genentech",
+    "id": "e96a0815-5419-44ea-aecf-9c36ab5f5ac6",
+    "title": "Public Affairs & Access: Evidence for Access Intern - Technical Institute",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798589012,
+    "date_posted": 1798502400,
+    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Evidence-for-Access--Technical-Institute_202612-131036",
+    "locations": [
+      "South SF"
+    ],
+    "company_url": "https://simplify.jobs/c/Genentech",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "ENGIE",
+    "id": "aa7b0a07-5766-463b-ac3f-4d6cc2eba1cf",
+    "title": "Utility Performance Engineer Intern",
+    "active": true,
+    "terms": [
+      "Winter 2027"
+    ],
+    "date_updated": 1798588895,
+    "date_posted": 1798588801,
+    "url": "https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors",
+    "locations": [
+      "Iowa City, IA"
+    ],
+    "company_url": "https://simplify.jobs/c/ENGIE",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Hardware",
+    "company_name": "L3Harris Technologies",
+    "id": "93c391b7-a30b-4d2c-a2eb-6e6f6ec9a998",
+    "title": "Software Engineering Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798588822,
+    "date_posted": 1798588767,
+    "url": "https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/?ats=successfactors",
+    "locations": [
+      "Lynchburg, VA"
+    ],
+    "company_url": "https://simplify.jobs/c/L3Harris-Technologies",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Product",
+    "company_name": "Salesforce",
+    "id": "f9c3e7e4-d5ba-483b-aeca-9cc660a757a7",
+    "title": "Product Management Intern - Enterprise Security",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798588635,
+    "date_posted": 1798502400,
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085",
+    "locations": [
+      "Seattle, WA",
+      "SF",
+      "Bellevue, WA"
+    ],
+    "company_url": "https://simplify.jobs/c/Salesforce",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Qualitest",
+    "id": "964271e2-6aac-4348-ad5c-8d07a686ea30",
+    "title": "Enablement Intern - AI Center of Excellence",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798588288,
+    "date_posted": 1798588202,
+    "url": "https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors",
+    "locations": [
+      "Remote in USA"
+    ],
+    "company_url": "https://simplify.jobs/c/Qualitest",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Qualitest",
+    "id": "7a96e9a3-bd1e-4fb6-8910-7c6ce34b490a",
+    "title": "Enablement/Center of Excellence Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798588287,
+    "date_posted": 1798588204,
+    "url": "https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors",
+    "locations": [
+      "Remote in USA"
+    ],
+    "company_url": "https://simplify.jobs/c/Qualitest",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "FHLBank Topeka",
+    "id": "7306b8b2-c4b8-4f4d-8c15-fba5ba37ee72",
+    "title": "Data Management and Analytics Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798587932,
+    "date_posted": 1798502400,
+    "url": "https://fhlbtopeka.wd1.myworkdayjobs.com/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410",
+    "locations": [
+      "Topeka, KS"
+    ],
+    "company_url": "https://simplify.jobs/c/FHLBank-Topeka",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "SWD INC",
+    "id": "881e4493-c9fb-44b2-aa7a-d15fd395044e",
+    "title": "Data Analytics/Business Intelligence Intern",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798587364,
+    "date_posted": 1798587186,
+    "url": "https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027",
+    "locations": [
+      "Addison, IL"
+    ],
+    "company_url": "https://simplify.jobs/c/SWD-INC",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Loop",
+    "id": "fe95613c-1e1a-496e-83b3-fd9f7fae2de6",
+    "title": "AI Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798586162,
+    "date_posted": 1798586053,
+    "url": "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "company_url": "https://simplify.jobs/c/Loop",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Loop",
+    "id": "84e43da4-4b41-45f2-ae89-fb478ecfd250",
+    "title": "AI Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798586162,
+    "date_posted": 1798586053,
+    "url": "https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe",
+    "locations": [
+      "NYC"
+    ],
+    "company_url": "https://simplify.jobs/c/Loop",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Loop",
+    "id": "51938c01-bb4a-46d7-b661-d22f52c46fac",
+    "title": "AI Software Engineer Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798586161,
+    "date_posted": 1798586053,
+    "url": "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706",
+    "locations": [
+      "SF"
+    ],
+    "company_url": "https://simplify.jobs/c/Loop",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Teradyne",
+    "id": "3a7d14b9-84c6-4754-a0fc-a27fde38efbe",
+    "title": "Software Engineering Co-op",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798585588,
+    "date_posted": 1798585430,
+    "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors",
+    "locations": [
+      "North Reading, MA"
+    ],
+    "company_url": "https://simplify.jobs/c/Teradyne",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1798582365,
     "url": "https://go.vansh.nyc/hZ",
     "locations": [
@@ -33548,7 +33979,7 @@
     "company_name": "Metrea",
     "id": "e9a8f513-6327-4416-ae11-b2b31976ce2d",
     "title": "Engineer Co-op",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -49218,7 +49649,7 @@
     "company_name": "Shield AI",
     "id": "808e23f0-18a9-4ffc-9941-a13033c1a2b9",
     "title": "Software Engineer Co-op - Hardware Test",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -65794,27 +66225,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1796882976,
-    "url": "https://go.vansh.nyc/1WN",
-    "locations": [
-      "North Reading, MA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Teradyne",
-    "title": "Software Engineering Co-op",
-    "source": "vanshb03",
-    "id": "e33d900e-d58a-4e1f-91a6-0047869824d7",
-    "date_posted": 1796719024,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Spring",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
@@ -198702,7 +199112,7 @@
     "company_name": "Synopsys",
     "id": "f3ea53ba-e5c9-4206-8d4c-5aa29ea06ebd",
     "title": "Technical Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -230978,7 +231388,7 @@
     "company_name": "GlobalFoundries",
     "id": "a24fa92a-b961-4436-95e4-01e762b32a0b",
     "title": "Tapeout Engineer Intern - Tapeout Operations",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -290639,7 +291049,7 @@
     "company_name": "CoStar Group",
     "id": "f35300a5-06d4-4289-a277-30b4a8d300c8",
     "title": "Associate Product Manager",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -308174,7 +308584,7 @@
     "company_name": "KLA",
     "id": "6e2407ba-f462-4baa-ac0f-a0c48ac50816",
     "title": "Algorithm Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -311438,7 +311848,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -354288,7 +354698,7 @@
     "company_name": "Allen Control Systems",
     "id": "c7559700-6781-4dfa-9c72-fba7cfd1ce27",
     "title": "Computer Vision Intern - Machine Learning",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -367556,7 +367966,7 @@
     "company_name": "ByteDance",
     "id": "cdf9395b-da0f-432f-9723-65b649252bd5",
     "title": "Student Researcher - AI Foundation Models Infrastructure - Seed Infra",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -438145,7 +438555,7 @@
     "company_name": "ByteDance",
     "id": "f2aef99d-5325-4d85-b025-b5d38d673a4a",
     "title": "Student Researcher - Compiler - Seed Infra",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
