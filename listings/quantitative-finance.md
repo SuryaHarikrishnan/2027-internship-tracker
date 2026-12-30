@@ -1,4 +1,4 @@
-# Quantitative Finance (178)
+# Quantitative Finance (177)
 
 [← back to index](../README.md)
 
@@ -31,7 +31,6 @@
 | [Scotiabank](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 16 | simplify-2026 |
 | [Point72](https://boards.greenhouse.io/point72/jobs/8985097002) | Macro Data Analyst Intern | London, UK | Summer 2027 | 2026-12-14 | 16 | simplify-2026 |
 | [Mackenzie Investments](https://careersen-mackenzieinvestments.icims.com/jobs/6756/job?mobile=true&needsRedirect=false) | Global Macro Research Analyst Intern | Ontario, Canada | Summer 2027 | 2026-12-10 | 20 | simplify-2026 |
-| [Validus Risk Management](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) | Macro Strategies Intern Co-op | Toronto, ON, Canada | Winter 2027 | 2026-12-08 | 22 | simplify-2026 |
 | [Kroll Bond Rating Agency](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) | Quantitative Modeling Intern | NYC | Summer 2027 | 2026-12-08 | 22 | simplify-2026 |
 | [MerQube](https://job-boards.greenhouse.io/merqube/jobs/4734604006) | Financial Engineering Intern | NYC | Summer 2027 | 2026-12-07 | 23 | simplify-2026 |
 | [Keyrock](https://jobs.ashbyhq.com/keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1/application?embed=true) | DeFi Quantitative Research Intern - Digital Assets Market Making | London, UK, Brussels, Belgium | Spring 2027 | 2026-12-06 | 24 | simplify-2026 |

@@ -1,9 +1,10 @@
-# Product Management (284)
+# Product Management (285)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Muon Space](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) | Product Management Intern - Information Systems | San Jose, CA | Summer 2027 | 2026-12-30 | 0 | simplify-2026 |
 | [Just Born](https://justborn.csod.com/ux/ats/careersite/1/requisition/373/application?c=justborn) | Innovation Intern - Summer 2027 | Bethlehem, PA | Summer 2027 | 2026-12-29 | 1 | simplify-2026 |
 | [Progress Rail](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475) | Product Management Intern - Student Support | La Grange, IL | N/A | 2026-12-29 | 1 | simplify-2026 |
 | [Salesforce](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) | Product Management Intern - Enterprise Security | Seattle, WA, SF, Bellevue, WA | Summer 2027 | 2026-12-29 | 1 | simplify-2026 |

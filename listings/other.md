@@ -1,9 +1,10 @@
-# Other (2255)
+# Other (2257)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Rocket Lab](https://go.vansh.nyc/2dj) | Information Systems Intern | Albuquerque, NM |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
 | [PODS](https://go.vansh.nyc/2d7) | IT Data Analytics & Application Integration Intern | Clearwater, FL |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
 | [DC Water](https://go.vansh.nyc/2d4) | Project Management Information Systems Analyst Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
 | [DC Water](https://go.vansh.nyc/2cZ) | Engineering and Technical Services Planning Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -11,6 +12,9 @@
 | [DC Water](https://go.vansh.nyc/2d1) | IT-Data and Analytics Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
 | [DC Water](https://go.vansh.nyc/2d3) | Innovation Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
 | [DC Water](https://go.vansh.nyc/2dc) | GeoAI Infrastructure Resilience Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Haemonetics](https://go.vansh.nyc/2di) | DevOps Intern | Boston, MA |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Haemonetics](https://go.vansh.nyc/2df) | Software Development Intern, R&D | Boston, MA |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
+| [Terac](https://go.vansh.nyc/2dg) | Engineering Intern | San Francisco, CA |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Qualitest](https://go.vansh.nyc/2cO) | Enablement Intern, AI Center of Excellence | Remote, United States |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Glydways](https://go.vansh.nyc/2cQ) | Autonomy Software Engineering Intern | Remote, United States |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
 | [PCL Construction](https://go.vansh.nyc/2cD) | Software Developer Intern | Edmonton, Canada |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -786,7 +790,6 @@
 | [Draper](https://go.vansh.nyc/1Jv) | Cyber Effects Engineering Intern | Cambridge, MA |  | 2026-11-25 | 35 | vanshb03-2026, vanshb03-2027 |
 | [SambaNova](https://go.vansh.nyc/1Jp) | ML Infrastructure Engineer Intern | Austin, TX, San Jose, CA |  | 2026-11-25 | 35 | vanshb03-2026, vanshb03-2027 |
 | [SambaNova](https://go.vansh.nyc/1JJ) | Post-Silicon Validation Engineer Intern | Austin, TX, San Jose, CA |  | 2026-11-25 | 35 | vanshb03-2026, vanshb03-2027 |
-| [Apex Technology, Inc.](https://go.vansh.nyc/1Jf) | Software Engineering Intern, Operating Systems | Los Angeles, CA |  | 2026-11-25 | 35 | vanshb03-2026, vanshb03-2027 |
 | [Apex Technology, Inc.](https://go.vansh.nyc/1Jg) | Flight Software Engineering Intern | Los Angeles, CA |  | 2026-11-25 | 35 | vanshb03-2026, vanshb03-2027 |
 | [Aptima Inc. (All Jobs)](https://go.vansh.nyc/1KA) | AI Engineer Intern | Woburn, MA |  | 2026-11-25 | 35 | vanshb03-2026, vanshb03-2027 |
 | [Illinois Policy](https://go.vansh.nyc/1Ky) | Analytics Intern | Chicago, IL |  | 2026-11-25 | 35 | vanshb03-2026, vanshb03-2027 |
@@ -1910,7 +1913,6 @@
 | [UL Solutions](https://go.vansh.nyc/CU) | Cyber Security Intern | Northbrook, IL |  | 2026-10-12 | 79 | vanshb03-2026, vanshb03-2027 |
 | [Databricks](https://go.vansh.nyc/aD) | Software Engineering Intern | Bellevue, WA, Mountain View, CA, San Francisco, CA, Vancouver, BC |  | 2026-10-12 | 79 | vanshb03-2026, vanshb03-2027 |
 | [Bosch](https://go.vansh.nyc/86) | Robotics Research Intern | Sunnyvale, CA |  | 2026-10-12 | 79 | vanshb03-2026, vanshb03-2027 |
-| [Cboe Global Markets](https://go.vansh.nyc/88) | Software Engineer Intern, C++ | Kansas City, MO |  | 2026-10-12 | 79 | vanshb03-2026, vanshb03-2027 |
 | [Juniper Networks](https://go.vansh.nyc/8f) | HPC/AI System Admin HW/SW Service Engineer Intern | All, TN |  | 2026-10-12 | 79 | vanshb03-2026, vanshb03-2027 |
 | [KLA](https://go.vansh.nyc/8h) | Algorithm Engineering Intern, GPU/CUDA | Milpitas, CA |  | 2026-10-12 | 79 | vanshb03-2026, vanshb03-2027 |
 | [KION Group](https://go.vansh.nyc/8l) | Engineering & Delivery Optimization Co-op | Grand Rapids, MI |  | 2026-10-12 | 79 | vanshb03-2026, vanshb03-2027 |
