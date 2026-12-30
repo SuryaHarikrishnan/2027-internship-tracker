@@ -1,4 +1,4 @@
-# Product Management (285)
+# Product Management (283)
 
 [← back to index](../README.md)
 
@@ -41,9 +41,7 @@
 | [Salesforce](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) | Product & Program Management Intern | SF, NYC | Summer 2027 | 2026-12-18 | 12 | simplify-2026 |
 | [WEG](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) | Product Management Intern | Duluth, GA | Summer 2027 | 2026-12-17 | 13 | simplify-2026 |
 | [3M](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Summer 2027 | 2026-12-17 | 13 | simplify-2026 |
-| [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Product Intern - Data Intelligence | Boston, MA | Summer 2027 | 2026-12-17 | 13 | simplify-2026 |
 | [Trimble](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) | Software Product Manager Intern | Westminster, CO | Summer 2027 | 2026-12-16 | 14 | simplify-2026 |
-| [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043) | Data and Digital Catalysts Intern | South SF | Summer 2027 | 2026-12-16 | 14 | simplify-2026 |
 | [Caterpillar](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Product-Management---12-Month-Placement-Scheme_R0000388673) | Product Management Intern | Peterborough, UK | Summer 2027 | 2026-12-16 | 14 | simplify-2026 |
 | [Oscar Health](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | Technical Product Manager Intern | NYC | N/A | 2026-12-15 | 15 | simplify-2026 |
 | [Akamai Technologies](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | Product Management Intern | Remote in USA | Summer 2027 | 2026-12-15 | 15 | simplify-2026 |

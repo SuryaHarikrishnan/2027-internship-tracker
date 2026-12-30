@@ -1,9 +1,14 @@
-# Other (2257)
+# Other (2261)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [DC Water](https://go.vansh.nyc/2d4) | Project Management Information Systems Analyst Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
+| [DC Water](https://go.vansh.nyc/2cZ) | Engineering and Technical Services Planning Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
+| [DC Water](https://go.vansh.nyc/2d0) | LFDC Inventory Data Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
+| [DC Water](https://go.vansh.nyc/2d1) | IT-Data and Analytics Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
+| [DC Water](https://go.vansh.nyc/2d3) | Innovation Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Qualitest](https://go.vansh.nyc/2cO) | Enablement Intern, AI Center of Excellence | Remote, United States |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Glydways](https://go.vansh.nyc/2cQ) | Autonomy Software Engineering Intern | Remote, United States |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
 | [PCL Construction](https://go.vansh.nyc/2cD) | Software Developer Intern | Edmonton, Canada |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -2004,7 +2009,6 @@
 | [Oceaneering](https://go.vansh.nyc/GZ) | Cybersecurity SOC Intern | Houston, TX |  | 2026-09-29 | 92 | vanshb03-2026, vanshb03-2027 |
 | [Plot Technologies](https://go.vansh.nyc/1eP) | Applied AI Co-op | New York, NY |  | 2026-09-29 | 92 | vanshb03-2026, vanshb03-2027 |
 | [DotDash Meredith](https://go.vansh.nyc/GX) | Cloud Platform Engineering Intern | Edmonton, Canada, Remote, Canada |  | 2026-09-29 | 92 | vanshb03-2026, vanshb03-2027 |
-| [Thrivent](https://go.vansh.nyc/DU) | Application Engineer Intern, Investments | Minneapolis, MN |  | 2026-09-29 | 92 | vanshb03-2026, vanshb03-2027 |
 | [Risepoint](https://go.vansh.nyc/DV) | Analytics Engineering Co-op | Remote, United States |  | 2026-09-29 | 92 | vanshb03-2026, vanshb03-2027 |
 | [Hermeus](https://go.vansh.nyc/fR) | Flight Software Engineering Intern, Simulation/Hardware-In-The-Loop | Los Angeles, CA |  | 2026-09-29 | 92 | vanshb03-2026, vanshb03-2027 |
 | [Coveo](https://go.vansh.nyc/1o0) | Frontend Developer Intern | Montreal, Canada |  | 2026-09-28 | 93 | vanshb03-2026, vanshb03-2027 |

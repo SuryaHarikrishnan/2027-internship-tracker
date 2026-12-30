@@ -1,4 +1,4 @@
-# Hardware Engineering (976)
+# Hardware Engineering (977)
 
 [← back to index](../README.md)
 
@@ -14,6 +14,8 @@
 | [BAE Systems](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306355) | Technical Intern 1 | Cedar Rapids, IA | Winter 2027 | 2026-12-29 | 1 | simplify-2026 |
 | [BAE Systems](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307594) | Technical Intern 1 | Endicott, NY | N/A | 2026-12-29 | 1 | simplify-2026 |
 | [General Atomics](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238083) | Undergraduate Intern - Technical | Fredericksburg, VA | Summer 2027 | 2026-12-29 | 1 | simplify-2026 |
+| [TSC](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2) | Computer Engineer Intern | Plymouth, MA | Spring 2027 | 2026-12-29 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
+| [TSC](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2) | Hardware Engineering Spring Intern | Plymouth, MA | Spring 2027 | 2026-12-29 | 1 | simplify-2026 |
 | [Parsons](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936) | Electro-Optical Systems / Computer Vision Intern | Westminster, CO | Summer 2027 | 2026-12-29 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [GlobalFoundries](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1) | Design Engineer Intern - CPU IP Engineering | Santa Clara, CA | Summer 2027 | 2026-12-29 | 1 | simplify-2026 |
 | [Murata Americas](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors) | Analog Design Intern | San Diego, CA | Spring 2027 | 2026-12-28 | 2 | simplify-2026 |
@@ -403,7 +405,6 @@
 | [Würth Elektronik](https://recruiting.ultipro.com/wur1001wgna/JobBoard/e869ce68-a921-45eb-9467-2c7d2f5970a6/OpportunityDetail?opportunityId=2b9b8743-fa69-4c19-af25-d087061762ae) | Lab Test Engineer Intern | Plano, TX | N/A | 2026-11-20 | 40 | simplify-2026 |
 | [Ralliant](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154) | Software Design Engineer Intern | Beaverton, OR | Summer 2027 | 2026-11-20 | 40 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Koch Industries](https://koch.avature.net/en_US/careers/JobDetail/198114) | Electrical Engineer Intern | Grafton, MA | N/A | 2026-11-20 | 40 | simplify-2026 |
-| [SIG SAUER](https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=3af1fb9e-2e3d-4fd9-89f0-d2b9bc090053) | Electrical/Computer Engineering Intern - Uncrewed Systems | Sanford, NC | Spring 2027 | 2026-11-20 | 40 | simplify-2026 |
 | [Watchfire Signs](https://watchfiresigns.rec.pro.ukg.net/WAT1501WFSI/JobBoard/d3278620-b590-426f-899b-eb88c1096ad9/OpportunityDetail?opportunityId=b1767d7f-6f93-4aaf-b6cd-f7835e4d032d) | Electrical Engineer Intern | Danville, IL | Summer 2026 | 2026-11-20 | 40 | simplify-2026 |
 | [AON3D](https://job-boards.greenhouse.io/aon3d/jobs/4504702009) | Software Developer Intern | Montreal, QC, Canada | Winter 2027 | 2026-11-20 | 40 | simplify-2026 |
 | [Honeywell Aerospace](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888) | Semiconductor Engineer Intern | United States | Summer 2027 | 2026-11-20 | 40 | simplify-2026, vanshb03-2026, vanshb03-2027 |
