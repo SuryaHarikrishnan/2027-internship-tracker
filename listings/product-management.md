@@ -1,4 +1,4 @@
-# Product Management (283)
+# Product Management (284)
 
 [← back to index](../README.md)
 
@@ -113,6 +113,7 @@
 | [Illumio](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af/application?embed=true) | Technical Product Management Intern | Sunnyvale, CA | Summer 2027 | 2026-11-23 | 37 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Electric Power Engineers](https://careers-epeconsulting.icims.com/jobs/2449/job?mobile=true&needsRedirect=false) | Product Management Intern | Austin, TX | Summer 2026 | 2026-11-23 | 37 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [First Resonance](https://jobs.ashbyhq.com/first-resonance/56d901c8-ad63-4206-b5cb-b5691585b741/application?embed=true) | Product Management Intern | El Segundo, CA | Summer 2027 | 2026-11-23 | 37 | simplify-2026 |
+| [First Merchants Bank](https://recruiting.ultipro.com/FIR1024FRME/JobBoard/d8ba2a8e-910f-42cf-9614-28c6f0ccdee4/OpportunityDetail?opportunityId=affbbaee-6ee2-45f7-a52b-7accf4458029) | Treasury Management Product Intern | Columbus, OH | Summer 2027 | 2026-11-20 | 40 | simplify-2026 |
 | [VanEck](https://vaneck.rec.pro.ukg.net/VAN1502VEAC/JobBoard/9158c56d-61c9-447f-98b1-4ba0b04ca31d/OpportunityDetail?opportunityId=185d986f-8f9f-40ac-bf05-a26e3aa02f9e) | ETF Product Intern | NYC | Summer 2026 | 2026-11-20 | 40 | simplify-2026 |
 | [iCapital Network](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944694002) | Product Management Intern | NYC | Summer 2027 | 2026-11-20 | 40 | simplify-2026 |
 | [CAS](https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f0600bf5-5242-4565-9d1a-021544b8fca1) | Product Management in AI for Chemistry Fellow | Columbus, OH | Summer 2027 | 2026-11-20 | 40 | simplify-2026 |

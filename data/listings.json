@@ -1,5 +1,243 @@
 [
   {
+    "date_updated": 1798647187,
+    "url": "https://go.vansh.nyc/1YA",
+    "locations": [
+      "Reston, VA"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": false,
+    "company_name": "Blue Sky Innovators",
+    "title": "DevSecOps and Cybersecurity Intern, CCI",
+    "source": "vanshb03",
+    "id": "5c3422d1-2507-4b49-99bd-8f48a57d37d7",
+    "date_posted": 1797021033,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Green Bay Packaging",
+    "id": "e300dd9c-1434-4007-b322-934f07a02c28",
+    "title": "Data Analytics Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798646989,
+    "date_posted": 1798646887,
+    "url": "https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5",
+    "locations": [
+      "Green Bay, WI"
+    ],
+    "company_url": "https://simplify.jobs/c/Green-Bay-Packaging",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026",
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798645348,
+    "url": "https://go.vansh.nyc/27t",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Bosch",
+    "title": "Software Engineer Intern, Agentic AI Platform",
+    "source": "vanshb03",
+    "id": "a3d46485-87aa-489a-9068-70fab426033c",
+    "date_posted": 1797948077,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798645348,
+    "url": "https://go.vansh.nyc/284",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Robert Bosch LLC",
+    "title": "Software Engineering Intern, Agentic AI Platform",
+    "source": "vanshb03",
+    "id": "843d8a83-a9bd-4983-98e7-de9d0bc2125e",
+    "date_posted": 1797948078,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798643578,
+    "url": "https://go.vansh.nyc/1qJ",
+    "locations": [
+      "Redwood City, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Diffuse Bio",
+    "title": "Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "50469634-ed2c-40d6-8f94-7a87c926d2a9",
+    "date_posted": 1794328672,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798643578,
+    "url": "https://go.vansh.nyc/1qV",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Mantlebio",
+    "title": "Computational Biology Research Engineer Intern",
+    "source": "vanshb03",
+    "id": "54415431-1d13-4eaf-a0ac-3efde7604afb",
+    "date_posted": 1794328672,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Spring",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798643578,
+    "url": "https://go.vansh.nyc/1rA",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Vooma",
+    "title": "Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "26c26a8f-75b1-498b-a095-4192908e8b31",
+    "date_posted": 1794330395,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798643578,
+    "url": "https://go.vansh.nyc/1ur",
+    "locations": [
+      "Vienna, VA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Navy Federal",
+    "title": "Associate Product Security Engineer Intern",
+    "source": "vanshb03",
+    "id": "23a08c38-0deb-4255-885d-6cb68e182363",
+    "date_posted": 1788912000,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798643578,
+    "url": "https://go.vansh.nyc/1Qt",
+    "locations": [
+      "Redwood City, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Diffuse Bio",
+    "title": "ML Research Intern",
+    "source": "vanshb03",
+    "id": "64f06fbd-d50f-42de-b249-ce55f721a0e5",
+    "date_posted": 1794328672,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798643383,
+    "url": "https://go.vansh.nyc/2d7",
+    "locations": [
+      "Clearwater, FL"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "PODS",
+    "title": "IT Data Analytics & Application Integration Intern",
+    "source": "vanshb03",
+    "id": "5e6fc0b4-934f-4130-9f04-418e4da5a507",
+    "date_posted": 1798643240,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798639955,
+    "url": "https://go.vansh.nyc/1CP",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Pebl",
+    "title": "DevSecOps Intern",
+    "source": "vanshb03",
+    "id": "63eef297-2a42-4181-a625-a13edd0b2066",
+    "date_posted": 1795046400,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1798628848,
     "url": "https://go.vansh.nyc/2cZ",
     "locations": [
@@ -258,7 +496,8 @@
     ],
     "_sources": [
       "simplify-2026",
-      "vanshb03-2026"
+      "vanshb03-2026",
+      "vanshb03-2027"
     ]
   },
   {
@@ -27713,27 +27952,6 @@
   },
   {
     "date_updated": 1798027807,
-    "url": "https://go.vansh.nyc/284",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Robert Bosch LLC",
-    "title": "Software Engineering Intern, Agentic AI Platform",
-    "source": "vanshb03",
-    "id": "843d8a83-a9bd-4983-98e7-de9d0bc2125e",
-    "date_posted": 1797948078,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1798027807,
     "url": "https://go.vansh.nyc/285",
     "locations": [
       "Lexington, MA"
@@ -30147,27 +30365,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Spring",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1797957514,
-    "url": "https://go.vansh.nyc/27t",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Bosch",
-    "title": "Software Engineer Intern, Agentic AI Platform",
-    "source": "vanshb03",
-    "id": "a3d46485-87aa-489a-9068-70fab426033c",
-    "date_posted": 1797948077,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
@@ -45251,7 +45448,7 @@
     "company_name": "Genentech",
     "id": "e88698de-2cc2-4664-a913-402c3ec9e6f9",
     "title": "Computational Sciences Center of Excellence Intern - Analytics and Workflows",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -59417,27 +59614,6 @@
     ]
   },
   {
-    "date_updated": 1797034233,
-    "url": "https://go.vansh.nyc/1YA",
-    "locations": [
-      "Reston, VA"
-    ],
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": true,
-    "company_name": "Blue Sky Innovators",
-    "title": "DevSecOps and Cybersecurity Intern, CCI",
-    "source": "vanshb03",
-    "id": "5c3422d1-2507-4b49-99bd-8f48a57d37d7",
-    "date_posted": 1797021033,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "date_updated": 1797034018,
     "url": "https://go.vansh.nyc/1Yz",
     "locations": [
@@ -68166,7 +68342,7 @@
     "company_name": "Booz Allen",
     "id": "5774c34f-d7bb-4224-ad92-641e5da1f0e6",
     "title": "Software Developer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -87186,27 +87362,6 @@
     "title": "Software Engineer Intern",
     "source": "vanshb03",
     "id": "d095d354-19fa-454a-917e-551b274666bf",
-    "date_posted": 1794328672,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1796285188,
-    "url": "https://go.vansh.nyc/1Qt",
-    "locations": [
-      "Redwood City, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Diffuse Bio",
-    "title": "ML Research Intern",
-    "source": "vanshb03",
-    "id": "64f06fbd-d50f-42de-b249-ce55f721a0e5",
     "date_posted": 1794328672,
     "company_url": "",
     "is_visible": true,
@@ -125891,7 +126046,7 @@
     "company_name": "First Merchants Bank",
     "id": "3cd3dd8e-6e78-4ad0-9302-7411cc183eac",
     "title": "Treasury Management Product Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -132428,27 +132583,6 @@
     ],
     "_sources": [
       "simplify-2026"
-    ]
-  },
-  {
-    "date_updated": 1795102538,
-    "url": "https://go.vansh.nyc/1CP",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Pebl",
-    "title": "DevSecOps Intern",
-    "source": "vanshb03",
-    "id": "63eef297-2a42-4181-a625-a13edd0b2066",
-    "date_posted": 1795046400,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
     ]
   },
   {
@@ -147099,7 +147233,7 @@
     "company_name": "Huawei",
     "id": "ff35d928-bda9-4876-80f6-102b8df3d1e4",
     "title": "Engineer Co-op - Compiler",
-    "active": false,
+    "active": true,
     "terms": [
       "N/A"
     ],
@@ -156985,27 +157119,6 @@
   },
   {
     "date_updated": 1794377311,
-    "url": "https://go.vansh.nyc/1ur",
-    "locations": [
-      "Vienna, VA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Navy Federal",
-    "title": "Associate Product Security Engineer Intern",
-    "source": "vanshb03",
-    "id": "23a08c38-0deb-4255-885d-6cb68e182363",
-    "date_posted": 1788912000,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1794377311,
     "url": "https://go.vansh.nyc/1us",
     "locations": [
       "Vienna, VA"
@@ -161187,27 +161300,6 @@
   },
   {
     "date_updated": 1794330527,
-    "url": "https://go.vansh.nyc/1rA",
-    "locations": [
-      "San Mateo, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Vooma",
-    "title": "Software Engineering Intern",
-    "source": "vanshb03",
-    "id": "26c26a8f-75b1-498b-a095-4192908e8b31",
-    "date_posted": 1794330395,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1794330527,
     "url": "https://go.vansh.nyc/1rB",
     "locations": [
       "New York, NY"
@@ -161336,27 +161428,6 @@
   },
   {
     "date_updated": 1794328802,
-    "url": "https://go.vansh.nyc/1qJ",
-    "locations": [
-      "Redwood City, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Diffuse Bio",
-    "title": "Software Engineering Intern",
-    "source": "vanshb03",
-    "id": "50469634-ed2c-40d6-8f94-7a87c926d2a9",
-    "date_posted": 1794328672,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1794328802,
     "url": "https://go.vansh.nyc/1qK",
     "locations": [
       "Pleasanton, CA"
@@ -161455,27 +161526,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1794328802,
-    "url": "https://go.vansh.nyc/1qV",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Mantlebio",
-    "title": "Computational Biology Research Engineer Intern",
-    "source": "vanshb03",
-    "id": "54415431-1d13-4eaf-a0ac-3efde7604afb",
-    "date_posted": 1794328672,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Spring",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
@@ -171349,7 +171399,7 @@
     "company_name": "Bank of Montreal",
     "id": "d7864299-e227-410a-a6af-4db6bbe02bbe",
     "title": "Quantitative Analyst Co-op Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -312297,7 +312347,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -312882,7 +312932,7 @@
     "company_name": "Symbotic",
     "id": "2f8a387d-dfa7-4b6f-8951-1e037c559cae",
     "title": "Data Engineer",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -315241,7 +315291,7 @@
     "company_name": "Symbotic",
     "id": "5292f2d8-70e9-44a6-a50e-aea6724dfacd",
     "title": "Software Engineer",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -441621,7 +441671,7 @@
     "company_name": "Samsara",
     "id": "43a2a7c2-28cb-4d16-9914-b1e324a8c4a5",
     "title": "Software Engineering Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2028"
     ],
@@ -528543,6 +528593,32 @@
   },
   {
     "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Gordon Food Service",
+    "id": "6c568a14-80ae-4964-9148-c8980c431232",
+    "title": "Data Engineer Intern",
+    "active": false,
+    "terms": [
+      "Summer 2026"
+    ],
+    "date_updated": 1778019812,
+    "date_posted": 1778019004,
+    "url": "https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Atlanta-Georgia/Data-Engineer-Internship_R-42918-2",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "company_url": "https://simplify.jobs/c/Gordon-Food-Service",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
     "category": "Hardware",
     "company_name": "Metropolitan Transportation Authority",
     "id": "5a584c30-3ce0-47db-9704-8a23896e8742",
@@ -531346,295 +531422,6 @@
       "Ottawa, ON, Canada"
     ],
     "company_url": "https://simplify.jobs/c/Nokia",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Royal Bank of Canada",
-    "id": "1ca7360c-b3eb-4d25-82fc-27115d1ec0d5",
-    "title": "Credit Risk Analytics Engineer Intern",
-    "active": false,
-    "terms": [
-      "Fall 2026"
-    ],
-    "date_updated": 1777905058,
-    "date_posted": 1777904969,
-    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Fall---GRM--Credit-Risk-Analytics-Engineering-Intern--4-Months-_R-0000170163",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Geotab",
-    "id": "69315286-d689-46d5-95a7-5c4567c2a9bc",
-    "title": "DataOps Developer Intern - Months",
-    "active": false,
-    "terms": [
-      "Fall 2026"
-    ],
-    "date_updated": 1777905001,
-    "date_posted": 1777904411,
-    "url": "https://job-boards.greenhouse.io/internshiplist2000/jobs/5155296008",
-    "locations": [
-      "Oakville, ON, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Geotab",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Geotab",
-    "id": "62c706de-aca8-4a93-b5ca-39599e4fad2f",
-    "title": "Data Analyst Intern - Data & AI Enablement",
-    "active": false,
-    "terms": [
-      "Fall 2025",
-      "Fall 2026"
-    ],
-    "date_updated": 1777904461,
-    "date_posted": 1777904410,
-    "url": "https://job-boards.greenhouse.io/internshiplist2000/jobs/5181387008",
-    "locations": [
-      "Oakville, ON, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Geotab",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Software",
-    "company_name": "Geotab",
-    "id": "82466b54-ac34-4ba2-afa9-5080694f5894",
-    "title": "Software Developer Intern - Altitude - Months",
-    "active": false,
-    "terms": [
-      "Fall 2026"
-    ],
-    "date_updated": 1777904461,
-    "date_posted": 1777904411,
-    "url": "https://job-boards.greenhouse.io/internshiplist2000/jobs/5153898008",
-    "locations": [
-      "Oakville, ON, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Geotab",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Geotab",
-    "id": "f4cc11d5-eb3b-4a08-bfe4-62251ee49fc6",
-    "title": "Data Analyst Intern - Customer Success Operations",
-    "active": false,
-    "terms": [
-      "Fall 2026"
-    ],
-    "date_updated": 1777904461,
-    "date_posted": 1777904410,
-    "url": "https://job-boards.greenhouse.io/internshiplist2000/jobs/5185496008",
-    "locations": [
-      "Toronto, ON, Canada",
-      "Burnaby, BC, Canada",
-      "Oakville, ON, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Geotab",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Gordon Food Service",
-    "id": "1617e051-6d90-4a0d-af22-f4d8d4daa852",
-    "title": "Data Engineer Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777904420,
-    "date_posted": 1777903793,
-    "url": "https://gfs.wd5.myworkdayjobs.com/usjobs-gen-gfs/job/Atlanta-Georgia/Data-Engineer-Internship_R-42918",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "company_url": "https://simplify.jobs/c/Gordon-Food-Service",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Leidos",
-    "id": "10abf0d5-b343-4149-9586-86fafb8bcf20",
-    "title": "AI Data Science Intern",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777904365,
-    "date_posted": 1777903709,
-    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Orlando-FL/AI-Data-Science-Intern_R-00182332",
-    "locations": [
-      "Orlando, FL"
-    ],
-    "company_url": "https://simplify.jobs/c/Leidos",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Intact",
-    "id": "b9479a0e-abf8-4998-9e92-66ec27fb118b",
-    "title": "Data Scientist Intern/Co-op",
-    "active": false,
-    "terms": [
-      "Fall 2026"
-    ],
-    "date_updated": 1777904271,
-    "date_posted": 1777903716,
-    "url": "https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Montral-Quebec-CAN/Data-Scientist---4-month-Internship-Co-op--Fall-2026-_R153319",
-    "locations": [
-      "Montreal, QC, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Intact",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "Product",
-    "company_name": "Royal Bank of Canada",
-    "id": "0136846e-6997-4541-99e6-7557f582e747",
-    "title": "Wealth Management \u2013 Digital Product Analyst Intern",
-    "active": false,
-    "terms": [
-      "Fall 2026"
-    ],
-    "date_updated": 1777904247,
-    "date_posted": 1777903728,
-    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2026-Wealth-Management--Fall-Digital-Product-Analyst--4-months-_R-0000170863",
-    "locations": [
-      "Toronto, ON, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Amazon",
-    "id": "d8ef5700-d5be-4137-8205-397754a4d7fe",
-    "title": "Economics Intern - Economic Decision Science",
-    "active": false,
-    "terms": [
-      "Summer 2026"
-    ],
-    "date_updated": 1777904172,
-    "date_posted": 1777903365,
-    "url": "https://amazon.jobs/en/jobs/3192633/economics-intern-eu-stores-economic-decision-science",
-    "locations": [
-      "London, UK"
-    ],
-    "company_url": "https://simplify.jobs/c/Amazon",
-    "is_visible": true,
-    "sponsorship": "Other",
-    "degrees": [
-      "PhD"
-    ],
-    "_sources": [
-      "simplify-2026"
-    ]
-  },
-  {
-    "source": "Simplify",
-    "category": "AI/ML/Data",
-    "company_name": "Intact",
-    "id": "61a02428-12e6-4454-aa42-b0353c138c9f",
-    "title": "Data Engineering Developer Intern/Co-op",
-    "active": false,
-    "terms": [
-      "Fall 2026"
-    ],
-    "date_updated": 1777904088,
-    "date_posted": 1777903717,
-    "url": "https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Montral-Quebec-CAN/Data-Engineering-Developer---4-month-Internship-Co-op--Fall-2026--_R153117",
-    "locations": [
-      "Montreal, QC, Canada"
-    ],
-    "company_url": "https://simplify.jobs/c/Intact",
     "is_visible": true,
     "sponsorship": "Other",
     "degrees": [
