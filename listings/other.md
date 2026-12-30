@@ -1,4 +1,4 @@
-# Other (2253)
+# Other (2255)
 
 [← back to index](../README.md)
 
@@ -10,6 +10,7 @@
 | [DC Water](https://go.vansh.nyc/2d0) | LFDC Inventory Data Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
 | [DC Water](https://go.vansh.nyc/2d1) | IT-Data and Analytics Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
 | [DC Water](https://go.vansh.nyc/2d3) | Innovation Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
+| [DC Water](https://go.vansh.nyc/2dc) | GeoAI Infrastructure Resilience Intern | Washington, DC |  | 2026-12-30 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Qualitest](https://go.vansh.nyc/2cO) | Enablement Intern, AI Center of Excellence | Remote, United States |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Glydways](https://go.vansh.nyc/2cQ) | Autonomy Software Engineering Intern | Remote, United States |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
 | [PCL Construction](https://go.vansh.nyc/2cD) | Software Developer Intern | Edmonton, Canada |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -21,6 +22,7 @@
 | [Woven by Toyota](https://go.vansh.nyc/2cr) | Software Engineer Intern, Embedded | Palo Alto, CA, Ann Arbor, MI |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Woven by Toyota](https://go.vansh.nyc/2cq) | Software Engineer Intern, Tooling | Ann Arbor, MI |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Magma Space](https://go.vansh.nyc/2co) | Embedded Software Engineering Intern | Washington, DC |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
+| [American Homes 4 Rent](https://go.vansh.nyc/2db) | Identity and Access Management (IAM) Intern | Las Vegas, NV |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Precision Strip](https://go.vansh.nyc/2cP) | Software Developer Intern | Minster, OH |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Oshkosh](https://go.vansh.nyc/2ck) | Digital Technology Intern, Application Development | Roy, UT |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Port Authority NY NJ](https://go.vansh.nyc/2cg) | Customer Service & Data Analytics Intern, E-ZPass | New York, NY |  | 2026-12-29 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -46,6 +48,7 @@
 | [ARC Resources](https://go.vansh.nyc/2bu) | Information Management Intern | Calgary, Canada |  | 2026-12-28 | 2 | vanshb03-2026, vanshb03-2027 |
 | [ARC Resources](https://go.vansh.nyc/2bt) | Enablement and Reporting Intern | Calgary, Canada |  | 2026-12-28 | 2 | vanshb03-2026, vanshb03-2027 |
 | [RDV Corporation](https://go.vansh.nyc/2bO) | IT Data Analyst Intern | Grand Rapids, MI |  | 2026-12-28 | 2 | vanshb03-2026, vanshb03-2027 |
+| [American Homes 4 Rent](https://go.vansh.nyc/2da) | IT Security Intern | Las Vegas, NV |  | 2026-12-28 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Midland Scientific](https://go.vansh.nyc/2c3) | Agentic AI Developer Intern | LaVista, NE |  | 2026-12-28 | 2 | vanshb03-2026, vanshb03-2027 |
 | [CoxHealth](https://go.vansh.nyc/2bS) | IT Software Engineer Intern | Springfield, MO |  | 2026-12-28 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Trinzic](https://go.vansh.nyc/2bT) | Software Application Developer Intern, Total Operational Weather Readiness-Satellites (TOWR-S) | Remote, United States, Silver Spring, MD |  | 2026-12-28 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -1731,7 +1734,6 @@
 | [Delta Dental Of Missouri](https://go.vansh.nyc/BT) | Data Science Intern | Fenton, MO |  | 2026-10-23 | 68 | vanshb03-2026, vanshb03-2027 |
 | [ETC](https://go.vansh.nyc/Qj) | Software Engineer Intern | Middleton, WI |  | 2026-10-23 | 68 | vanshb03-2026, vanshb03-2027 |
 | [Americo Financial Life and Annuity](https://go.vansh.nyc/Qh) | Artificial Intelligence Intern | Kansas City, MO |  | 2026-10-23 | 68 | vanshb03-2026, vanshb03-2027 |
-| [TELUS Digital](https://go.vansh.nyc/hb) | Software Engineering Co-op | Vancouver, Canada |  | 2026-10-23 | 68 | vanshb03-2026, vanshb03-2027 |
 | [CVS Health](https://go.vansh.nyc/gu) | Software Engineering Intern, Data & Intelligence | New York, NY |  | 2026-10-23 | 68 | vanshb03-2026, vanshb03-2027 |
 | [Rivian and Volkswagen Group Technologies](https://go.vansh.nyc/gv) | Software Engineering Intern, Applications | Vancouver, Canada |  | 2026-10-23 | 68 | vanshb03-2026, vanshb03-2027 |
 | [Rivian and Volkswagen Group Technologies](https://go.vansh.nyc/gw) | Software Engineering Intern, Applications | Palo Alto, CA |  | 2026-10-23 | 68 | vanshb03-2026, vanshb03-2027 |

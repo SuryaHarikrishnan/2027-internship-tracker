@@ -1,5 +1,117 @@
 [
   {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Rocket Lab Corporation",
+    "id": "1f76928c-8344-4410-8498-51a5499ebdc8",
+    "title": "Information Systems Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798658677,
+    "date_posted": 1798656926,
+    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003",
+    "locations": [
+      "Albuquerque, NM"
+    ],
+    "company_url": "https://simplify.jobs/c/Rocket-Lab-USA",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1798658068,
+    "url": "https://go.vansh.nyc/hb",
+    "locations": [
+      "Vancouver, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "TELUS Digital",
+    "title": "Software Engineering Co-op",
+    "source": "vanshb03",
+    "id": "95a0124b-bb32-433d-83e5-6c91d926abed",
+    "date_posted": 1792738800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798657827,
+    "url": "https://go.vansh.nyc/2da",
+    "locations": [
+      "Las Vegas, NV"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "American Homes 4 Rent",
+    "title": "IT Security Intern",
+    "source": "vanshb03",
+    "id": "1c20524e-1a14-402b-8915-b2eed2fffca4",
+    "date_posted": 1798445003,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798657827,
+    "url": "https://go.vansh.nyc/2db",
+    "locations": [
+      "Las Vegas, NV"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "American Homes 4 Rent",
+    "title": "Identity and Access Management (IAM) Intern",
+    "source": "vanshb03",
+    "id": "31e380a3-9cf0-4fec-9ba2-a5d92f31162b",
+    "date_posted": 1798531403,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798657827,
+    "url": "https://go.vansh.nyc/2dc",
+    "locations": [
+      "Washington, DC"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "DC Water",
+    "title": "GeoAI Infrastructure Resilience Intern",
+    "source": "vanshb03",
+    "id": "a6dca868-8c97-4ef7-bc33-893b23c254ef",
+    "date_posted": 1798606800,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1798647187,
     "url": "https://go.vansh.nyc/1YA",
     "locations": [
@@ -5118,7 +5230,7 @@
     "company_name": "Boehringer Ingelheim",
     "id": "964d444d-29a7-4571-9799-d60c169ff0ab",
     "title": "IT Advanced Applications Co-op - AI",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -24824,7 +24936,7 @@
     "company_name": "Kaiser Permanente",
     "id": "b4d9854f-0c40-4282-b0fd-61e56e85b0bc",
     "title": "Data Analytics Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -26900,7 +27012,7 @@
     "company_name": "Booz Allen",
     "id": "f38f8dc7-ad1c-4351-a368-0aa6cb58b03e",
     "title": "Hardware Test Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -30376,7 +30488,7 @@
     "company_name": "Bosch Home Comfort",
     "id": "6394e734-b8c7-4b0c-a130-8ae9f99b46b1",
     "title": "Software Engineer Intern - Agentic AI Platform",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -32984,7 +33096,7 @@
     "company_name": "Callaway Golf",
     "id": "e9a17446-8dc1-487d-bbf3-e6be24a3be72",
     "title": "Artificial Intelligence Intern",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -49084,7 +49196,7 @@
     "company_name": "WPS Health Solutions",
     "id": "d560bb66-c86c-4ce5-bf64-31bc2ad10284",
     "title": "Data Analyst Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -60176,7 +60288,7 @@
     "company_name": "CarMax",
     "id": "71507092-066d-4094-8f56-c1fc0c61e782",
     "title": "Software Engineer Intern - Pay Platform",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -60203,7 +60315,7 @@
     "company_name": "CarMax",
     "id": "c059d7ba-bf10-4673-9e08-f4b6f78afacc",
     "title": "Software Engineer Intern - HR Platform",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -60315,7 +60427,7 @@
     "company_name": "CarMax",
     "id": "adde9f92-2d26-4bc3-aaa4-c05971d05d30",
     "title": "Software Engineering & AI Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -94033,7 +94145,7 @@
     "company_name": "W.W. Grainger",
     "id": "6e0c2b7f-c812-48b8-9ccc-a65247a48284",
     "title": "Data Science Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -104185,7 +104297,7 @@
     "company_name": "ZOLL Medical",
     "id": "f49fbeee-8f3c-4c12-9e7f-022d133abd73",
     "title": "Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -149952,7 +150064,7 @@
     "company_name": "Robert Bosch Venture Capital",
     "id": "c9cd8a2c-b2a1-4fdc-8da8-ac6280af7873",
     "title": "AI Research Intern - Time Series Foundation Models",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -230580,27 +230692,6 @@
     ]
   },
   {
-    "date_updated": 1792811877,
-    "url": "https://go.vansh.nyc/hb",
-    "locations": [
-      "Vancouver, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "TELUS Digital",
-    "title": "Software Engineering Co-op",
-    "source": "vanshb03",
-    "id": "95a0124b-bb32-433d-83e5-6c91d926abed",
-    "date_posted": 1792738800,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "source": "Simplify",
     "category": "AI/ML/Data",
     "company_name": "Johnson & Johnson",
@@ -242652,7 +242743,7 @@
     "company_name": "The Aerospace Corporation",
     "id": "3c5aa30b-a574-4c60-b5bb-5d75268f2945",
     "title": "Embedded Software Engineer Grad Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -256095,7 +256186,7 @@
     "company_name": "National Bank of Canada",
     "id": "bbadd5d1-c04e-4ce5-930d-f7c503912aac",
     "title": "Analyst Intern - Credit Risk Analytics",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -306434,7 +306525,7 @@
     "company_name": "Analog Devices",
     "id": "c88eff3d-aa92-400f-81af-bc057b38bc77",
     "title": "Embedded Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -312347,7 +312438,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": false,
+    "active": true,
     "terms": [
       "Summer 2027"
     ],
@@ -328936,7 +329027,7 @@
     "company_name": "Analog Devices",
     "id": "f0bd2e8e-c29b-4598-a4f6-712a6741f8d6",
     "title": "Embedded Software Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2026"
     ],
@@ -341408,7 +341499,7 @@
     "company_name": "DV Trading",
     "id": "b1d0db5d-2ecc-4ad8-8fdd-ad33cabd3059",
     "title": "Software Developer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -341435,7 +341526,7 @@
     "company_name": "DV Trading",
     "id": "6bce32c0-e1f5-4a9e-aa1c-6627186af48b",
     "title": "Quantitative Research Intern - DV Equities",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -341542,7 +341633,7 @@
     "company_name": "DV Trading",
     "id": "4a95ac52-7825-4a68-a0be-ce8dd225c94e",
     "title": "Quantitative Trading Intern - DV Equities",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -349617,7 +349708,7 @@
     "company_name": "Barnes & Thornburg",
     "id": "e5307ac6-20bb-4dc4-b8f0-1763ebe0d0b3",
     "title": "Information Technology Data Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -415230,7 +415321,7 @@
     "company_name": "Analog Devices",
     "id": "f432a8a9-9285-46de-a3f7-3cc4dc1c5e27",
     "title": "Mixed Signal Engineer Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Fall 2026"
     ],
