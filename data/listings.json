@@ -1,5 +1,214 @@
 [
   {
+    "date_updated": 1798755204,
+    "url": "https://go.vansh.nyc/fm",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "CVS Health",
+    "title": "Data Science Intern, Innovation & Technology",
+    "source": "vanshb03",
+    "id": "bef7c977-9930-4961-afde-aa1ba532ca82",
+    "date_posted": 1792627200,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798755204,
+    "url": "https://go.vansh.nyc/fn",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "CVS Health",
+    "title": "Software Engineering: Data & Intelligence Intern, Innovation & Technology",
+    "source": "vanshb03",
+    "id": "df039203-dacc-46bf-95d1-5a5bb2cd13ea",
+    "date_posted": 1792627200,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798755204,
+    "url": "https://go.vansh.nyc/Ej",
+    "locations": [
+      "Ottawa, Canada"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "Marvell",
+    "title": "Firmware Engineer Intern",
+    "source": "vanshb03",
+    "id": "69692a6f-7e4d-43a2-9949-fda0d7cd1514",
+    "date_posted": 1790899200,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798749814,
+    "url": "https://go.vansh.nyc/1F4",
+    "locations": [
+      "Torrance, CA",
+      "Austin, TX"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "EP Wealth Advisors",
+    "title": "Data AI Engineering Intern",
+    "source": "vanshb03",
+    "id": "fe88cef0-23c1-4d51-aa26-75750cb11957",
+    "date_posted": 1794427639,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798749814,
+    "url": "https://go.vansh.nyc/1F5",
+    "locations": [
+      "Torrance, CA"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "EP Wealth Advisors",
+    "title": "Cybersecurity Intern",
+    "source": "vanshb03",
+    "id": "4a46cd93-2828-4d43-a132-195d96e38ec2",
+    "date_posted": 1794428003,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798749421,
+    "url": "https://go.vansh.nyc/2dW",
+    "locations": [
+      "Hood River, OR"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Overwatch Imaging",
+    "title": "Computer Vision Intern, Computer Vision/AI",
+    "source": "vanshb03",
+    "id": "a308b8c3-50c8-4719-b02c-5b4c79454b85",
+    "date_posted": 1798748150,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Product",
+    "company_name": "Hypertherm Associates",
+    "id": "aff3ad44-03b7-4213-8f56-34c08561c939",
+    "title": "Product Marketing Co-op Intern - Laser Business",
+    "active": true,
+    "terms": [
+      "Summer 2027",
+      "Fall 2027"
+    ],
+    "date_updated": 1798748481,
+    "date_posted": 1798675200,
+    "url": "https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Hanover-NH/Product-Marketing-Summer-Fall-Internship---Laser-Business--6-month-Co-Op-_R4221",
+    "locations": [
+      "Lebanon, NH",
+      "Hanover, NH"
+    ],
+    "company_url": "https://simplify.jobs/c/Hypertherm-Associates",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "MBA"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Overwatch Imaging",
+    "id": "153b89f0-693d-4f1e-89eb-828dfb0f7f5d",
+    "title": "Computer Vision Intern - Computer Vision/AI",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798748291,
+    "date_posted": 1798748150,
+    "url": "https://overwatchimaging.bamboohr.com/careers/102/",
+    "locations": [
+      "Hood River, OR"
+    ],
+    "company_url": "https://simplify.jobs/c/Overwatch-Imaging",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Loblaw Companies",
+    "id": "f12edd28-7430-4c0d-9db0-ed7461757328",
+    "title": "Master Data Analyst Co-op",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798748118,
+    "date_posted": 1798675200,
+    "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
+    "locations": [
+      "Toronto, ON, Canada"
+    ],
+    "company_url": "https://simplify.jobs/c/Loblaw-Companies",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
     "date_updated": 1798747839,
     "url": "https://go.vansh.nyc/2dU",
     "locations": [
@@ -39,6 +248,112 @@
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Samsung Research America",
+    "id": "1457a02c-1772-4874-861c-89d16e371539",
+    "title": "Information-Theoretic Foundations of On-Device Intelligence Intern",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798747769,
+    "date_posted": 1798731291,
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002",
+    "locations": [
+      "Plano, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/Samsung-Research-America",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Samsung Research America",
+    "id": "4ffc06ee-80d7-4698-aec2-949646b0499a",
+    "title": "Summer Intern - AI Wireless Research",
+    "active": true,
+    "terms": [
+      "Summer 2027"
+    ],
+    "date_updated": 1798747767,
+    "date_posted": 1798734438,
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002",
+    "locations": [
+      "Plano, TX"
+    ],
+    "company_url": "https://simplify.jobs/c/Samsung-Research-America",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "AI/ML/Data",
+    "company_name": "Microsoft",
+    "id": "0a47b375-9aec-49a6-a569-720296f7b702",
+    "title": "Research Intern - Azure Research, Systems",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798747585,
+    "date_posted": 1798747462,
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
+    "locations": [
+      "United States"
+    ],
+    "company_url": "https://simplify.jobs/c/Microsoft",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "source": "Simplify",
+    "category": "Product",
+    "company_name": "Greenheck Group",
+    "id": "93639a2f-fa8a-4b59-bf8f-2a2af24a68d7",
+    "title": "Product Application Engineer Co-op",
+    "active": true,
+    "terms": [
+      "Spring 2027"
+    ],
+    "date_updated": 1798747406,
+    "date_posted": 1796947200,
+    "url": "https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Product-Application-Engineer-Co-op-Opportunities_JR105141",
+    "locations": [
+      "Schofield, WI"
+    ],
+    "company_url": "https://simplify.jobs/c/Greenheck-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [
+      "Bachelor's"
+    ],
+    "_sources": [
+      "simplify-2026"
     ]
   },
   {
@@ -130480,49 +130795,6 @@
     ]
   },
   {
-    "date_updated": 1795212901,
-    "url": "https://go.vansh.nyc/1F4",
-    "locations": [
-      "Torrance, CA",
-      "Austin, TX"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "EP Wealth Advisors",
-    "title": "Data AI Engineering Intern",
-    "source": "vanshb03",
-    "id": "fe88cef0-23c1-4d51-aa26-75750cb11957",
-    "date_posted": 1794427639,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1795212901,
-    "url": "https://go.vansh.nyc/1F5",
-    "locations": [
-      "Torrance, CA"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "EP Wealth Advisors",
-    "title": "Cybersecurity Intern",
-    "source": "vanshb03",
-    "id": "4a46cd93-2828-4d43-a132-195d96e38ec2",
-    "date_posted": 1794428003,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
     "date_updated": 1795211325,
     "url": "https://go.vansh.nyc/ho",
     "locations": [
@@ -228497,27 +228769,6 @@
   },
   {
     "date_updated": 1793015500,
-    "url": "https://go.vansh.nyc/Ej",
-    "locations": [
-      "Ottawa, Canada"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "Marvell",
-    "title": "Firmware Engineer Intern",
-    "source": "vanshb03",
-    "id": "69692a6f-7e4d-43a2-9949-fda0d7cd1514",
-    "date_posted": 1790899200,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Winter",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1793015500,
     "url": "https://go.vansh.nyc/Ev",
     "locations": [
       "Richardson, TX"
@@ -241401,48 +241652,6 @@
     "title": "HVP Certification Engineer Intern",
     "source": "vanshb03",
     "id": "dcc502c1-b98a-48de-b6ea-2881924b5a9d",
-    "date_posted": 1792627200,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1792717375,
-    "url": "https://go.vansh.nyc/fm",
-    "locations": [
-      "New York, NY"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "CVS Health",
-    "title": "Data Science Intern, Innovation & Technology",
-    "source": "vanshb03",
-    "id": "bef7c977-9930-4961-afde-aa1ba532ca82",
-    "date_posted": 1792627200,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1792717375,
-    "url": "https://go.vansh.nyc/fn",
-    "locations": [
-      "New York, NY"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "CVS Health",
-    "title": "Software Engineering: Data & Intelligence Intern, Innovation & Technology",
-    "source": "vanshb03",
-    "id": "df039203-dacc-46bf-95d1-5a5bb2cd13ea",
     "date_posted": 1792627200,
     "company_url": "",
     "is_visible": true,
@@ -355336,7 +355545,7 @@
     "company_name": "Zions Bank",
     "id": "a8f74022-e7f9-431a-a969-0b7d525a735c",
     "title": "Quantitative Modeling Analyst Intern - Corporate Quantitative Analytics",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],

@@ -1,17 +1,22 @@
-# Data Science, AI & Machine Learning (2228)
+# Data Science, AI & Machine Learning (2233)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Overwatch Imaging](https://overwatchimaging.bamboohr.com/careers/102/) | Computer Vision Intern - Computer Vision/AI | Hood River, OR | N/A | 2026-12-31 | 0 | simplify-2026 |
+| [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557168499) | Research Intern - Azure Research, Systems | United States | N/A | 2026-12-31 | 0 | simplify-2026 |
 | [Synopsys](https://synopsys.avature.net/careers/JobDetail/20046) | Technical-Engineering Intern | Morrisville, NC | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
 | [Great West Casualty Company](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906) | Data Science Intern | South Sioux City, NE, Sioux City, IA | N/A | 2026-12-31 | 0 | simplify-2026 |
+| [Samsung Research America](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) | Summer Intern - AI Wireless Research | Plano, TX | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
+| [Samsung Research America](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002) | Information-Theoretic Foundations of On-Device Intelligence Intern | Plano, TX | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
 | [Shamrock Trading](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) | Analytics Engineer Intern | Overland Park, KS | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557168603) | Research Intern - Large Language Model Foundations | Redmond, WA | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
 | [WCIRB California](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb244608-e6f4-40bb-bc83-efdedb8af462&jobId=9201289431485_1&requisitionId=9201289431485_1) | Data Research Intern - Data Analytics | SF | Winter 2027 | 2026-12-31 | 0 | simplify-2026 |
 | [WK Kellogg Co](https://jobs.wkkellogg.com/us/en/job/18385) | Sales Planning Analyst Intern | Battle Creek, MI | N/A | 2026-12-31 | 0 | simplify-2026 |
 | [The Church of Jesus Christ of Latter-day Saints](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723) | Data Scientist Intern | Salt Lake City, UT | N/A | 2026-12-31 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [The Church of Jesus Christ of Latter-day Saints](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728) | Data Analytics Intern - Meetinghouse Facilities | Salt Lake City, UT | N/A | 2026-12-31 | 0 | simplify-2026 |
+| [Loblaw Companies](https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437) | Master Data Analyst Co-op | Toronto, ON, Canada | N/A | 2026-12-31 | 0 | simplify-2026 |
 | [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632) | Summer Intern - R&D Autonomous Lab Accelerator | South SF | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
 | [Empower](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444) | Data Scientist Intern | Greenwood Village, CO | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
 | [The Venetian Resort Las Vegas](https://careers.venetianlasvegas.com/us/en/job/56905) | Enterprise Analytics Intern | Las Vegas, NV | N/A | 2026-12-30 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |

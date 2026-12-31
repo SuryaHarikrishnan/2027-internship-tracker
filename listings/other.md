@@ -1,9 +1,10 @@
-# Other (2249)
+# Other (2245)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Overwatch Imaging](https://go.vansh.nyc/2dW) | Computer Vision Intern, Computer Vision/AI | Hood River, OR |  | 2026-12-31 | 0 | vanshb03-2026, vanshb03-2027 |
 | [ICCU](https://go.vansh.nyc/2dU) | Software Development Intern | Meridian, ID |  | 2026-12-31 | 0 | vanshb03-2026, vanshb03-2027 |
 | [ICCU](https://go.vansh.nyc/2dV) | Software Development Intern | Chubbuck, ID |  | 2026-12-31 | 0 | vanshb03-2026, vanshb03-2027 |
 | [PanAgora](https://go.vansh.nyc/2dR) | Data Scientist Intern | Greenwood Village, CO |  | 2026-12-31 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -1128,8 +1129,6 @@
 | [Zoox](https://go.vansh.nyc/1QB) | Firmware Engineer Intern, FW Core System Services | Foster City, CA, San Diego, CA, Seattle, WA |  | 2026-11-11 | 50 | vanshb03-2026, vanshb03-2027 |
 | [Celestica](https://go.vansh.nyc/1Qw) | Student Intern, Analytics Centre of Excellence | Toronto, Canada |  | 2026-11-11 | 50 | vanshb03-2026, vanshb03-2027 |
 | [AeroVironment](https://go.vansh.nyc/1vd) | Software Engineering Intern | Lawrence, KS |  | 2026-11-11 | 50 | vanshb03-2026, vanshb03-2027 |
-| [EP Wealth Advisors](https://go.vansh.nyc/1F5) | Cybersecurity Intern | Torrance, CA |  | 2026-11-11 | 50 | vanshb03-2026, vanshb03-2027 |
-| [EP Wealth Advisors](https://go.vansh.nyc/1F4) | Data AI Engineering Intern | Torrance, CA, Austin, TX |  | 2026-11-11 | 50 | vanshb03-2026, vanshb03-2027 |
 | [Paccar](https://go.vansh.nyc/1x9) | Data Engineering Intern | United States |  | 2026-11-11 | 50 | vanshb03-2026, vanshb03-2027 |
 | [Lynco Products](https://go.vansh.nyc/1x8) | Front End Development Intern | West Milan, IL |  | 2026-11-11 | 50 | vanshb03-2026, vanshb03-2027 |
 | [Koniag Cyber Solutions](https://go.vansh.nyc/1x7) | AI Operations Intern | Minneapolis, MN |  | 2026-11-11 | 50 | vanshb03-2026, vanshb03-2027 |
@@ -1778,8 +1777,6 @@
 | [Ricoh](https://go.vansh.nyc/Vm) | SW Engineer Intern | Boulder, CO |  | 2026-10-22 | 70 | vanshb03-2026, vanshb03-2027 |
 | [Aptiv](https://go.vansh.nyc/f8) | HVP/Certification Engineer Intern | Kanata, Canada |  | 2026-10-22 | 70 | vanshb03-2026, vanshb03-2027 |
 | [Aptiv](https://go.vansh.nyc/fa) | HVP Certification Engineer Intern | Kanata, Canada |  | 2026-10-22 | 70 | vanshb03-2026, vanshb03-2027 |
-| [CVS Health](https://go.vansh.nyc/fm) | Data Science Intern, Innovation & Technology | New York, NY |  | 2026-10-22 | 70 | vanshb03-2026, vanshb03-2027 |
-| [CVS Health](https://go.vansh.nyc/fn) | Software Engineering: Data & Intelligence Intern, Innovation & Technology | New York, NY |  | 2026-10-22 | 70 | vanshb03-2026, vanshb03-2027 |
 | [Microsoft](https://go.vansh.nyc/e6) | Software Engineer Intern, Security & Identity | Cambridge, MA |  | 2026-10-21 | 71 | vanshb03-2026, vanshb03-2027 |
 | [Qualcomm](https://go.vansh.nyc/dY) | Edge AI and Display Hardware Architecture Intern | Markham, ON, Canada |  | 2026-10-21 | 71 | vanshb03-2026, vanshb03-2027 |
 | [John Deere](https://go.vansh.nyc/dW) | Software Engineer Student Intern, Product Engineering | Cary, NC |  | 2026-10-21 | 71 | vanshb03-2026, vanshb03-2027 |
@@ -1984,7 +1981,6 @@
 | [General Motors](https://go.vansh.nyc/1sp) | Machine Learning Engineer Intern, AV/AI Platform | Sunnyvale, CA |  | 2026-10-02 | 90 | vanshb03-2026, vanshb03-2027 |
 | [Vanguard](https://go.vansh.nyc/1nK) | College to Corporate IT Intern, Application Development | Malvern, PA |  | 2026-10-02 | 90 | vanshb03-2026, vanshb03-2027 |
 | [Vanguard](https://go.vansh.nyc/1nL) | IT Intern, Application Development | Charlotte, NC |  | 2026-10-02 | 90 | vanshb03-2026, vanshb03-2027 |
-| [Marvell](https://go.vansh.nyc/Ej) | Firmware Engineer Intern | Ottawa, Canada |  | 2026-10-02 | 90 | vanshb03-2026, vanshb03-2027 |
 | [Amazon](https://go.vansh.nyc/g0) | Software Development Engineer Intern, Embedded Systems | Seattle, WA |  | 2026-10-02 | 90 | vanshb03-2026, vanshb03-2027 |
 | [Bedrock Robotics](https://go.vansh.nyc/1Qn) | Product Intern | San Francisco, CA |  | 2026-10-01 | 91 | vanshb03-2026, vanshb03-2027 |
 | [Hudson River Trading](https://go.vansh.nyc/QI) | FPGA Verification and Developer Intern | New York, NY |  | 2026-10-01 | 91 | vanshb03-2026, vanshb03-2027 |
