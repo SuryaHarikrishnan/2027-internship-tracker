@@ -1,15 +1,19 @@
-# Data Science, AI & Machine Learning (2226)
+# Data Science, AI & Machine Learning (2228)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Synopsys](https://synopsys.avature.net/careers/JobDetail/20046) | Technical-Engineering Intern | Morrisville, NC | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
+| [Great West Casualty Company](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906) | Data Science Intern | South Sioux City, NE, Sioux City, IA | N/A | 2026-12-31 | 0 | simplify-2026 |
 | [Shamrock Trading](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) | Analytics Engineer Intern | Overland Park, KS | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
 | [Microsoft](https://apply.careers.microsoft.com/careers/job/1970393557168603) | Research Intern - Large Language Model Foundations | Redmond, WA | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
 | [WCIRB California](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb244608-e6f4-40bb-bc83-efdedb8af462&jobId=9201289431485_1&requisitionId=9201289431485_1) | Data Research Intern - Data Analytics | SF | Winter 2027 | 2026-12-31 | 0 | simplify-2026 |
 | [WK Kellogg Co](https://jobs.wkkellogg.com/us/en/job/18385) | Sales Planning Analyst Intern | Battle Creek, MI | N/A | 2026-12-31 | 0 | simplify-2026 |
 | [The Church of Jesus Christ of Latter-day Saints](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723) | Data Scientist Intern | Salt Lake City, UT | N/A | 2026-12-31 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [The Church of Jesus Christ of Latter-day Saints](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728) | Data Analytics Intern - Meetinghouse Facilities | Salt Lake City, UT | N/A | 2026-12-31 | 0 | simplify-2026 |
+| [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632) | Summer Intern - R&D Autonomous Lab Accelerator | South SF | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
+| [Empower](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444) | Data Scientist Intern | Greenwood Village, CO | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
 | [The Venetian Resort Las Vegas](https://careers.venetianlasvegas.com/us/en/job/56905) | Enterprise Analytics Intern | Las Vegas, NV | N/A | 2026-12-30 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [The Venetian Resort Las Vegas](https://careers.venetianlasvegas.com/us/en/job/56904) | WFM & Labor Analytics Intern | Las Vegas, NV | N/A | 2026-12-30 | 1 | simplify-2026 |
 | [Idaho National Laboratory](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2520) | NRIC SI Solutions Intern | Idaho Falls, ID | Summer 2027 | 2026-12-30 | 1 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -915,7 +919,6 @@
 | [Mubit](https://jobs.ashbyhq.com/mubit/49b1c4d0-0a92-48a8-9208-1b2fbfeb76e5/application?embed=true) | Research Intern | SF | N/A | 2026-12-02 | 29 | simplify-2026 |
 | [Granite Construction](https://granite.wd1.myworkdayjobs.com/careers/job/Watsonville-California/People-Analytics-Intern--Data-Engineering-_R0000008545) | People Analytics Intern - Data Engineering | Watsonville, CA | N/A | 2026-12-02 | 29 | simplify-2026 |
 | [Sony](https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Remote---California/Research-Intern-on-Generative-and-Protective-AI-for-Content-Creation_JR-119975) | Research Intern on Generative and Protective AI for Content Creation | California, Washington, DC, Connecticut, Florida, Virginia, NYC, Massachusetts, New Jersey | N/A | 2026-12-02 | 29 | simplify-2026 |
-| [Veradigm](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224) | Client Success Analytics Intern | Raleigh, NC | Spring 2027 | 2026-12-02 | 29 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) | Software Engineer Intern - AI Inference Systems | Canada, Remote in Canada | Summer 2027 | 2026-12-02 | 29 | simplify-2026 |
 | [W.R. Berkley](https://careers-berkley.icims.com/jobs/15835/job?mobile=true&needsRedirect=false) | Data Science Intern | Chesterfield, MO | N/A | 2026-12-02 | 29 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [General Dynamics Mission Systems](https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false) | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC, Chantilly, VA, Pittsfield, MA, Scottsdale, AZ | N/A | 2026-12-02 | 29 | simplify-2026, vanshb03-2026, vanshb03-2027 |
@@ -1048,7 +1051,6 @@
 | [Great American Insurance Company](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904) | Predictive Analytics Intern | Cincinnati, OH | Summer 2027 | 2026-11-23 | 38 | simplify-2026 |
 | [Analog Devices](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Robot-Learning-Engineer-Intern_R269543) | Robot Learning Engineer Intern | San Jose, CA, United States | N/A | 2026-11-23 | 38 | simplify-2026 |
 | [Federal Home Loan Bank of Indianapolis](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Data-Platform-Engineer-Intern_R646) | Data Platform Engineer Intern | Indianapolis, IN | N/A | 2026-11-23 | 38 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [The Toro Company](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932) | Data Science Intern | Bloomington, MN | Summer 2027 | 2026-11-23 | 38 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [First PREMIER Bank](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Collections-Analytics-Internship_R-565) | Collections Analytics Intern | Sioux Falls, SD | N/A | 2026-11-23 | 38 | simplify-2026 |
 | [First PREMIER Bank](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Financial-Modeling---Analysis-Internship_R-517-1) | Financial Modeling & Analysis Intern | Sioux Falls, SD | N/A | 2026-11-23 | 38 | simplify-2026 |
 | [Lifeway](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false) | Summer Internship - Business Intelligence | Remote in USA | Summer 2027 | 2026-11-23 | 38 | simplify-2026 |

@@ -8,12 +8,12 @@ Ranked by freshness + company tier + role category.
 
 | # | Company | Role | Location | Terms | Date Posted | Apply |
 |---|---|---|---|---|---|---|
-| 1 | **Microsoft** | Research Intern, Azure Research - Systems | Redmond, WA |  | 2026-12-31 (0d ago) | [Apply](https://go.vansh.nyc/2dO) |
-| 2 | **Tesla** | Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain | Palo Alto, CA, Fremont, CA | Summer 2027 | 2026-12-30 (1d ago) | [Apply](https://www.tesla.com/careers/search/job/292731) |
-| 3 | **Salesforce** | Product Management Intern, Enterprise Security | Seattle, WA, San Francisco, CA, Bellevue, WA |  | 2026-12-29 (2d ago) | [Apply](https://go.vansh.nyc/2cL) |
-| 4 | **NVIDIA** | Product Management MBA Intern - Gaming, Content Creation, And PC AI | United States | Summer 2027 | 2026-12-28 (3d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420) |
-| 5 | **Amazon** | Economics Apprentice - Amazon Economics | Seattle, WA | Summer 2027 | 2026-12-28 (3d ago) | [Apply](https://amazon.jobs/en/jobs/10637940/economics-apprentice-amazon-economics) |
-| 6 | **Genentech** | Public Affairs & Access: Evidence for Access Intern - Technical Institute | South SF | Summer 2027 | 2026-12-29 (2d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Evidence-for-Access--Technical-Institute_202612-131036) |
+| 1 | **Amazon** | Cloud Hardware Development Engineer Intern | Seattle, WA, Cupertino, CA, Denver, CO | Summer 2027 | 2026-12-31 (0d ago) | [Apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) |
+| 2 | **Microsoft** | Research Intern, Azure Research - Systems | Redmond, WA |  | 2026-12-31 (0d ago) | [Apply](https://go.vansh.nyc/2dO) |
+| 3 | **Tesla** | Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain | Palo Alto, CA, Fremont, CA | Summer 2027 | 2026-12-30 (1d ago) | [Apply](https://www.tesla.com/careers/search/job/292731) |
+| 4 | **Salesforce** | Product Management Intern, Enterprise Security | Seattle, WA, San Francisco, CA, Bellevue, WA |  | 2026-12-29 (2d ago) | [Apply](https://go.vansh.nyc/2cL) |
+| 5 | **NVIDIA** | Product Management MBA Intern - Gaming, Content Creation, And PC AI | United States | Summer 2027 | 2026-12-28 (3d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420) |
+| 6 | **Genentech** | Summer Intern - R&D Autonomous Lab Accelerator | South SF | Summer 2027 | 2026-12-31 (0d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632) |
 | 7 | **Qualcomm** | Machine Learning / AI Engineer Intern, Government Technologies | Boulder, CO, San Diego, CA |  | 2026-12-29 (2d ago) | [Apply](https://go.vansh.nyc/2cC) |
 | 8 | **Adobe** | GTM AI Engineer Intern | San Jose, CA | Summer 2027 | 2026-12-23 (8d ago) | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
 | 9 | **Meta** | Research Intern - Machine Perception for Input and Interaction, PhD | Sunnyvale, CA | N/A | 2026-12-22 (9d ago) | [Apply](https://www.metacareers.com/jobs/954075164459022) |
@@ -22,7 +22,7 @@ Ranked by freshness + company tier + role category.
 | 12 | **Apple** | Data Science Intern - Data Science and Evaluation Methods, Siri Agentic Evaluation | Cambridge, UK | N/A | 2026-12-18 (13d ago) | [Apply](https://jobs.apple.com/en-us/details/200701681) |
 | 13 | **Boston Dynamics** | Software Engineer Intern - Multiple Teams | Waltham, MA | Summer 2027 | 2026-12-18 (13d ago) | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
 | 14 | **Netflix** | Internet Measurement Research Intern - Openconnect Edge & Traffic Control | LA, Los Gatos, CA | Summer 2027 | 2026-12-18 (13d ago) | [Apply](https://explore.jobs.netflix.net/careers/job/790320171999) |
-| 15 | **CNH Industrial** | Firmware Software Intern | Oak Brook, IL | Summer 2027 | 2026-12-31 (0d ago) | [Apply](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) |
+| 15 | **ICCU** | Software Development Intern | Meridian, ID |  | 2026-12-31 (0d ago) | [Apply](https://go.vansh.nyc/2dU) |
 
 ## 🚀 Top 5 Startups — YC-backed, actively hiring
 
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Dedalus Labs** | Systems Engineer Intern | SF | Winter 2026 | 2026-09-02 (120d ago) | [Apply](https://jobs.ashbyhq.com/dedalus-labs/6037de96-d9c7-418f-ad23-56bb327225a6/application?embed=true) |
 
 ---
-*Generated 2026-12-31 16:49 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2026-12-31 20:20 UTC — rankings update with each refresh. See [README](README.md) for all listings.*

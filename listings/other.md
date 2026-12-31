@@ -1,9 +1,12 @@
-# Other (2245)
+# Other (2249)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [ICCU](https://go.vansh.nyc/2dU) | Software Development Intern | Meridian, ID |  | 2026-12-31 | 0 | vanshb03-2026, vanshb03-2027 |
+| [ICCU](https://go.vansh.nyc/2dV) | Software Development Intern | Chubbuck, ID |  | 2026-12-31 | 0 | vanshb03-2026, vanshb03-2027 |
+| [PanAgora](https://go.vansh.nyc/2dR) | Data Scientist Intern | Greenwood Village, CO |  | 2026-12-31 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Microsoft](https://go.vansh.nyc/2dO) | Research Intern, Azure Research - Systems | Redmond, WA |  | 2026-12-31 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Brown & Brown Insurance](https://go.vansh.nyc/2dE) | Technology Solutions Intern | Plano, TX |  | 2026-12-31 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Qualitest](https://go.vansh.nyc/2dy) | Software Development Intern | Remote, United States |  | 2026-12-30 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -153,6 +156,7 @@
 | [West Monroe](https://go.vansh.nyc/28U) | Cybersecurity & Cloud and Infrastructure Consulting Intern | Los Angeles, CA |  | 2026-12-23 | 8 | vanshb03-2026, vanshb03-2027 |
 | [West Monroe](https://go.vansh.nyc/28V) | Cybersecurity & Cloud and Infrastructure Consulting Intern | Chicago, IL |  | 2026-12-23 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Koniag Cyber Solutions](https://go.vansh.nyc/28S) | Cybersecurity Intern | Grand Rapids, MI |  | 2026-12-23 | 8 | vanshb03-2026, vanshb03-2027 |
+| [TRYP Hotels](https://go.vansh.nyc/2dT) | Information Technology Intern | Orlando, FL |  | 2026-12-23 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Pegasystems](https://go.vansh.nyc/291) | UI Engineering Intern | United States |  | 2026-12-23 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Pegasystems](https://go.vansh.nyc/292) | Software Engineering Intern, Customer Service and GenAI | Waltham, MA |  | 2026-12-23 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Pegasystems](https://go.vansh.nyc/293) | Product Management Intern | Waltham, MA |  | 2026-12-23 | 8 | vanshb03-2026, vanshb03-2027 |

@@ -1,9 +1,11 @@
-# Hardware Engineering (975)
+# Hardware Engineering (976)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Amazon](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) | Cloud Hardware Development Engineer Intern | Seattle, WA, Cupertino, CA, Denver, CO | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
+| [RosaicLabs](https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c/apply) | Platforms Intern | Santa Clara, CA | N/A | 2026-12-31 | 0 | simplify-2026 |
 | [CNH Industrial](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) | Firmware Software Intern | Oak Brook, IL | Summer 2027 | 2026-12-31 | 0 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [CNH Industrial](https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors) | Geomatics Engineer Intern | Calgary, AB, Canada | Summer 2027 | 2026-12-31 | 0 | simplify-2026 |
 | [Teradyne](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors) | Design Engineer Co-op | North Reading, MA | Spring 2027 | 2026-12-31 | 0 | simplify-2026 |
@@ -82,7 +84,6 @@
 | [MACOM](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3699/application?c=macomtech) | Digital Circuit Design Engineer Intern | Newport Beach, CA | N/A | 2026-12-26 | 5 | simplify-2026 |
 | [MACOM](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3684/application?c=macomtech) | Acoustic Wave Device Modeling and Design Intern | Lowell, MA | N/A | 2026-12-26 | 5 | simplify-2026 |
 | [MACOM](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3680/application?c=macomtech) | RF Electrical Engineer Diode Product Engineering Intern | Lowell, MA | N/A | 2026-12-26 | 5 | simplify-2026 |
-| [MACOM](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3695/application?c=macomtech) | GaN Device Characterization & Modeling Intern | Lowell, MA | N/A | 2026-12-26 | 5 | simplify-2026 |
 | [MACOM](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3756/application?c=macomtech) | Device Integration Engineer Intern | Lowell, MA | N/A | 2026-12-26 | 5 | simplify-2026 |
 | [MACOM](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3780/application?c=macomtech) | Semiconductor Process & Device Failure Analysis Intern | Durham, NC | N/A | 2026-12-26 | 5 | simplify-2026 |
 | [MACOM](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3682/application?c=macomtech) | Reliability Engineering Intern | Lowell, MA | N/A | 2026-12-26 | 5 | simplify-2026 |
