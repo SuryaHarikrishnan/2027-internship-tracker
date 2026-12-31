@@ -1,9 +1,10 @@
-# Other (2246)
+# Other (2245)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Microsoft](https://go.vansh.nyc/2dO) | Research Intern, Azure Research - Systems | Redmond, WA |  | 2026-12-31 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Brown & Brown Insurance](https://go.vansh.nyc/2dE) | Technology Solutions Intern | Plano, TX |  | 2026-12-31 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Qualitest](https://go.vansh.nyc/2dy) | Software Development Intern | Remote, United States |  | 2026-12-30 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Univera Healthcare](https://go.vansh.nyc/2dq) | AI Engineering Intern | Rochester, NY, De Witt, NY, Utica, NY, Albany, NY, Binghamton, NY, Buffalo, NY |  | 2026-12-30 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -1013,7 +1014,6 @@
 | [Highmark Health](https://go.vansh.nyc/1AK) | Technical Analyst Intern, enGen Undergraduate | Pittsburgh, PA |  | 2026-11-16 | 45 | vanshb03-2026, vanshb03-2027 |
 | [Minitab](https://go.vansh.nyc/1Ax) | Software Engineering Intern | State College, PA |  | 2026-11-16 | 45 | vanshb03-2026, vanshb03-2027 |
 | [Toyota Research Institute](https://go.vansh.nyc/1Au) | Robotics Intern, World Models, Multimodal Sensing | Cambridge, MA |  | 2026-11-16 | 45 | vanshb03-2026, vanshb03-2027 |
-| [ICONIQ Capital](https://go.vansh.nyc/1KP) | Engineering Intern | San Francisco, CA |  | 2026-11-16 | 45 | vanshb03-2026, vanshb03-2027 |
 | [Pacific Fusion](https://go.vansh.nyc/1Ao) | HPC/DevOps Engineering Intern | San Leandro, CA |  | 2026-11-16 | 45 | vanshb03-2026, vanshb03-2027 |
 | [PTC](https://go.vansh.nyc/1Bl) | Onshape Performance Engineering Intern | Boston, MA |  | 2026-11-16 | 45 | vanshb03-2026, vanshb03-2027 |
 | [M3 USA](https://go.vansh.nyc/1An) | Quality Engineering Intern, SDET | Lawrenceville, GA |  | 2026-11-16 | 45 | vanshb03-2026, vanshb03-2027 |
@@ -1177,7 +1177,6 @@
 | [Peripheral](https://go.vansh.nyc/1rj) | Robotics Engineering Intern, Capture Systems | Toronto, Canada |  | 2026-11-10 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Peripheral](https://go.vansh.nyc/1rk) | Embedded Systems Engineering Intern, Capture Systems | Toronto, Canada |  | 2026-11-10 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Peripheral](https://go.vansh.nyc/1rl) | ML Research Intern, Reconstruction | Toronto, Canada |  | 2026-11-10 | 51 | vanshb03-2026, vanshb03-2027 |
-| [Uplimit](https://go.vansh.nyc/1rm) | Software Engineer Intern | United States |  | 2026-11-10 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Addepar](https://go.vansh.nyc/1rX) | AI Engineering Intern | New York, NY |  | 2026-11-10 | 51 | vanshb03-2026, vanshb03-2027 |
 | [Addepar](https://go.vansh.nyc/1rW) | Software Engineering Intern | New York, NY |  | 2026-11-10 | 51 | vanshb03-2026, vanshb03-2027 |
 | [AFL](https://go.vansh.nyc/1qw) | Business Intelligence (BI) Co-op | Duncan, SC |  | 2026-11-10 | 51 | vanshb03-2026, vanshb03-2027 |
