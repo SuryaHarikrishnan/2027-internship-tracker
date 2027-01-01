@@ -1,9 +1,11 @@
-# Product Management (287)
+# Product Management (286)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [The Church of Jesus Christ of Latter-day Saints](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290) | Product Management Technical Intern | Riverton, UT | Summer 2027, Fall 2027 | 2027-01-01 | 0 | simplify-2026 |
+| [ASTM International](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1) | Product Management Intern | Remote in USA | Summer 2027 | 2027-01-01 | 0 | simplify-2026 |
 | [Hypertherm Associates](https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Hanover-NH/Product-Marketing-Summer-Fall-Internship---Laser-Business--6-month-Co-Op-_R4221) | Product Marketing Co-op Intern - Laser Business | Lebanon, NH, Hanover, NH | Summer 2027, Fall 2027 | 2026-12-31 | 1 | simplify-2026 |
 | [TE Connectivity](https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors) | Product Manager Intern | Middletown, PA | Summer 2027 | 2026-12-30 | 2 | simplify-2026 |
 | [Brooks Running](https://careers.brooksrunning.com/us/en/job/P-100094) | Footwear Product Line Management Intern | Seattle, WA | Summer 2027 | 2026-12-30 | 2 | simplify-2026 |
@@ -19,7 +21,6 @@
 | [CLEAR](https://job-boards.greenhouse.io/clear/jobs/8507034) | Product Intern | NYC | Summer 2027 | 2026-12-27 | 5 | simplify-2026 |
 | [American Society of Anesthesiologists](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) | Quality Summer Intern - Product Management | Schaumburg, IL | Summer 2027 | 2026-12-26 | 6 | simplify-2026 |
 | [Boats Group](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af) | Product Manager Intern | Miami, FL | Summer 2027 | 2026-12-26 | 6 | simplify-2026 |
-| [New York Power Authority](https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors) | Product Development Intern | White Plains, NY | Summer 2027 | 2026-12-26 | 6 | simplify-2026 |
 | [St. Louis CITY SC](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6) | Product Management Intern | St. Louis, MO | Summer 2027 | 2026-12-26 | 6 | simplify-2026 |
 | [Autodesk](https://autodesk.eightfold.ai/careers/job/1443154162149) | Product Management Intern - Manufacturing | Toronto, ON, Canada | Winter 2027 | 2026-12-25 | 7 | simplify-2026 |
 | [BetaNXT](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105) | Product Management Intern | NYC | Summer 2027 | 2026-12-25 | 7 | simplify-2026 |
@@ -235,8 +236,6 @@
 | [Intuit](https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632) | Product Manager Intern | Mountain View, CA, San Diego, CA | Summer 2027 | 2026-09-14 | 109 | simplify-2026 |
 | [Lowe's](https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Digital-Product-Management---Undergrad-Internship---Summer-2027_JR-02645845) | Digital Product Management Intern | Charlotte, NC | Summer 2026 | 2026-09-14 | 109 | simplify-2026 |
 | [Emerson Electric](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010799) | Software Product Management Intern | Austin, TX | Winter 2026 | 2026-09-11 | 112 | simplify-2026 |
-| [Navy Federal](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32459) | Summer Associate Intern - Digital Payments Strategist | Pensacola, FL, Vienna, VA | Summer 2027 | 2026-09-09 | 114 | simplify-2026 |
-| [Navy Federal](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32361) | Product Strategist Intern - Student Loans | Vienna, VA | Summer 2027 | 2026-09-09 | 114 | simplify-2026 |
 | [TikTok](https://lifeattiktok.com/search/7649673091993454853) | Product Manager Intern | San Jose, CA | Summer 2026 | 2026-09-09 | 114 | simplify-2026 |
 | [RF-SMART](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008) | Product Strategy Intern | Jacksonville, FL | Summer 2027 | 2026-09-08 | 115 | simplify-2026 |
 | [ID.me](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003) | Product Intern | Mountain View, CA | Summer 2027 | 2026-09-08 | 115 | simplify-2026 |
