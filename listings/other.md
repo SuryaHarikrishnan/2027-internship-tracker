@@ -1,4 +1,4 @@
-# Other (2238)
+# Other (2239)
 
 [← back to index](../README.md)
 
@@ -13,6 +13,7 @@
 | [ICCU](https://go.vansh.nyc/2dV) | Software Development Intern | Chubbuck, ID |  | 2026-12-31 | 1 | vanshb03-2026, vanshb03-2027 |
 | [PanAgora](https://go.vansh.nyc/2dR) | Data Scientist Intern | Greenwood Village, CO |  | 2026-12-31 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Microsoft](https://go.vansh.nyc/2dO) | Research Intern, Azure Research - Systems | Redmond, WA |  | 2026-12-31 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Applied Technical Services](https://go.vansh.nyc/2e9) | Cyber Security Intern | Colorado Springs, CO |  | 2026-12-31 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Brown & Brown Insurance](https://go.vansh.nyc/2dE) | Technology Solutions Intern | Plano, TX |  | 2026-12-31 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Qualitest](https://go.vansh.nyc/2dy) | Software Development Intern | Remote, United States |  | 2026-12-30 | 2 | vanshb03-2026, vanshb03-2027 |
 | [Univera Healthcare](https://go.vansh.nyc/2dq) | AI Engineering Intern | Rochester, NY, De Witt, NY, Utica, NY, Albany, NY, Binghamton, NY, Buffalo, NY |  | 2026-12-30 | 2 | vanshb03-2026, vanshb03-2027 |
