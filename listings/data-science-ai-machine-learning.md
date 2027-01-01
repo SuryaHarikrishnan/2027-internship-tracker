@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (2213)
+# Data Science, AI & Machine Learning (2212)
 
 [← back to index](../README.md)
 
@@ -502,7 +502,6 @@
 | [Kontoor Brands](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | Summer 2027 | 2026-12-18 | 14 | simplify-2026 |
 | [EPRI](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) | Data Science Student Employee Intern - Multiple Teams | Charlotte, NC | N/A | 2026-12-18 | 14 | simplify-2026 |
 | [Accenture](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863) | AI/ML Computational Scientist Intern | Boston, MA, Seattle, WA, Orlando, FL, Houston, TX, Nashville, TN, SF, Austin, TX, Detroit, MI, Cleveland, OH, LA, Miami, FL, Morristown, NJ, Dallas, TX, Raleigh, NC, Redmond, WA, Philadelphia, PA, Chicago, IL, Charlotte, NC, Arlington County, Arlington, VA, St. Louis, MO, Milwaukee, WI, Carmel, IN, Pittsburgh, PA, Sacramento, CA, Walnut Creek, CA, Kirkland, WA, Albany, NY, Scottsdale, AZ, Columbus, OH, Hartford, CT, Oklahoma City, OK, NYC, Minneapolis, MN, Denver, CO, Mountain View, CA, Atlanta, GA, San Diego, CA, St. Petersburg, FL, Cincinnati, OH, Overland Park, KS | N/A | 2026-12-18 | 14 | simplify-2026 |
-| [Genentech](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770) | Summer Intern: AI for Biology and Translation | SF | Summer 2027 | 2026-12-18 | 14 | simplify-2026 |
 | [MillerKnoll](https://millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1) | Product Data Intern | Holland, MI | Summer 2027 | 2026-12-18 | 14 | simplify-2026 |
 | [Kira Learning](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true) | AI Research Engineer Intern - Summer | SF, NYC | Summer 2027 | 2026-12-18 | 14 | simplify-2026 |
 | [Galderma](https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1) | Sales Capabilities Data Analyst Intern | Boston, MA | Summer 2027 | 2026-12-18 | 14 | simplify-2026 |

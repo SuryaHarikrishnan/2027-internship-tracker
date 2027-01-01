@@ -8,13 +8,13 @@ Ranked by freshness + company tier + role category.
 
 | # | Company | Role | Location | Terms | Date Posted | Apply |
 |---|---|---|---|---|---|---|
-| 1 | **Microsoft** | Research Intern - Azure Research, Systems | United States | N/A | 2026-12-31 (1d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168499) |
-| 2 | **Amazon** | Cloud Hardware Development Engineer Intern | Seattle, WA, Cupertino, CA, Denver, CO | Summer 2027 | 2026-12-31 (1d ago) | [Apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) |
-| 3 | **Tesla** | Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain | Palo Alto, CA, Fremont, CA | Summer 2027 | 2026-12-30 (2d ago) | [Apply](https://www.tesla.com/careers/search/job/292731) |
-| 4 | **Salesforce** | Product Management Intern, Enterprise Security | Seattle, WA, San Francisco, CA, Bellevue, WA |  | 2026-12-29 (3d ago) | [Apply](https://go.vansh.nyc/2cL) |
-| 5 | **IBM** | AI Native Hardware & Software Codesign Intern | San Jose, CA, Yorktown Heights, NY | Summer 2027 | 2026-12-31 (1d ago) | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488) |
-| 6 | **Genentech** | Summer Intern - R&D Autonomous Lab Accelerator | South SF | Summer 2027 | 2026-12-31 (1d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632) |
-| 7 | **NVIDIA** | Product Management MBA Intern - Gaming, Content Creation, And PC AI | United States | Summer 2027 | 2026-12-28 (4d ago) | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420) |
+| 1 | **NVIDIA** | Technical Program Management Intern | Santa Clara, CA |  | 2027-01-01 (0d ago) | [Apply](https://go.vansh.nyc/2e5) |
+| 2 | **Microsoft** | Research Intern - Azure Research, Systems | United States | N/A | 2026-12-31 (1d ago) | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557168499) |
+| 3 | **Amazon** | Cloud Hardware Development Engineer Intern | Seattle, WA, Cupertino, CA, Denver, CO | Summer 2027 | 2026-12-31 (1d ago) | [Apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) |
+| 4 | **Tesla** | Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain | Palo Alto, CA, Fremont, CA | Summer 2027 | 2026-12-30 (2d ago) | [Apply](https://www.tesla.com/careers/search/job/292731) |
+| 5 | **Salesforce** | Product Management Intern, Enterprise Security | Seattle, WA, San Francisco, CA, Bellevue, WA |  | 2026-12-29 (3d ago) | [Apply](https://go.vansh.nyc/2cL) |
+| 6 | **IBM** | AI Native Hardware & Software Codesign Intern | San Jose, CA, Yorktown Heights, NY | Summer 2027 | 2026-12-31 (1d ago) | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488) |
+| 7 | **Genentech** | Summer Intern - R&D Autonomous Lab Accelerator | South SF | Summer 2027 | 2026-12-31 (1d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632) |
 | 8 | **Qualcomm** | Machine Learning / AI Engineer Intern, Government Technologies | Boulder, CO, San Diego, CA |  | 2026-12-29 (3d ago) | [Apply](https://go.vansh.nyc/2cC) |
 | 9 | **Adobe** | GTM AI Engineer Intern | San Jose, CA | Summer 2027 | 2026-12-23 (9d ago) | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
 | 10 | **Meta** | Research Intern - Machine Perception for Input and Interaction, PhD | Sunnyvale, CA | N/A | 2026-12-22 (10d ago) | [Apply](https://www.metacareers.com/jobs/954075164459022) |
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Dedalus Labs** | Systems Engineer Intern | SF | Winter 2026 | 2026-09-02 (121d ago) | [Apply](https://jobs.ashbyhq.com/dedalus-labs/6037de96-d9c7-418f-ad23-56bb327225a6/application?embed=true) |
 
 ---
-*Generated 2027-01-01 13:59 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2027-01-01 16:57 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
