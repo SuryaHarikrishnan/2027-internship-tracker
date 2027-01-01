@@ -1,4 +1,4 @@
-# Quantitative Finance (173)
+# Quantitative Finance (172)
 
 [← back to index](../README.md)
 
@@ -22,7 +22,6 @@
 | [Burford Capital](https://apply.workable.com/burford-capital/j/620DED398F/apply) | Summer Analyst Intern | NYC | Summer 2027 | 2026-12-18 | 14 | simplify-2026 |
 | [Burford Capital](https://apply.workable.com/burford-capital/j/23CB1335AC/apply) | Summer Analyst Intern | London, UK | Summer 2027 | 2026-12-18 | 14 | simplify-2026 |
 | [Schonfeld](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) | Quantitative Research Intern | Greenwich, CT | Summer 2027 | 2026-12-17 | 15 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Man Group](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) | Systematic Quant Researcher Intern | London, UK | Winter 2027 | 2026-12-17 | 15 | simplify-2026 |
 | [Jain Global](https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/Houston-Texas/Commodities-Extern_JR100684) | Commodities Quantitative Research Extern Intern | London, UK, Houston, TX | N/A | 2026-12-17 | 15 | simplify-2026 |
 | [Royal Bank of Canada](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326) | Summer Markets Data Analyst Intern | Toronto, ON, Canada | Summer 2027 | 2026-12-16 | 16 | simplify-2026 |
 | [CDPQ](https://cdpq.wd10.myworkdayjobs.com/CDPQ-recrutement-universitaire/job/Montreal/Bassin-de-stages---Finance-quantitative--ds-septembre-2027-_R05235) | Quantitative Finance Intern | Montreal, QC, Canada | Fall 2027 | 2026-12-15 | 17 | simplify-2026 |

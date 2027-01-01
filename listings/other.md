@@ -1,9 +1,10 @@
-# Other (2240)
+# Other (2238)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Pollen](https://go.vansh.nyc/2e8) | Software Engineering Intern | New York, NY |  | 2027-01-01 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Adidas](https://go.vansh.nyc/2e3) | AI & Automation Engineering Intern, Software Engineering | Portland, OR |  | 2027-01-01 | 0 | vanshb03-2026, vanshb03-2027 |
 | [NVIDIA](https://go.vansh.nyc/2e5) | Technical Program Management Intern | Santa Clara, CA |  | 2027-01-01 | 0 | vanshb03-2026, vanshb03-2027 |
 | [Dollar Tree](https://go.vansh.nyc/2e4) | Merchandising Co-op, Advanced Analytics | Chesapeake, VA |  | 2027-01-01 | 0 | vanshb03-2026, vanshb03-2027 |
@@ -22,7 +23,6 @@
 | [PODS](https://go.vansh.nyc/2d7) | IT Data Analytics & Application Integration Intern | Clearwater, FL |  | 2026-12-30 | 2 | vanshb03-2026, vanshb03-2027 |
 | [DC Water](https://go.vansh.nyc/2d4) | Project Management Information Systems Analyst Intern | Washington, DC |  | 2026-12-30 | 2 | vanshb03-2026, vanshb03-2027 |
 | [DC Water](https://go.vansh.nyc/2cZ) | Engineering and Technical Services Planning Intern | Washington, DC |  | 2026-12-30 | 2 | vanshb03-2026, vanshb03-2027 |
-| [DC Water](https://go.vansh.nyc/2d0) | LFDC Inventory Data Intern | Washington, DC |  | 2026-12-30 | 2 | vanshb03-2026, vanshb03-2027 |
 | [DC Water](https://go.vansh.nyc/2d1) | IT-Data and Analytics Intern | Washington, DC |  | 2026-12-30 | 2 | vanshb03-2026, vanshb03-2027 |
 | [DC Water](https://go.vansh.nyc/2d3) | Innovation Intern | Washington, DC |  | 2026-12-30 | 2 | vanshb03-2026, vanshb03-2027 |
 | [DC Water](https://go.vansh.nyc/2dc) | GeoAI Infrastructure Resilience Intern | Washington, DC |  | 2026-12-30 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -348,7 +348,6 @@
 | [Keysight Technologies](https://go.vansh.nyc/21G) | Software Verification Engineering Intern | Santa Rosa, CA |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |
 | [Angi](https://go.vansh.nyc/21J) | Data Engineering Intern | Remote, United States |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |
 | [Scotiabank](https://go.vansh.nyc/21B) | Full Stack Developer Co-op, GBM Trade Floor Technology Consultant | Toronto, Canada |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |
-| [CohnReznick](https://go.vansh.nyc/22p) | Front-End Developer Intern | Austin, TX, Dallas, TX |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |
 | [Lands' End](https://go.vansh.nyc/21u) | IT Security and AI Intern | Dodgeville, WI |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |
 | [Corcept Therapeutics](https://go.vansh.nyc/21A) | Data Science & Engineering Intern, Market Planning & Operations | Redwood City, CA |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |
 | [Corcept Therapeutics](https://go.vansh.nyc/22v) | Biostatistics Intern | Redwood City, CA |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |
@@ -357,7 +356,6 @@
 | [ATSG](https://go.vansh.nyc/21s) | Enterprise Data Analytics Intern, ATG | Wilmington, OH |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |
 | [Lockheed Martin](https://go.vansh.nyc/22J) | Data Engineer Intern | Remote, United States |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |
 | [Lockheed Martin](https://go.vansh.nyc/22C) | Data Engineer Intern | Colorado Springs, CO |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |
-| [CohnReznick](https://go.vansh.nyc/22o) | Back-End Developer Intern | Boca Raton, FL, Jupiter, FL, Miami, FL, Sunrise, FL |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |
 | [TKFC LC](https://go.vansh.nyc/22n) | BI Intern | St. Louis, MO |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |
 | [Catholic Charities Of The Archdiocese](https://go.vansh.nyc/22k) | Development Analytics Intern, Fund Development | Houston, TX |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |
 | [CDPQ](https://go.vansh.nyc/2aQ) | Quantitative Finance Intern | Montreal, Canada |  | 2026-12-15 | 17 | vanshb03-2026, vanshb03-2027 |

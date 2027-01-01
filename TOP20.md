@@ -13,16 +13,16 @@ Ranked by freshness + company tier + role category.
 | 3 | **Amazon** | Cloud Hardware Development Engineer Intern | Seattle, WA, Cupertino, CA, Denver, CO | Summer 2027 | 2026-12-31 (1d ago) | [Apply](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) |
 | 4 | **Tesla** | Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain | Palo Alto, CA, Fremont, CA | Summer 2027 | 2026-12-30 (2d ago) | [Apply](https://www.tesla.com/careers/search/job/292731) |
 | 5 | **Salesforce** | Product Management Intern, Enterprise Security | Seattle, WA, San Francisco, CA, Bellevue, WA |  | 2026-12-29 (3d ago) | [Apply](https://go.vansh.nyc/2cL) |
-| 6 | **IBM** | AI Native Hardware & Software Codesign Intern | San Jose, CA, Yorktown Heights, NY | Summer 2027 | 2026-12-31 (1d ago) | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488) |
-| 7 | **Genentech** | Summer Intern - R&D Autonomous Lab Accelerator | South SF | Summer 2027 | 2026-12-31 (1d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632) |
-| 8 | **Qualcomm** | Machine Learning / AI Engineer Intern, Government Technologies | Boulder, CO, San Diego, CA |  | 2026-12-29 (3d ago) | [Apply](https://go.vansh.nyc/2cC) |
-| 9 | **Adobe** | GTM AI Engineer Intern | San Jose, CA | Summer 2027 | 2026-12-23 (9d ago) | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
-| 10 | **Meta** | Research Intern - Machine Perception for Input and Interaction, PhD | Sunnyvale, CA | N/A | 2026-12-22 (10d ago) | [Apply](https://www.metacareers.com/jobs/954075164459022) |
-| 11 | **Waymo** | Machine Learning Intern | Mountain View, CA | Summer 2027 | 2026-12-22 (10d ago) | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
-| 12 | **Airbnb** | Data Science Intern - Guest & Host | SF | Summer 2027 | 2026-12-21 (11d ago) | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
-| 13 | **Apple** | Data Science Intern - Data Science and Evaluation Methods, Siri Agentic Evaluation | Cambridge, UK | N/A | 2026-12-18 (14d ago) | [Apply](https://jobs.apple.com/en-us/details/200701681) |
-| 14 | **Boston Dynamics** | Software Engineer Intern - Multiple Teams | Waltham, MA | Summer 2027 | 2026-12-18 (14d ago) | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
-| 15 | **Netflix** | Internet Measurement Research Intern - Openconnect Edge & Traffic Control | LA, Los Gatos, CA | Summer 2027 | 2026-12-18 (14d ago) | [Apply](https://explore.jobs.netflix.net/careers/job/790320171999) |
+| 6 | **Pollen** | Software Engineering Intern | New York, NY |  | 2027-01-01 (0d ago) | [Apply](https://go.vansh.nyc/2e8) |
+| 7 | **IBM** | AI Native Hardware & Software Codesign Intern | San Jose, CA, Yorktown Heights, NY | Summer 2027 | 2026-12-31 (1d ago) | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488) |
+| 8 | **Genentech** | Summer Intern - R&D Autonomous Lab Accelerator | South SF | Summer 2027 | 2026-12-31 (1d ago) | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632) |
+| 9 | **Qualcomm** | Machine Learning / AI Engineer Intern, Government Technologies | Boulder, CO, San Diego, CA |  | 2026-12-29 (3d ago) | [Apply](https://go.vansh.nyc/2cC) |
+| 10 | **Adobe** | GTM AI Engineer Intern | San Jose, CA | Summer 2027 | 2026-12-23 (9d ago) | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
+| 11 | **Meta** | Research Intern - Machine Perception for Input and Interaction, PhD | Sunnyvale, CA | N/A | 2026-12-22 (10d ago) | [Apply](https://www.metacareers.com/jobs/954075164459022) |
+| 12 | **Waymo** | Machine Learning Intern | Mountain View, CA | Summer 2027 | 2026-12-22 (10d ago) | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8508232) |
+| 13 | **Airbnb** | Data Science Intern - Guest & Host | SF | Summer 2027 | 2026-12-21 (11d ago) | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) |
+| 14 | **Apple** | Data Science Intern - Data Science and Evaluation Methods, Siri Agentic Evaluation | Cambridge, UK | N/A | 2026-12-18 (14d ago) | [Apply](https://jobs.apple.com/en-us/details/200701681) |
+| 15 | **Boston Dynamics** | Software Engineer Intern - Multiple Teams | Waltham, MA | Summer 2027 | 2026-12-18 (14d ago) | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--Controls---Logistics-Robotics--Stretch-Team_R3549) |
 
 ## 🚀 Top 5 Startups — YC-backed, actively hiring
 
@@ -37,4 +37,4 @@ Recent YC companies (W24–S26) with open roles right now.
 | 5 | **Dedalus Labs** | Systems Engineer Intern | SF | Winter 2026 | 2026-09-02 (121d ago) | [Apply](https://jobs.ashbyhq.com/dedalus-labs/6037de96-d9c7-418f-ad23-56bb327225a6/application?embed=true) |
 
 ---
-*Generated 2027-01-01 16:57 UTC — rankings update with each refresh. See [README](README.md) for all listings.*
+*Generated 2027-01-01 20:37 UTC — rankings update with each refresh. See [README](README.md) for all listings.*

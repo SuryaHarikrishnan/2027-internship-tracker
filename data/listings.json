@@ -1,5 +1,117 @@
 [
   {
+    "source": "Simplify",
+    "category": "Software",
+    "company_name": "Asbury Automotive Group",
+    "id": "945e24f1-cbc3-4669-a94e-dbe297c21c5e",
+    "title": "Software Development Intern",
+    "active": true,
+    "terms": [
+      "N/A"
+    ],
+    "date_updated": 1798834861,
+    "date_posted": 1798779600,
+    "url": "https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983",
+    "locations": [
+      "Sandy Springs, GA"
+    ],
+    "company_url": "https://simplify.jobs/c/Asbury-Automotive-Group",
+    "is_visible": true,
+    "sponsorship": "Other",
+    "degrees": [],
+    "_sources": [
+      "simplify-2026"
+    ]
+  },
+  {
+    "date_updated": 1798831637,
+    "url": "https://go.vansh.nyc/2e8",
+    "locations": [
+      "New York, NY"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Pollen",
+    "title": "Software Engineering Intern",
+    "source": "vanshb03",
+    "id": "944925de-94da-4b14-9446-851c9fef8e5a",
+    "date_posted": 1798831637,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Winter",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798831398,
+    "url": "https://go.vansh.nyc/2d0",
+    "locations": [
+      "Washington, DC"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "DC Water",
+    "title": "LFDC Inventory Data Intern",
+    "source": "vanshb03",
+    "id": "4fb8dd37-3de6-4f02-bffa-1b0c21a09d0c",
+    "date_posted": 1798626989,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798827152,
+    "url": "https://go.vansh.nyc/22o",
+    "locations": [
+      "Boca Raton, FL",
+      "Jupiter, FL",
+      "Miami, FL",
+      "Sunrise, FL"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": false,
+    "company_name": "CohnReznick",
+    "title": "Back-End Developer Intern",
+    "source": "vanshb03",
+    "id": "99d7fe1c-a6e7-4bb4-92c5-8ef63cb7e6da",
+    "date_posted": 1797339809,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1798827152,
+    "url": "https://go.vansh.nyc/22p",
+    "locations": [
+      "Austin, TX",
+      "Dallas, TX"
+    ],
+    "sponsorship": "U.S. Citizenship is Required",
+    "active": false,
+    "company_name": "CohnReznick",
+    "title": "Front-End Developer Intern",
+    "source": "vanshb03",
+    "id": "7fa629e0-acbf-4983-aeec-b7e413d51f07",
+    "date_posted": 1797356601,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
     "date_updated": 1798821315,
     "url": "https://go.vansh.nyc/2e5",
     "locations": [
@@ -4533,27 +4645,6 @@
     "title": "Engineering and Technical Services Planning Intern",
     "source": "vanshb03",
     "id": "c123878f-f02e-41c3-ac2b-4ece704495c2",
-    "date_posted": 1798626989,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1798628848,
-    "url": "https://go.vansh.nyc/2d0",
-    "locations": [
-      "Washington, DC"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "DC Water",
-    "title": "LFDC Inventory Data Intern",
-    "source": "vanshb03",
-    "id": "4fb8dd37-3de6-4f02-bffa-1b0c21a09d0c",
     "date_posted": 1798626989,
     "company_url": "",
     "is_visible": true,
@@ -45737,7 +45828,7 @@
     "company_name": "Man Group",
     "id": "8cd254e1-9099-4af8-a331-a9475b7f7884",
     "title": "Systematic Quant Researcher Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Winter 2027"
     ],
@@ -52561,52 +52652,6 @@
     "company_url": "",
     "is_visible": true,
     "season": "Winter",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1797401368,
-    "url": "https://go.vansh.nyc/22o",
-    "locations": [
-      "Boca Raton, FL",
-      "Jupiter, FL",
-      "Miami, FL",
-      "Sunrise, FL"
-    ],
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": true,
-    "company_name": "CohnReznick",
-    "title": "Back-End Developer Intern",
-    "source": "vanshb03",
-    "id": "99d7fe1c-a6e7-4bb4-92c5-8ef63cb7e6da",
-    "date_posted": 1797339809,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1797401368,
-    "url": "https://go.vansh.nyc/22p",
-    "locations": [
-      "Austin, TX",
-      "Dallas, TX"
-    ],
-    "sponsorship": "U.S. Citizenship is Required",
-    "active": true,
-    "company_name": "CohnReznick",
-    "title": "Front-End Developer Intern",
-    "source": "vanshb03",
-    "id": "7fa629e0-acbf-4983-aeec-b7e413d51f07",
-    "date_posted": 1797356601,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
     "_sources": [
       "vanshb03-2026",
       "vanshb03-2027"
@@ -315917,7 +315962,7 @@
     "company_name": "Tyler Technologies",
     "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
     "title": "Software Development Intern - Summer 2027",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
