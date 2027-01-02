@@ -1,4 +1,4 @@
-# Other (2240)
+# Other (2238)
 
 [← back to index](../README.md)
 
@@ -6,6 +6,7 @@
 |---|---|---|---|---|---|---|
 | [Pollen](https://go.vansh.nyc/2e8) | Software Engineering Intern | New York, NY |  | 2027-01-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Adidas](https://go.vansh.nyc/2e3) | AI & Automation Engineering Intern, Software Engineering | Portland, OR |  | 2027-01-01 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Textron](https://go.vansh.nyc/2ed) | Data Analyst Intern, Sales | Wichita, KS |  | 2027-01-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [NVIDIA](https://go.vansh.nyc/2e5) | Technical Program Management Intern | Santa Clara, CA |  | 2027-01-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Dollar Tree](https://go.vansh.nyc/2e4) | Merchandising Co-op, Advanced Analytics | Chesapeake, VA |  | 2027-01-01 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Overwatch Imaging](https://go.vansh.nyc/2dW) | Computer Vision Intern, Computer Vision/AI | Hood River, OR |  | 2026-12-31 | 2 | vanshb03-2026, vanshb03-2027 |
@@ -103,7 +104,6 @@
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2af) | Research Program Intern, AI and Geospatial Analysis for Natural Hazards | Lexington, MA |  | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2ad) | Research Program Intern, Air Traffic Control Systems | Lexington, MA |  | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2ae) | Research Program Intern, Homeland Sensors and Analytics | Lexington, MA |  | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
-| [MIT Lincoln Laboratory](https://go.vansh.nyc/2ac) | Research Program Intern, AI & Machine Learning Researcher | Lexington, MA |  | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2aa) | Student Technical Assistant Intern, Computational Scientist/Engineer | Lexington, MA |  | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2ab) | Research Program Intern, Embedded and AI Systems | Lexington, MA |  | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
 | [ENGIE](https://go.vansh.nyc/2ba) | Application Development Intern, Grid Scale Renewables GIS | Houston, TX |  | 2026-12-26 | 7 | vanshb03-2026, vanshb03-2027 |
@@ -138,7 +138,6 @@
 | [PSEG](https://go.vansh.nyc/2aY) | IT Intern, EAPS Integration | United States |  | 2026-12-25 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Co-operators](https://go.vansh.nyc/29f) | Full-Stack Developer Co-op | Kitchener, Canada |  | 2026-12-25 | 8 | vanshb03-2026, vanshb03-2027 |
 | [MIT Lincoln Laboratory](https://go.vansh.nyc/2bd) | Research Program Intern, CI Cybersecurity, Energy Systems | Lexington, MA |  | 2026-12-25 | 8 | vanshb03-2026, vanshb03-2027 |
-| [MIT Lincoln Laboratory](https://go.vansh.nyc/2be) | Cyber Security Co-op | Lexington, MA |  | 2026-12-25 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Phlux Technologies](https://go.vansh.nyc/29d) | Software Engineer Co-op | Pittsburgh, PA |  | 2026-12-25 | 8 | vanshb03-2026, vanshb03-2027 |
 | [Evolv Technologies](https://go.vansh.nyc/298) | Applied Scientist Intern, CV & Sensor Fusion | Waltham, MA |  | 2026-12-24 | 9 | vanshb03-2026, vanshb03-2027 |
 | [Public Service Enterprise Group](https://go.vansh.nyc/28X) | IT Intern, EAPS Integration | Newark, NJ |  | 2026-12-24 | 9 | vanshb03-2026, vanshb03-2027 |
@@ -1726,7 +1725,6 @@
 | [ASML](https://go.vansh.nyc/hQ) | Platform Software Engineer In Test Intern | San Jose, CA |  | 2026-10-24 | 70 | vanshb03-2026, vanshb03-2027 |
 | [John Deere](https://go.vansh.nyc/1mU) | Software Engineer Intern, Product Engineering | Waterloo, IA, Cary, NC |  | 2026-10-23 | 71 | vanshb03-2026, vanshb03-2027 |
 | [Microsoft](https://go.vansh.nyc/hN) | Software Engineer Intern, Security & Identity | United States |  | 2026-10-23 | 71 | vanshb03-2026, vanshb03-2027 |
-| [Multiply Labs](https://go.vansh.nyc/hG) | Software Intern | San Francisco, CA |  | 2026-10-23 | 71 | vanshb03-2026, vanshb03-2027 |
 | [Scout AI](https://go.vansh.nyc/hV) | AI Engineer Intern, Fury Team | Sunnyvale, CA |  | 2026-10-23 | 71 | vanshb03-2026, vanshb03-2027 |
 | [Intercontinental Exchange](https://go.vansh.nyc/1n7) | Software Engineer Intern, Java | Jacksonville, FL |  | 2026-10-23 | 71 | vanshb03-2026, vanshb03-2027 |
 | [Delta Dental Of Missouri](https://go.vansh.nyc/BT) | Data Science Intern | Fenton, MO |  | 2026-10-23 | 71 | vanshb03-2026, vanshb03-2027 |

@@ -1,4 +1,4 @@
-# Hardware Engineering (968)
+# Hardware Engineering (967)
 
 [← back to index](../README.md)
 
@@ -768,7 +768,6 @@
 | [Veranex](https://jobs.dayforcehcm.com/en-US/veranex/CANDIDATEPORTAL/jobs/4643) | Electrical Engineer Intern | Providence, RI | Summer 2027 | 2026-09-25 | 99 | simplify-2026 |
 | [Veranex](https://jobs.dayforcehcm.com/en-US/veranex/CANDIDATEPORTAL/jobs/4636) | Electrical Engineer Intern | Minneapolis, MN | Summer 2027 | 2026-09-25 | 99 | simplify-2026 |
 | [Zurn Elkay Water Solutions](https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Milwaukee-WI/Embedded-Hardware-Intern--Summer-2027-_REQ-020151) | Embedded Hardware Intern | Milwaukee, WI | Summer 2027 | 2026-09-25 | 99 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Acuity](https://careers.acuityinc.com/job/Brossard-Stagiaire-d%C3%A9veloppement-mat%C3%A9riel-(hardware)-Qu%C3%A9b-J4Y-0C4/1433678100/?ats=successfactors) | Hardware Development Intern - Hardware | Brossard, QC, Canada | N/A | 2026-09-24 | 100 | simplify-2026 |
 | [Arista Networks](https://jobs.smartrecruiters.com/AristaNetworks/744000151659973) | Hardware Engineering Intern | Nashua, NH | Winter 2026 | 2026-09-24 | 100 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Cummins](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2437584) | Electronic Systems Co-op | Columbus, IN | N/A | 2026-09-24 | 100 | simplify-2026 |
 | [Astranis](https://job-boards.greenhouse.io/astranis/jobs/4704803006) | FPGA Intern - Winter 2027 | SF | Winter 2027 | 2026-09-24 | 100 | simplify-2026 |

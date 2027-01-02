@@ -1,11 +1,10 @@
-# Quantitative Finance (172)
+# Quantitative Finance (171)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
 | [Engineers Gate](https://job-boards.greenhouse.io/engineersgate/jobs/8521152) | Quantitative Researcher Intern | NYC | N/A | 2026-12-29 | 4 | simplify-2026 |
-| [ALTREN AI](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) | AI Data Science Intern | Santa Monica, CA | Summer 2027 | 2026-12-29 | 4 | simplify-2026 |
 | [Bank of Montreal](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2) | Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months | Toronto, ON, Canada | Summer 2027 | 2026-12-29 | 4 | simplify-2026 |
 | [The Energy Authority](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09dede8a-c0c9-4db8-a7e5-418d9ef9deb1&jobId=9202977653249_1&requisitionId=9202977653249_1) | Energy Market Analytics Intern | Bellevue, WA | N/A | 2026-12-26 | 7 | simplify-2026 |
 | [Deloitte](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors) | Analyst Intern - Financial Engineering & Modeling | Toronto, ON, Canada | Summer 2027 | 2026-12-25 | 8 | simplify-2026 |
