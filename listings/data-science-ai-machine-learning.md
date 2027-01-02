@@ -1,4 +1,4 @@
-# Data Science, AI & Machine Learning (2206)
+# Data Science, AI & Machine Learning (2205)
 
 [← back to index](../README.md)
 
@@ -2209,4 +2209,3 @@
 | [Eluvio](https://apply.workable.com/eluvio/j/F70F3473E7/apply) | AI Machine Learning Intern - Gen AI - Multimodal | Berkeley, CA | Summer 2026 | 2026-05-09 | 238 | simplify-2026 |
 | [Huawei](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) | Physical AI Researcher Intern | Markham, ON, Canada | N/A | 2026-05-08 | 239 | simplify-2026 |
 | [Huawei](https://huaweicanada.recruitee.com/o/intern-researcher-llms-agentic-ai-and-rl) | LLM Researcher Intern - Agentic AI - RL | Markham, ON, Canada | N/A | 2026-05-08 | 239 | simplify-2026 |
-| [Cole Engineering Services](https://jobs-cesi.icims.com/jobs/10965/ai-intern/job) | AI Intern | Hanover, MD | Summer 2026 | 2026-05-07 | 240 | simplify-2026 |
